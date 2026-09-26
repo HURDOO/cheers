@@ -243,33 +243,6 @@
       ]
     },
     {
-      "id": "lee-seung-gi-j-ege",
-      "title": "J에게",
-      "artist": "이승기",
-      "kind": "source",
-      "year": 2004,
-      "genre": null,
-      "country": "KR",
-      "status": "verified",
-      "sources": [
-        {
-          "label": "벅스 — 이승기 ‘J에게’, 나방의 꿈",
-          "url": "https://music.bugs.co.kr/track/530128",
-          "scope": "origin"
-        },
-        {
-          "label": "IZM — 이승기 ‘나방의 꿈’ 리뷰 및 ‘J에게’ 리메이크·편곡 정보",
-          "url": "https://izm.co.kr/posts?id=4960",
-          "scope": "origin"
-        },
-        {
-          "label": "SSG 랜더스 공식 영상 — 2023 신규 응원가 ‘J에게’",
-          "url": "https://www.youtube.com/watch?v=rlna-kEHy4c",
-          "scope": "usage"
-        }
-      ]
-    },
-    {
       "id": "song-chang-sik-goraesanyang",
       "title": "고래사냥",
       "artist": "송창식",

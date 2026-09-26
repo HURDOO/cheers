@@ -19,7 +19,7 @@
     },
     "quickFacts": [
       {
-        "label": "",
+        "label": "사용 시작",
         "value": ""
       },
       {
@@ -35,11 +35,11 @@
     "relationships": [
       {
         "type": "original-song",
-        "targetId": "lee-seung-gi-j-ege"
+        "targetId": "samaksajang-j-ege"
       }
     ],
-    "revision": 2,
+    "revision": 3,
     "createdAt": "2026-09-13T05:32:44.000Z",
-    "updatedAt": "2026-09-20T17:57:26.657Z"
+    "updatedAt": "2026-09-26T14:36:34.452Z"
   }
 }
