@@ -14,7 +14,7 @@ if (!reelId) {
 } else {
   try {
     const result = await renderReel(projectRoot, reelId);
-    console.log(`렌더 완료: ${result.outputPath}`);
+    console.log(`렌더 완료: ${result.outputPath} (rev ${result.revision})`);
   } catch (error) {
     console.error(error instanceof Error ? error.message : error);
     process.exitCode = 1;

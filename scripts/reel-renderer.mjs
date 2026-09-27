@@ -1,224 +1,253 @@
 import { createHash } from "node:crypto";
-import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { access, mkdir, readdir, rename, rm, writeFile } from "node:fs/promises";
 import { spawn, spawnSync } from "node:child_process";
 import path from "node:path";
-import { ReelStore, reelDuration, validateReel } from "./reel-store.mjs";
 import { EditorialError } from "./content-editorial-store.mjs";
+import { ReelStore, specDuration, specHash, validateReel } from "./reel-store.mjs";
+
+// Renders a reel spec: graded 9:16 crops of the source videos + original audio + a PNG-sequence text overlay
+// produced by reel-overlay.swift. Sources and fonts are cached under .local/ and fetched on first use.
 
 const TOOL_CANDIDATES = {
   ffmpeg: [process.env.REEL_FFMPEG_PATH, "/opt/homebrew/bin/ffmpeg", "/usr/local/bin/ffmpeg", "ffmpeg"],
+  ffprobe: [process.env.REEL_FFPROBE_PATH, "/opt/homebrew/bin/ffprobe", "/usr/local/bin/ffprobe", "ffprobe"],
   ytdlp: [process.env.REEL_YTDLP_PATH, "/opt/homebrew/bin/yt-dlp", "/usr/local/bin/yt-dlp", "yt-dlp"],
   swift: [process.env.REEL_SWIFT_PATH, "/usr/bin/swift", "swift"],
 };
+const FONT_FILES = ["Pretendard-Black.otf", "Pretendard-ExtraBold.otf", "Pretendard-Bold.otf", "Pretendard-SemiBold.otf"];
+const FONT_ARCHIVE = "https://github.com/orioncactus/pretendard/releases/download/v1.3.9/Pretendard-1.3.9.zip";
+// 4K VP9 first: the AV1 DASH stream has dropped out mid-read when seeking over HTTP.
+const VIDEO_FORMATS = ["315/bv*[height<=2160][vcodec^=vp9]", "bv*[height<=2160]", "bv*[height<=1080]"];
+const TINTS = { red: "colorbalance=rh=0.06:rm=0.02:bs=0.02", blue: "colorbalance=bs=0.08:bm=0.03:rh=-0.02" };
+
+/** Hardware H.264 (VideoToolbox) when this ffmpeg has it, otherwise a fast software preset. */
+export function videoCodecArgs(hardware) {
+  return hardware
+    ? ["-c:v", "h264_videotoolbox", "-b:v", "16M", "-maxrate", "20M", "-bufsize", "32M", "-profile:v", "high"]
+    : ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-profile:v", "high"];
+}
+
+function hasVideoToolbox(ffmpeg) {
+  const result = spawnSync(ffmpeg, ["-hide_banner", "-encoders"], { encoding: "utf8" });
+  return !result.error && /h264_videotoolbox/u.test(result.stdout ?? "");
+}
 
 export function detectReelTools() {
-  const ffmpeg = detectTool(TOOL_CANDIDATES.ffmpeg, ["-version"]);
-  const ytdlp = detectTool(TOOL_CANDIDATES.ytdlp, ["--version"]);
-  const swift = detectTool(TOOL_CANDIDATES.swift, ["--version"]);
-  return { ready: Boolean(ffmpeg && ytdlp && swift), ffmpeg, ytdlp, swift };
+  const tools = Object.fromEntries(Object.entries(TOOL_CANDIDATES).map(([name, candidates]) => [
+    name, detectTool(candidates, name === "swift" ? ["--version"] : name === "ytdlp" ? ["--version"] : ["-version"]),
+  ]));
+  return { ready: Object.values(tools).every(Boolean), ...tools };
 }
 
-export function buildAssSubtitles(reel) {
-  const lines = [
-    "[Script Info]",
-    "ScriptType: v4.00+",
-    "PlayResX: 1080",
-    "PlayResY: 1920",
-    "WrapStyle: 2",
-    "ScaledBorderAndShadow: yes",
-    "",
-    "[V4+ Styles]",
-    "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-    "Style: Hook,Pretendard,70,&H00FFFFFF,&H000000FF,&H00131A24,&H7A000000,-1,0,0,0,100,100,-1,0,1,5,1,8,70,70,135,1",
-    "Style: Headline,Pretendard,56,&H00FFFFFF,&H000000FF,&H00131A24,&H7A000000,-1,0,0,0,100,100,-1,0,1,4,1,8,75,75,250,1",
-    "Style: Source,Pretendard,28,&H00FFFFFF,&H000000FF,&H00131A24,&H8A000000,0,0,0,0,100,100,0,0,3,0,0,7,46,46,52,1",
-    "Style: Lyrics,Pretendard,62,&H00FFFFFF,&H000000FF,&H00131A24,&H88000000,-1,0,0,0,100,100,-1,0,1,5,1,2,78,78,290,1",
-    "Style: EndCard,Pretendard,58,&H00FFFFFF,&H000000FF,&H00131A24,&H88000000,-1,0,0,0,100,100,-1,0,1,5,1,2,75,75,160,1",
-    "",
-    "[Events]",
-    "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
-  ];
-  for (const event of buildOverlayEvents(reel)) {
-    const style = { hook: "Hook", headline: "Headline", source: "Source", lyrics: "Lyrics", end: "EndCard" }[event.kind];
-    const layer = { source: 1, headline: 2, lyrics: 3, hook: 4, end: 5 }[event.kind];
-    lines.push(assEvent(event.start, event.end, style, event.text, layer));
-  }
-  return `${lines.join("\n")}\n`;
-}
-
-export function buildOverlayEvents(reel) {
-  const total = reelDuration(reel);
-  const events = [];
-  if (reel.hookText) events.push({ start: 0, end: Math.min(2.4, total), kind: "hook", text: reel.hookText });
-  let offset = 0;
-  for (const clip of reel.clips) {
-    const duration = clip.endSeconds - clip.startSeconds;
-    const end = offset + duration;
-    events.push({ start: offset, end, kind: "source", text: `출처 · ${clip.attributionText}` });
-    if (clip.headline) events.push({ start: offset, end, kind: "headline", text: clip.headline });
-    if (clip.lyricsLines.length > 0) {
-      const unit = duration / clip.lyricsLines.length;
-      clip.lyricsLines.forEach((line, index) => {
-        const lineStart = offset + unit * index;
-        const lineEnd = index === clip.lyricsLines.length - 1 ? end : offset + unit * (index + 1);
-        events.push({ start: lineStart, end: lineEnd, kind: "lyrics", text: line });
-      });
+/** ffmpeg filter graph for the spec; `inputs` are [{video, audio, videoFrom}] aligned with spec.segments. */
+export function buildFilterGraph(spec, inputs, gains) {
+  const video = [];
+  const audio = [];
+  spec.segments.forEach((segment, index) => {
+    const d = round(segment.end - segment.start);
+    let zoom = `1.0+0.06*t/${d}`;
+    let shakeX = "0";
+    let shakeY = "0";
+    for (const punch of segment.punches ?? []) {
+      zoom += `+gte(t,${punch.t})*0.12*exp(-(t-${punch.t})*7)`;
+      if (punch.shake) {
+        shakeX += `+gte(t,${punch.t})*26*sin(t*83)*exp(-(t-${punch.t})*6)`;
+        shakeY += `+gte(t,${punch.t})*18*sin(t*71)*exp(-(t-${punch.t})*6)`;
+      }
     }
-    offset = end;
-  }
-  if (reel.endCardText && total > 0) events.push({ start: Math.max(0, total - 2.2), end: total, kind: "end", text: reel.endCardText });
-  return events;
+    const from = round(segment.start - inputs[index].videoFrom);
+    const lift = segment.lift ? `,${segment.lift}` : "";
+    video.push(
+      `[${index * 2}:v]trim=${from}:${round(from + d)},setpts=PTS-STARTPTS,crop='trunc(ih*9/32)*2':ih,`
+      + `scale=w='trunc(1080*(${zoom})/2)*2':h='trunc(1920*(${zoom})/2)*2':eval=frame:flags=bicubic,`
+      + `crop=1080:1920:x='(iw-1080)/2+${shakeX}':y='(ih-1920)/2+${shakeY}',`
+      + `eq=contrast=1.14:saturation=1.22:gamma=0.96,${TINTS[segment.grade]}${lift},`
+      + `noise=alls=5:allf=t+u,setsar=1,fps=30[v${index}]`,
+    );
+    const fadeIn = index === 0 ? 0.3 : 0.04;
+    const fadeOut = index === spec.segments.length - 1 ? 1.2 : 0.04;
+    audio.push(
+      `[${index * 2 + 1}:a]atrim=${segment.start}:${segment.end},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,`
+      + `volume=${gains[index].toFixed(2)}dB,afade=t=in:d=${fadeIn},afade=t=out:st=${round(d - fadeOut)}:d=${fadeOut}[a${index}]`,
+    );
+  });
+  const count = spec.segments.length;
+  const overlayIndex = count * 2;
+  return [
+    ...video,
+    ...audio,
+    `${video.map((_, index) => `[v${index}]`).join("")}concat=n=${count}:v=1:a=0,format=yuv420p[bg]`,
+    `${audio.map((_, index) => `[a${index}]`).join("")}concat=n=${count}:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]`,
+    `[bg][${overlayIndex}:v]overlay=0:0:format=auto,format=yuv420p[v]`,
+  ].join(";");
 }
 
 export async function renderReel(projectRoot, reelId) {
   const store = new ReelStore(projectRoot);
   await store.initialize();
   const reel = await store.get(reelId);
-  validateReel(reel, { requireRenderable: true });
+  validateReel(reel);
   const tools = detectReelTools();
-  if (!tools.ready) {
-    throw new EditorialError("REEL_TOOLS_MISSING", "영상 렌더링에는 ffmpeg와 yt-dlp가 필요합니다.", 503, [{ tools }]);
-  }
+  if (!tools.ready) throw new EditorialError("REEL_TOOLS_MISSING", "렌더에는 ffmpeg, ffprobe, yt-dlp, swift가 필요합니다.", 503, [{ tools }]);
 
+  const status = (value) => store.writeRenderStatus(reel.id, value);
   const workDirectory = path.join(store.renderDirectory, reel.id);
-  const cacheDirectory = path.join(projectRoot, ".local", "reel-source-cache");
+  const cacheDirectory = path.join(projectRoot, ".local", "reel-sources");
   await Promise.all([mkdir(workDirectory, { recursive: true }), mkdir(cacheDirectory, { recursive: true })]);
-  const totalDuration = reelDuration(reel);
-  const startedAt = new Date().toISOString();
-  await store.writeRenderStatus(reel.id, { status: "rendering", progress: 1, phase: "소스 준비", error: null, outputReady: false, startedAt, completedAt: null });
+  const spec = reel.spec;
+  const duration = specDuration(spec);
+  await status({
+    // outputReady stays as it was: the previous video remains playable until the new file replaces it.
+    status: "rendering", progress: 1, phase: "폰트·소스 준비", error: null,
+    renderingRevision: reel.revision, pid: process.pid, startedAt: new Date().toISOString(), completedAt: null,
+  });
 
+  const timings = {};
+  let mark = Date.now();
+  const lap = (name) => { timings[name] = Math.round((Date.now() - mark) / 100) / 10; mark = Date.now(); };
   try {
-    const normalizedClips = [];
-    for (const [index, clip] of reel.clips.entries()) {
-      await store.writeRenderStatus(reel.id, {
-        status: "rendering",
-        progress: Math.round(5 + (index / reel.clips.length) * 35),
-        phase: `소스 ${index + 1}/${reel.clips.length} 준비`,
-      });
-      const sourcePath = await downloadSource(tools.ytdlp, clip, cacheDirectory);
-      const clipPath = path.join(workDirectory, `clip-${String(index + 1).padStart(2, "0")}.mp4`);
-      await normalizeClip(tools.ffmpeg, sourcePath, clipPath, { ...clip, startSeconds: 0, endSeconds: clip.endSeconds - clip.startSeconds }, reel.format);
-      normalizedClips.push(clipPath);
+    const fontsDirectory = await ensureFonts(projectRoot);
+    const inputs = [];
+    for (const [index, segment] of spec.segments.entries()) {
+      await status({ progress: Math.round(3 + (index / spec.segments.length) * 37), phase: `소스 ${index + 1}/${spec.segments.length} 준비` });
+      const clip = await ensureVideoClip(tools, cacheDirectory, segment);
+      const audioPath = await ensureAudio(tools, cacheDirectory, segment.source);
+      inputs.push({ video: clip.path, videoFrom: clip.from, audio: audioPath });
     }
 
-    const concatPath = path.join(workDirectory, "concat.txt");
-    await writeFile(concatPath, `${normalizedClips.map((value) => `file '${escapeConcatPath(value)}'`).join("\n")}\n`, "utf8");
-    const joinedPath = path.join(workDirectory, "joined.mp4");
-    await store.writeRenderStatus(reel.id, { status: "rendering", progress: 45, phase: "클립 연결" });
-    await run(tools.ffmpeg, ["-y", "-f", "concat", "-safe", "0", "-i", concatPath, "-c", "copy", joinedPath]);
+    lap("sources");
+    await status({ progress: 42, phase: "화면 문구 렌더" });
+    const overlayDirectory = path.join(workDirectory, "overlay");
+    const overlaySpecPath = path.join(workDirectory, "overlay-spec.json");
+    await writeFile(overlaySpecPath, `${JSON.stringify({ ...spec, duration })}\n`, "utf8");
+    const moduleCache = path.join(projectRoot, ".local", "swift-module-cache");
+    await mkdir(moduleCache, { recursive: true });
+    await run(tools.swift, ["-module-cache-path", moduleCache, "-O", path.join(projectRoot, "scripts", "reel-overlay.swift"), fontsDirectory, overlaySpecPath, overlayDirectory]);
 
-    const subtitlePath = path.join(workDirectory, "captions.ass");
-    await writeFile(subtitlePath, buildAssSubtitles(reel), "utf8");
-    const overlayEvents = buildOverlayEvents(reel);
-    const overlayPaths = await renderOverlayImages(projectRoot, tools.swift, workDirectory, reel, overlayEvents);
+    lap("overlay");
+    const gains = [];
+    for (const [index, segment] of spec.segments.entries()) gains.push(-20 - await meanVolume(tools.ffmpeg, inputs[index].audio, segment));
+
+    await status({ progress: 55, phase: "최종 영상 인코딩" });
     const outputPath = store.outputPath(reel.id);
-    await store.writeRenderStatus(reel.id, { status: "rendering", progress: 55, phase: "출처·가사 자막 합성" });
-    let lastReportedProgress = 55;
-    let progressWrites = Promise.resolve();
-    const overlayInputs = overlayPaths.flatMap((overlayPath) => ["-loop", "1", "-framerate", "1", "-i", overlayPath]);
-    const overlayFilter = buildOverlayFilter(overlayEvents);
+    const temporaryOutput = path.join(workDirectory, "output.tmp.mp4");
+    const hardware = hasVideoToolbox(tools.ffmpeg);
+    const decode = hardware ? ["-hwaccel", "videotoolbox"] : [];
+    let lastProgress = 55;
+    let writes = Promise.resolve();
     await run(tools.ffmpeg, [
-      "-y", "-i", joinedPath, ...overlayInputs,
-      "-filter_complex", overlayFilter, "-map", "[video]", "-map", "0:a?", "-t", String(totalDuration),
-      "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
-      "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-      "-metadata", `title=${reel.title}`,
-      "-progress", "pipe:1", "-nostats", outputPath,
+      "-y",
+      ...inputs.flatMap(({ video, audio }) => [...decode, "-i", video, "-i", audio]),
+      "-framerate", "30", "-i", path.join(overlayDirectory, "%05d.png"),
+      "-filter_complex", buildFilterGraph(spec, inputs, gains),
+      "-map", "[v]", "-map", "[a]", "-r", "30", ...videoCodecArgs(hardware), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", String(duration),
+      "-metadata", `title=${reel.title}`, "-progress", "pipe:1", "-nostats", temporaryOutput,
     ], ({ outTimeSeconds }) => {
-      const progress = Math.min(98, Math.round(55 + (outTimeSeconds / Math.max(1, totalDuration)) * 43));
-      if (progress < lastReportedProgress + 2) return;
-      lastReportedProgress = progress;
-      progressWrites = progressWrites.then(() => store.writeRenderStatus(reel.id, { status: "rendering", progress, phase: "최종 영상 인코딩" }));
+      const progress = Math.min(98, Math.round(55 + (outTimeSeconds / Math.max(1, duration)) * 43));
+      if (progress < lastProgress + 2) return;
+      lastProgress = progress;
+      writes = writes.then(() => status({ progress }));
     });
-    await progressWrites;
-    await access(outputPath);
+    await writes;
+    lap("encode");
+    await rename(temporaryOutput, outputPath);
+    await rm(overlayDirectory, { recursive: true, force: true });
     const completedAt = new Date().toISOString();
-    await store.writeRenderStatus(reel.id, { status: "completed", progress: 100, phase: "완료", outputReady: true, error: null, completedAt });
-    return { reelId: reel.id, outputPath, completedAt };
+    await status({ status: "completed", progress: 100, phase: "완료", outputReady: true, error: null, renderedRevision: reel.revision, renderedSpecHash: specHash(spec), timings, encoder: hardware ? "videotoolbox" : "libx264", completedAt });
+    return { reelId: reel.id, outputPath, revision: reel.revision, completedAt };
   } catch (error) {
-    await store.writeRenderStatus(reel.id, {
-      status: "failed",
-      phase: "실패",
-      error: error instanceof Error ? error.message : String(error),
-      outputReady: false,
-      completedAt: new Date().toISOString(),
-    });
+    await status({ status: "failed", phase: "실패", error: error instanceof Error ? error.message : String(error), completedAt: new Date().toISOString() });
     throw error;
   }
 }
 
-async function renderOverlayImages(projectRoot, swift, workDirectory, reel, events) {
-  const overlayDirectory = path.join(workDirectory, "overlays");
-  await mkdir(overlayDirectory, { recursive: true });
-  const items = events.map((event, index) => ({
-    filePath: path.join(overlayDirectory, `overlay-${String(index + 1).padStart(3, "0")}.png`),
-    kind: event.kind,
-    text: event.text,
-  }));
-  const specPath = path.join(workDirectory, "overlay-spec.json");
-  const moduleCachePath = path.join(projectRoot, ".local", "swift-module-cache");
-  await mkdir(moduleCachePath, { recursive: true });
-  await writeFile(specPath, `${JSON.stringify({
-    width: reel.format.width,
-    height: reel.format.height,
-    fontPath: path.join(projectRoot, "public", "fonts", "PretendardVariable.woff2"),
-    items,
-  }, null, 2)}\n`, "utf8");
-  await run(swift, ["-module-cache-path", moduleCachePath, path.join(projectRoot, "scripts", "render-reel-overlays.swift"), specPath]);
-  return items.map(({ filePath }) => filePath);
+async function ensureFonts(projectRoot) {
+  const directory = path.join(projectRoot, ".local", "reel-fonts");
+  await mkdir(directory, { recursive: true });
+  const missing = [];
+  for (const name of FONT_FILES) if (!(await exists(path.join(directory, name)))) missing.push(name);
+  if (missing.length === 0) return directory;
+  const response = await fetch(FONT_ARCHIVE);
+  if (!response.ok) throw new Error(`Pretendard 폰트를 받지 못했습니다 (${response.status}).`);
+  const archive = path.join(directory, "pretendard.zip");
+  await writeFile(archive, Buffer.from(await response.arrayBuffer()));
+  await run("unzip", ["-o", "-j", archive, ...missing.map((name) => `public/static/${name}`), "-d", directory]);
+  await rm(archive, { force: true });
+  return directory;
 }
 
-function buildOverlayFilter(events) {
-  let previous = "[0:v]";
-  const filters = events.map((event, index) => {
-    const output = index === events.length - 1 ? "[video]" : `[overlay${index + 1}]`;
-    const start = event.start.toFixed(3);
-    const end = event.end.toFixed(3);
-    const filter = `${previous}[${index + 1}:v]overlay=0:0:eof_action=repeat:enable='between(t,${start},${end})'${output}`;
-    previous = output;
-    return filter;
-  });
-  return filters.join(";");
-}
-
-async function downloadSource(ytdlp, clip, cacheDirectory) {
-  const hash = createHash("sha256").update(`${clip.sourceUrl}\n${clip.startSeconds}\n${clip.endSeconds}`).digest("hex").slice(0, 24);
-  const cached = await findCachedSource(cacheDirectory, hash);
-  if (cached) return cached;
-  const template = path.join(cacheDirectory, `${hash}.%(ext)s`);
-  const { stdout } = await run(ytdlp, [
-    "--no-playlist", "--no-progress", "--no-warnings",
-    "--format", "bv*+ba/b", "--merge-output-format", "mp4",
-    "--download-sections", `*${clip.startSeconds}-${clip.endSeconds}`, "--force-keyframes-at-cuts",
-    "--output", template, "--print", "after_move:filepath", clip.sourceUrl,
-  ]);
-  const reported = stdout.trim().split("\n").filter(Boolean).at(-1);
-  if (reported) {
-    await access(reported);
-    return reported;
+async function ensureVideoClip(tools, cacheDirectory, segment) {
+  const from = Math.max(0, Math.floor(segment.start) - 1);
+  const to = Math.ceil(segment.end) + 1;
+  // Cached clips are named <source hash>.<from>-<to>.mp4; any clip of the same source that covers the range is reused.
+  const sourceKey = hash(segment.source);
+  for (const name of await readdir(cacheDirectory)) {
+    const match = name.match(/^([0-9a-f]{24})\.(\d+)-(\d+)\.mp4$/u);
+    if (match && match[1] === sourceKey && Number(match[2]) <= segment.start && Number(match[3]) >= segment.end) {
+      return { path: path.join(cacheDirectory, name), from: Number(match[2]) };
+    }
   }
-  const downloaded = await findCachedSource(cacheDirectory, hash);
-  if (!downloaded) throw new Error("다운로드한 영상 파일을 찾을 수 없습니다.");
+  const key = `${sourceKey}.${from}-${to}`;
+  const target = path.join(cacheDirectory, `${key}.mp4`);
+  const temporary = path.join(cacheDirectory, `${key}.tmp.mp4`);
+  let lastError = null;
+  for (const format of VIDEO_FORMATS) {
+    try {
+      const { stdout } = await run(tools.ytdlp, ["--no-playlist", "--no-warnings", "-g", "-f", format, segment.source]);
+      const streamUrl = stdout.trim().split("\n")[0];
+      if (!streamUrl) throw new Error("영상 스트림 주소를 찾지 못했습니다.");
+      await run(tools.ffmpeg, ["-y", "-v", "error", "-ss", String(from), "-i", streamUrl, "-t", String(to - from), "-an", "-r", "30",
+        "-c:v", "libx264", "-crf", "15", "-preset", "veryfast", "-pix_fmt", "yuv420p", temporary]);
+      // A dropped HTTP read still exits 0 with a short file, so check the length.
+      if ((await probeDuration(tools.ffprobe, temporary)) < to - from - 0.5) throw new Error("영상 구간이 끝까지 받아지지 않았습니다.");
+      await rename(temporary, target);
+      return { path: target, from };
+    } catch (error) {
+      lastError = error;
+      await rm(temporary, { force: true });
+    }
+  }
+  throw lastError;
+}
+
+async function ensureAudio(tools, cacheDirectory, source) {
+  const key = `${hash(source)}.audio`;
+  const existing = (await readdir(cacheDirectory)).find((name) => name.startsWith(`${key}.`) && !/\.(part|ytdl)$/u.test(name));
+  if (existing) return path.join(cacheDirectory, existing);
+  const { stdout } = await run(tools.ytdlp, ["--no-playlist", "--no-warnings", "--no-progress", "-f", "ba",
+    "-o", path.join(cacheDirectory, `${key}.%(ext)s`), "--print", "after_move:filepath", source]);
+  const downloaded = stdout.trim().split("\n").filter(Boolean).at(-1);
+  if (!downloaded) throw new Error("오디오를 받지 못했습니다.");
   return downloaded;
 }
 
-async function findCachedSource(directory, hash) {
-  const names = await readdir(directory).catch(() => []);
-  const name = names.find((entry) => entry.startsWith(`${hash}.`) && !entry.endsWith(".part") && !entry.endsWith(".ytdl"));
-  return name ? path.join(directory, name) : null;
+async function meanVolume(ffmpeg, audioPath, segment) {
+  const { stderr } = await run(ffmpeg, ["-hide_banner", "-ss", String(segment.start), "-t", String(segment.end - segment.start),
+    "-i", audioPath, "-af", "volumedetect", "-f", "null", "-"]);
+  const match = stderr.match(/mean_volume: (-?[\d.]+) dB/u);
+  return match ? Number(match[1]) : -20;
 }
 
-async function normalizeClip(ffmpeg, sourcePath, outputPath, clip, format) {
-  const x = { left: "0", center: "(in_w-out_w)/2", right: "in_w-out_w" }[clip.crop];
-  const filter = `scale=${format.width}:${format.height}:force_original_aspect_ratio=increase,crop=${format.width}:${format.height}:${x}:(in_h-out_h)/2,setsar=1,fps=${format.fps}`;
-  const duration = clip.endSeconds - clip.startSeconds;
-  await run(ffmpeg, [
-    "-y", "-ss", String(clip.startSeconds), "-i", sourcePath, "-t", String(duration),
-    "-vf", filter,
-    "-af", "loudnorm=I=-16:LRA=11:TP=-1.5,aresample=48000",
-    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", String(format.fps),
-    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", outputPath,
-  ]);
+async function probeDuration(ffprobe, filePath) {
+  const { stdout } = await run(ffprobe, ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", filePath]);
+  return Number.parseFloat(stdout) || 0;
+}
+
+async function exists(filePath) {
+  try {
+    await access(filePath);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function hash(value) {
+  return createHash("sha256").update(value).digest("hex").slice(0, 24);
+}
+
+function round(value) {
+  return Math.round(value * 1000) / 1000;
 }
 
 function run(command, args, onProgress = null) {
@@ -231,8 +260,7 @@ function run(command, args, onProgress = null) {
     child.stdout.on("data", (chunk) => {
       stdout += chunk;
       if (onProgress) {
-        const matches = [...chunk.matchAll(/out_time_ms=(\d+)/gu)];
-        const value = matches.at(-1)?.[1];
+        const value = [...chunk.matchAll(/out_time_ms=(\d+)/gu)].at(-1)?.[1];
         if (value) onProgress({ outTimeSeconds: Number(value) / 1_000_000 });
       }
     });
@@ -251,24 +279,4 @@ function detectTool(candidates, args) {
     if (!result.error && result.status === 0) return candidate;
   }
   return null;
-}
-
-function assEvent(start, end, style, text, layer) {
-  return `Dialogue: ${layer},${assTime(start)},${assTime(end)},${style},,0,0,0,,${escapeAss(text)}`;
-}
-
-function assTime(value) {
-  const centiseconds = Math.max(0, Math.round(value * 100));
-  const hours = Math.floor(centiseconds / 360000);
-  const minutes = Math.floor((centiseconds % 360000) / 6000);
-  const seconds = Math.floor((centiseconds % 6000) / 100);
-  return `${hours}:${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}.${String(centiseconds % 100).padStart(2, "0")}`;
-}
-
-function escapeAss(value) {
-  return String(value ?? "").replaceAll("\\", "\\\\").replaceAll("{", "\\{").replaceAll("}", "\\}").replace(/\r?\n/gu, "\\N");
-}
-
-function escapeConcatPath(value) {
-  return value.replaceAll("'", "'\\''");
 }

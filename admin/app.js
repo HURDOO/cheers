@@ -13,6 +13,7 @@ import {
   workQueue,
   workSummary,
 } from "./workbench.js";
+import { REEL_STATUS_LABELS, captureReelChanges, openRequests, playerHtml, reelReviewHtml, reelRowHtml, renderCardHtml, requestListHtml } from "./reel-review.js";
 
 const viewRoot = document.querySelector("#view-root");
 const pageBreadcrumb = document.querySelector("#page-breadcrumb");
@@ -57,7 +58,7 @@ const VIEW_LABELS = {
   organizations: "대학·구단",
   songs: "응원가",
   originals: "원곡 순서",
-  reels: "릴스 제작",
+  reels: "릴스 검토",
 };
 const TYPE_LABELS = { baseball: "프로야구", university: "대학교" };
 const SCOPE_LABELS = {
@@ -91,20 +92,6 @@ const JOB_STATUS_LABELS = {
   running: "진행 중",
   completed: "최근 완료",
   stale: "무효화됨",
-};
-const REEL_STATUS_LABELS = {
-  draft: "기획 중",
-  needs_sources: "소스 필요",
-  ready: "렌더 준비",
-  rendered: "렌더 완료",
-  approved: "업로드 승인",
-};
-const RENDER_STATUS_LABELS = {
-  idle: "렌더 없음",
-  queued: "대기 중",
-  rendering: "렌더 중",
-  completed: "영상 완성",
-  failed: "실패",
 };
 const VIDEO_LABELS = ["대표 영상", "추가 영상 1", "추가 영상 2", "추가 영상 3", "추가 영상 4"];
 const ACTIVE_JOB_STATUSES = new Set(["queued", "running"]);
@@ -156,7 +143,6 @@ const filters = {
   priorityStatus: "remaining",
   reelSearch: "",
   reelStatus: "all",
-  reelRenderStatus: "all",
 };
 
 function validView(value) {
@@ -270,8 +256,8 @@ function reelById(id) {
   return database.reels.find((reel) => reel.id === id) ?? null;
 }
 
-function reelDuration(reel) {
-  return reel.clips?.reduce((sum, clip) => sum + Math.max(0, clip.endSeconds - clip.startSeconds), 0) ?? 0;
+function reelOpenRequestCount() {
+  return (database.reels ?? []).reduce((sum, reel) => sum + openRequests(reel).length, 0);
 }
 
 function formatDuration(seconds) {
@@ -530,14 +516,14 @@ function renderOverview() {
       "대학·구단과 응원가 데이터를 한곳에서 관리해요.",
       `<button type="button" class="button button-secondary" data-create-organization>${icons.plus}구단 추가</button>
        <button type="button" class="button button-secondary" data-create-song>${icons.plus}응원가 추가</button>
-       <button type="button" class="button button-primary" data-create-reel>${icons.plus}릴스 만들기</button>`,
+       <button type="button" class="button button-primary" data-go-view="reels">${icons.video}릴스 검토</button>`,
     )}
     <section class="metric-grid" aria-label="데이터 현황">
       ${metricCard("대학·구단", database.organizations.length, "blue", icons.building)}
       ${metricCard("전체 응원가", database.songs.length, "green", icons.music)}
       ${metricCard("편집 레코드", edited, "purple", icons.check)}
       ${metricCard("진행 중 AI 작업", activeJobs, "orange", icons.spark)}
-      ${metricCard("릴스 프로젝트", database.reels?.length ?? 0, "blue", icons.video)}
+      ${metricCard("릴스 후보 · 열린 요청", `${database.reels?.length ?? 0} · ${reelOpenRequestCount()}`, "blue", icons.video)}
     </section>
     <section class="priority-dashboard-card">
       <div class="priority-dashboard-copy">
@@ -997,35 +983,31 @@ async function unpublishSongIds(ids, { reopenDrawer = false } = {}) {
 function renderReelsView() {
   const toolNotice = database.reelTools?.ready
     ? `<span class="pill green">렌더러 준비됨</span>`
-    : `<span class="pill orange">ffmpeg · yt-dlp 설치 필요</span>`;
+    : `<span class="pill orange">ffmpeg · yt-dlp · swift 필요</span>`;
   viewRoot.innerHTML = `
-    ${pageHeader(
-      "릴스·쇼츠 제작",
-      "영상 URL과 구간을 순서대로 놓고 출처·응원가 자막이 들어간 세로 영상을 만들어요.",
-      `<button type="button" class="button button-primary" data-create-reel>${icons.plus}새 릴스</button>`,
-    )}
-    <section class="reel-workflow-strip" aria-label="릴스 제작 흐름">
-      <div><span>1</span><strong>소스 입력</strong><small>URL · 시작/종료 구간</small></div>
-      <div><span>2</span><strong>화면 문구</strong><small>출처 · 제목 · 가사</small></div>
-      <div><span>3</span><strong>자동 합성</strong><small>1080 × 1920 MP4</small></div>
+    ${pageHeader("릴스 검토", "Claude가 만든 후보를 보고 문구를 고치거나 수정 요청을 남겨요.", "")}
+    <section class="reel-workflow-strip" aria-label="릴스 검토 흐름">
+      <div><span>1</span><strong>후보 등록</strong><small>Claude가 기획·렌더</small></div>
+      <div><span>2</span><strong>검토</strong><small>문구 수정 · 수정 요청</small></div>
+      <div><span>3</span><strong>반영</strong><small>채팅으로 알려 주면 수정</small></div>
+      <div><span>4</span><strong>승인</strong><small>업로드 준비</small></div>
       ${toolNotice}
     </section>
     <section class="data-card">
       <div class="table-toolbar">
         <div class="toolbar-group">
-          <label class="search-control"><span class="sr-only">릴스 검색</span>${icons.search}<input id="reel-search" type="search" value="${escapeHtml(filters.reelSearch)}" placeholder="제목이나 원곡 검색" /></label>
-          <select id="reel-status-filter" class="filter-select" aria-label="릴스 작업 상태 필터"><option value="all">모든 작업 상태</option>${selectOptions(REEL_STATUS_LABELS, filters.reelStatus)}</select>
-          <select id="reel-render-filter" class="filter-select" aria-label="렌더 상태 필터"><option value="all">모든 렌더 상태</option>${selectOptions(RENDER_STATUS_LABELS, filters.reelRenderStatus)}</select>
+          <label class="search-control"><span class="sr-only">릴스 검색</span>${icons.search}<input id="reel-search" type="search" value="${escapeHtml(filters.reelSearch)}" placeholder="제목이나 컨셉 검색" /></label>
+          <select id="reel-status-filter" class="filter-select" aria-label="검토 상태 필터"><option value="all">모든 검토 상태</option>${selectOptions(REEL_STATUS_LABELS, filters.reelStatus)}</select>
         </div>
         <span id="reel-result-count" class="table-result"></span>
       </div>
       <div class="table-scroll">
         <table class="data-table reel-data-table">
-          <colgroup><col style="width:27%"><col style="width:18%"><col style="width:11%"><col style="width:14%"><col style="width:14%"><col style="width:11%"><col style="width:5%"></colgroup>
-          <thead><tr><th>프로젝트</th><th>공유 원곡</th><th>구성</th><th>작업 상태</th><th>렌더</th><th>최근 수정</th><th><span class="sr-only">작업</span></th></tr></thead>
+          <colgroup><col style="width:44%"><col style="width:13%"><col style="width:14%"><col style="width:17%"><col style="width:12%"></colgroup>
+          <thead><tr><th>릴스</th><th>검토 상태</th><th>수정 요청</th><th>영상</th><th>길이</th></tr></thead>
           <tbody>
-            ${(database.reels ?? []).map((reel) => reelRow(reel)).join("")}
-            <tr id="reel-empty-row" hidden><td colspan="7"><div class="empty-table"><span class="empty-table-icon">▶</span><strong>조건에 맞는 릴스가 없어요</strong><p>첫 프로젝트를 만들고 영상 소스를 이어 붙여 보세요.</p></div></td></tr>
+            ${(database.reels ?? []).map((reel) => reelRowHtml(reel)).join("")}
+            <tr id="reel-empty-row" hidden><td colspan="5"><div class="empty-table"><span class="empty-table-icon">▶</span><strong>검토할 릴스가 없어요</strong><p>Claude에게 새 릴스를 요청하면 여기에 후보로 올라와요.</p></div></td></tr>
           </tbody>
         </table>
       </div>
@@ -1033,35 +1015,13 @@ function renderReelsView() {
   applyReelFilters();
 }
 
-function reelRow(reel) {
-  const render = reel.render ?? { status: "idle", progress: 0 };
-  const renderColor = { idle: "gray", queued: "orange", rendering: "blue", completed: "green", failed: "red" }[render.status] ?? "gray";
-  const statusColor = { draft: "gray", needs_sources: "orange", ready: "blue", rendered: "green", approved: "purple" }[reel.status] ?? "gray";
-  const renderLabel = render.status === "rendering"
-    ? `${RENDER_STATUS_LABELS.rendering} ${Math.round(render.progress ?? 0)}%`
-    : RENDER_STATUS_LABELS[render.status] ?? render.status;
-  return `
-    <tr class="row-clickable" data-reel-row="${escapeHtml(reel.id)}" tabindex="0">
-      <td><div class="entity-primary"><span class="entity-avatar reel-avatar">9:16</span><div class="entity-primary-copy"><strong>${escapeHtml(reel.title)}</strong><small>${escapeHtml(reel.hookText || reel.id)}</small></div></div></td>
-      <td><strong>${escapeHtml(reel.originalSongTitle || "미정")}</strong></td>
-      <td><div class="stage-cell"><span>${reel.clips.length}개 클립</span><small>${escapeHtml(formatDuration(reelDuration(reel)))}</small></div></td>
-      <td><span class="pill ${statusColor}">${escapeHtml(REEL_STATUS_LABELS[reel.status])}</span></td>
-      <td><div class="render-state-cell"><span class="pill ${renderColor}">${escapeHtml(renderLabel)}</span>${render.phase && render.status === "rendering" ? `<small>${escapeHtml(render.phase)}</small>` : ""}</div></td>
-      <td><div class="stage-cell"><span>${escapeHtml(formatDate(reel.updatedAt))}</span><small>rev ${reel.revision}</small></div></td>
-      <td><div class="row-actions"><button type="button" class="table-action" data-edit-reel="${escapeHtml(reel.id)}" aria-label="${escapeHtml(reel.title)} 수정">${icons.edit}</button><button type="button" class="table-action is-danger" data-delete-reel="${escapeHtml(reel.id)}" aria-label="${escapeHtml(reel.title)} 삭제">${icons.trash}</button></div></td>
-    </tr>`;
-}
-
 function applyReelFilters() {
   const query = normalizeSearch(filters.reelSearch);
   let visible = 0;
   document.querySelectorAll("[data-reel-row]").forEach((row) => {
     const reel = reelById(row.dataset.reelRow);
-    const renderStatus = reel.render?.status ?? "idle";
-    const text = normalizeSearch(`${reel.title} ${reel.originalSongTitle} ${reel.hookText} ${reel.id}`);
-    const matches = (!query || text.includes(query))
-      && (filters.reelStatus === "all" || reel.status === filters.reelStatus)
-      && (filters.reelRenderStatus === "all" || renderStatus === filters.reelRenderStatus);
+    const text = normalizeSearch(`${reel.title} ${reel.concept} ${reel.id}`);
+    const matches = (!query || text.includes(query)) && (filters.reelStatus === "all" || reel.status === filters.reelStatus);
     row.hidden = !matches;
     if (matches) visible += 1;
   });
@@ -1449,136 +1409,90 @@ function lookupVideoMetadata(slot) {
   return task;
 }
 
-function openReelDrawer(id = null) {
-  const reel = id ? reelById(id) : null;
+function openReelDrawer(id) {
+  const reel = reelById(id);
+  if (!reel) return;
   drawerOpener = document.activeElement;
-  drawerState = { type: "reel", mode: reel ? "edit" : "create", id, dirty: false, revision: reel?.revision ?? null };
-  drawerEyebrow.textContent = reel ? "VERTICAL VIDEO PROJECT" : "NEW VERTICAL VIDEO";
-  drawerTitle.textContent = reel ? reel.title : "릴스·쇼츠 만들기";
-  drawerSubtitle.textContent = reel ? `${reel.id} · revision ${reel.revision}` : "영상 소스를 순서대로 이어 붙여요";
-  deleteEntityButton.hidden = !reel;
-  drawerBody.innerHTML = reelForm(reel);
+  drawerState = { type: "reel", mode: "edit", id, dirty: false, revision: reel.revision };
+  drawerEyebrow.textContent = "REEL REVIEW";
+  drawerTitle.textContent = reel.title;
+  drawerSubtitle.textContent = `${reel.id} · ${REEL_STATUS_LABELS[reel.status]} · rev ${reel.revision}`;
+  deleteEntityButton.hidden = false;
+  drawerBody.innerHTML = reelReviewHtml(reel, { toolsReady: Boolean(database.reelTools?.ready) });
   showDrawer();
-  updateReelPreview();
+  setDrawerExpanded(true);
 }
 
-function reelForm(reel) {
-  const value = reel ?? {
-    id: "",
-    title: "",
-    originalSongTitle: "",
-    hookText: "같은 원곡, 전혀 다른 응원가",
-    endCardText: "전체 응원가는 프로필 링크에서",
-    postCaption: "",
-    status: "draft",
-    clips: [],
-    render: { status: "idle", progress: 0, phase: "대기" },
-  };
-  const render = value.render ?? { status: "idle", progress: 0, phase: "대기" };
-  const activeRender = ["queued", "rendering"].includes(render.status);
-  const canRender = Boolean(reel && value.clips.length && database.reelTools?.ready && !activeRender);
-  return `
-    <section class="form-section reel-studio-section">
-      <div class="reel-preview-shell" aria-label="세로 영상 자막 미리보기">
-        <div class="reel-preview-screen">
-          <div id="reel-preview-source" class="reel-preview-source">출처 · 영상마다 표시</div>
-          <div id="reel-preview-hook" class="reel-preview-hook">${escapeHtml(value.hookText || "첫 문장")}</div>
-          <div class="reel-preview-play">▶</div>
-          <div id="reel-preview-headline" class="reel-preview-headline">${escapeHtml(value.clips[0]?.headline || value.originalSongTitle || "응원가 제목")}</div>
-          <div id="reel-preview-lyrics" class="reel-preview-lyrics">${escapeHtml(value.clips[0]?.lyricsLines?.[0] || "가사 자막")}</div>
-          <div id="reel-preview-end" class="reel-preview-end">${escapeHtml(value.endCardText || "프로필 링크에서 더 보기")}</div>
-        </div>
-        <p>실제 렌더에서는 영상 위에 같은 위치로 출처와 가사가 들어가요.</p>
-      </div>
-      <div class="reel-project-fields">
-        <header class="form-section-header"><div><h3>프로젝트</h3><p>인스타 릴스와 유튜브 쇼츠에 함께 쓰는 9:16 영상이에요.</p></div></header>
-        <div class="form-grid">
-          <label class="field field-wide"><span>프로젝트 ID <small>생성 후 변경할 수 없음</small></span><input name="id" value="${escapeHtml(value.id)}" ${reel ? "readonly" : 'placeholder="비워두면 제목으로 자동 생성" pattern="[a-z0-9]+(?:-[a-z0-9]+)*"'} /></label>
-          <label class="field field-wide"><span>제작 제목</span><input name="title" value="${escapeHtml(value.title)}" required maxlength="200" placeholder="예: 같은 원곡을 쓰는 고려대·한화 응원가" /></label>
-          <label class="field"><span>공유 원곡</span><input name="originalSongTitle" value="${escapeHtml(value.originalSongTitle)}" maxlength="200" placeholder="예: 질풍가도" /></label>
-          <label class="field"><span>작업 상태</span><select name="status">${selectOptions(REEL_STATUS_LABELS, value.status)}</select></label>
-          <label class="field field-wide"><span>첫 화면 훅</span><input name="hookText" value="${escapeHtml(value.hookText)}" maxlength="240" placeholder="같은 노래인데 응원법은 이렇게 다릅니다" /></label>
-          <label class="field field-wide"><span>마지막 안내</span><input name="endCardText" value="${escapeHtml(value.endCardText)}" maxlength="240" /></label>
-          <label class="field field-wide"><span>게시물 본문 <small>선택</small></span><textarea name="postCaption" rows="5" maxlength="10000" placeholder="업로드할 때 복사할 소개와 사이트 유도 문구">${escapeHtml(value.postCaption)}</textarea></label>
-        </div>
-      </div>
-    </section>
-    <section class="form-section">
-      <header class="form-section-header"><div><h3>영상 클립</h3><p>위에서 아래 순서로 이어져요. 구간은 원본 영상 기준 초 단위예요.</p></div><button type="button" class="button button-secondary" data-add-reel-clip>${icons.plus}클립 추가</button></header>
-      <div id="reel-clip-list" class="reel-clip-list">${value.clips.map((clip, index) => reelClipEditor(clip, index)).join("") || `<div class="reel-empty-clips"><strong>아직 클립이 없어요</strong><p>URL과 사용할 구간을 입력해 첫 장면을 추가하세요.</p></div>`}</div>
-      <div class="reel-duration-summary"><span>예상 길이</span><strong id="reel-total-duration">${escapeHtml(formatDuration(reelDuration(value)))}</strong><small>쇼츠는 60초 안쪽을 권장해요.</small></div>
-    </section>
-    ${reel ? `<section class="form-section">
-      <header class="form-section-header"><div><h3>자동 렌더</h3><p>URL 영상을 내려받고 클립을 자른 뒤 출처·가사 자막을 합성해요.</p></div><button type="button" class="button button-primary" data-render-reel ${canRender ? "" : "disabled"}>${activeRender ? "렌더 중…" : "세로 영상 만들기"}</button></header>
-      ${!database.reelTools?.ready ? `<div class="tool-warning"><strong>렌더러 준비가 필요해요</strong><p>이 Mac에 ffmpeg와 yt-dlp를 설치하면 버튼이 활성화됩니다. 기획과 저장은 지금도 할 수 있어요.</p></div>` : ""}
-      ${render.status !== "idle" ? reelRenderCard(value) : `<p class="field-help">저장된 클립이 있으면 1080×1920 MP4로 만들 수 있어요.</p>`}
-    </section>` : `<section class="form-section"><p class="field-help">프로젝트를 먼저 저장하면 자동 렌더 버튼이 열려요.</p></section>`}`;
+function reelPlayerTime() {
+  const player = drawerBody.querySelector("#reel-player");
+  return player && Number.isFinite(player.currentTime) ? player.currentTime : null;
 }
 
-function reelClipEditor(clip = {}, index = 0) {
-  const id = clip.id || `clip-${Date.now().toString(36)}-${index + 1}`;
-  const songOptions = database.songs.map((song) => {
-    const organization = organizationById(song.organizationId);
-    return `<option value="${escapeHtml(song.id)}" ${clip.songId === song.id ? "selected" : ""}>${escapeHtml(organization?.name ?? "")}: ${escapeHtml(song.title)}</option>`;
-  }).join("");
-  const duration = Math.max(0, Number(clip.endSeconds ?? 8) - Number(clip.startSeconds ?? 0));
-  return `
-    <details class="reel-clip-card" data-reel-clip="${escapeHtml(id)}" open>
-      <summary>
-        <span class="video-slot-title"><span class="video-rank">${index + 1}</span><strong data-clip-summary>${escapeHtml(clip.headline || `클립 ${index + 1}`)}</strong></span>
-        <span class="reel-clip-summary-meta"><span data-clip-duration>${escapeHtml(formatDuration(duration))}</span><button type="button" class="clip-icon-button" data-move-clip="up" aria-label="클립 위로">↑</button><button type="button" class="clip-icon-button" data-move-clip="down" aria-label="클립 아래로">↓</button><button type="button" class="clip-icon-button is-danger" data-remove-reel-clip aria-label="클립 제거">×</button></span>
-      </summary>
-      <div class="reel-clip-fields">
-        <label class="field field-wide"><span>영상 URL</span><input data-reel-clip-field="sourceUrl" type="url" value="${escapeHtml(clip.sourceUrl ?? "")}" required placeholder="https://www.youtube.com/watch?v=..." /></label>
-        <label class="field"><span>시작 초</span><input data-reel-clip-field="startSeconds" type="number" min="0" max="86400" step="0.1" value="${escapeHtml(clip.startSeconds ?? 0)}" required /></label>
-        <label class="field"><span>종료 초</span><input data-reel-clip-field="endSeconds" type="number" min="0.1" max="86400" step="0.1" value="${escapeHtml(clip.endSeconds ?? 8)}" required /></label>
-        <label class="field field-wide"><span>연결 응원가 <small>선택</small></span><select data-reel-clip-field="songId"><option value="">연결하지 않음</option>${songOptions}</select></label>
-        <label class="field field-wide"><span>장면 제목</span><input data-reel-clip-field="headline" value="${escapeHtml(clip.headline ?? "")}" maxlength="160" placeholder="예: 고려대학교 — 민족의 아리아" /></label>
-        <label class="field field-wide"><span>화면 출처 <small>클립 재생 내내 표시</small></span><input data-reel-clip-field="attributionText" value="${escapeHtml(clip.attributionText ?? "")}" required maxlength="240" placeholder="YouTube @채널명 · 영상 제목" /></label>
-        <label class="field field-wide"><span>응원가 자막 <small>한 줄씩, 구간 안에 균등 배치</small></span><textarea data-reel-clip-field="lyricsLines" rows="4" maxlength="4000" placeholder="첫 번째 가사\n두 번째 가사">${escapeHtml(clip.lyricsLines?.join("\n") ?? "")}</textarea></label>
-        <label class="field"><span>세로 화면 중심</span><select data-reel-clip-field="crop"><option value="left" ${clip.crop === "left" ? "selected" : ""}>왼쪽</option><option value="center" ${!clip.crop || clip.crop === "center" ? "selected" : ""}>가운데</option><option value="right" ${clip.crop === "right" ? "selected" : ""}>오른쪽</option></select></label>
-      </div>
-    </details>`;
-}
-
-function reelRenderCard(reel) {
-  const render = reel.render;
-  const label = RENDER_STATUS_LABELS[render.status] ?? render.status;
-  return `<div class="reel-render-card ${render.status === "failed" ? "is-failed" : ""}">
-    <div><strong>${escapeHtml(label)}</strong><span>${Math.round(render.progress ?? 0)}%</span></div>
-    <div class="render-progress"><span style="width:${Math.max(0, Math.min(100, render.progress ?? 0))}%"></span></div>
-    <p>${escapeHtml(render.error || render.phase || "대기")}</p>
-    ${render.outputReady ? `<video controls playsinline preload="metadata" src="/api/reels/${encodeURIComponent(reel.id)}/output"></video><a class="button button-secondary" href="/api/reels/${encodeURIComponent(reel.id)}/output" download="${escapeHtml(reel.id)}.mp4">MP4 내려받기</a>` : ""}
-  </div>`;
-}
-
-function updateReelPreview() {
-  if (drawerState?.type !== "reel") return;
-  const formData = new FormData(entityForm);
-  const firstClip = drawerBody.querySelector("[data-reel-clip]");
-  const clipValue = (name) => firstClip?.querySelector(`[data-reel-clip-field="${name}"]`)?.value.trim() ?? "";
-  const firstLyric = clipValue("lyricsLines").split("\n").map((line) => line.trim()).find(Boolean);
-  const setText = (id, value) => {
-    const element = document.querySelector(id);
-    if (element) element.textContent = value;
-  };
-  setText("#reel-preview-hook", String(formData.get("hookText") || "첫 문장"));
-  setText("#reel-preview-headline", clipValue("headline") || String(formData.get("originalSongTitle") || "응원가 제목"));
-  setText("#reel-preview-source", `출처 · ${clipValue("attributionText") || "영상마다 표시"}`);
-  setText("#reel-preview-lyrics", firstLyric || "가사 자막");
-  setText("#reel-preview-end", String(formData.get("endCardText") || "프로필 링크에서 더 보기"));
-  let total = 0;
-  drawerBody.querySelectorAll("[data-reel-clip]").forEach((card, index) => {
-    const start = Number.parseFloat(card.querySelector('[data-reel-clip-field="startSeconds"]').value) || 0;
-    const end = Number.parseFloat(card.querySelector('[data-reel-clip-field="endSeconds"]').value) || 0;
-    const duration = Math.max(0, end - start);
-    total += duration;
-    card.querySelector(".video-rank").textContent = index + 1;
-    card.querySelector("[data-clip-duration]").textContent = formatDuration(duration);
-    const headline = card.querySelector('[data-reel-clip-field="headline"]').value.trim();
-    card.querySelector("[data-clip-summary]").textContent = headline || `클립 ${index + 1}`;
+async function saveReel() {
+  const reel = reelById(drawerState.id);
+  const changes = captureReelChanges(new FormData(entityForm), reel);
+  const result = await api(`/api/reels/${encodeURIComponent(drawerState.id)}`, {
+    method: "PUT",
+    body: { changes, expectedRevision: drawerState.revision },
   });
-  setText("#reel-total-duration", formatDuration(total));
+  drawerState.revision = result.reel.revision;
+  drawerState.dirty = false;
+  return { result, editCount: changes.edits.length };
+}
+
+async function submitReelRequest(button) {
+  const container = button.closest(".reel-slot-request, .reel-general-request");
+  const noteField = container.querySelector("[data-request-note]");
+  const note = noteField.value.trim();
+  if (!note) {
+    noteField.focus();
+    toast("요청 내용을 입력해 주세요.", "error");
+    return;
+  }
+  const target = button.dataset.submitRequest || null;
+  const attachTime = container.querySelector("[data-request-attach-time]")?.checked;
+  const time = target ? Number.parseFloat(button.dataset.requestTime) : (attachTime ? reelPlayerTime() : null);
+  setBusy(true, "요청 저장 중");
+  try {
+    const { reel } = await api(`/api/reels/${encodeURIComponent(drawerState.id)}/requests`, {
+      method: "POST",
+      body: { target, time: Number.isFinite(time) ? time : null, note },
+    });
+    afterReelRequestChange(reel);
+    noteField.value = "";
+    if (target) container.hidden = true;
+    toast("수정 요청을 남겼어요. 채팅으로 알려 주면 반영할게요.");
+  } catch (error) {
+    showError(error);
+  } finally {
+    setBusy(false);
+  }
+}
+
+async function withdrawReelRequest(requestId) {
+  setBusy(true, "요청 취소 중");
+  try {
+    const { reel } = await api(`/api/reels/${encodeURIComponent(drawerState.id)}/requests/${encodeURIComponent(requestId)}`, { method: "DELETE" });
+    afterReelRequestChange(reel);
+    toast("요청을 취소했어요.");
+  } catch (error) {
+    showError(error);
+  } finally {
+    setBusy(false);
+  }
+}
+
+// Requests are separate writes, so keep the in-progress form and only refresh the request list and revision.
+function afterReelRequestChange(reel) {
+  const index = database.reels.findIndex(({ id }) => id === reel.id);
+  if (index >= 0) database.reels[index] = reel;
+  drawerState.revision = reel.revision;
+  drawerSubtitle.textContent = `${reel.id} · ${REEL_STATUS_LABELS[reel.status]} · rev ${reel.revision}`;
+  const list = drawerBody.querySelector("#reel-request-list");
+  if (list) list.innerHTML = requestListHtml(reel);
+  const status = entityForm.elements.namedItem("status");
+  if (status && !drawerState.dirty) status.value = reel.status;
+  if (currentView === "reels") renderCurrentView();
 }
 
 function showDrawer() {
@@ -1592,7 +1506,10 @@ function showDrawer() {
   setDrawerExpanded(false);
   drawerLayer.hidden = false;
   document.body.style.overflow = "hidden";
-  window.setTimeout(() => [...drawerBody.querySelectorAll("input:not([readonly]), select, textarea")].find((field) => field.getClientRects().length > 0)?.focus(), 30);
+  // The reel review opens on its video, so it keeps the drawer scrolled to the top instead of focusing a field.
+  if (drawerState?.type !== "reel") {
+    window.setTimeout(() => [...drawerBody.querySelectorAll("input:not([readonly]), select, textarea")].find((field) => field.getClientRects().length > 0)?.focus(), 30);
+  }
 }
 
 async function attemptCloseDrawer() {
@@ -1687,33 +1604,6 @@ function captureSong() {
   };
 }
 
-function captureReel() {
-  const formData = new FormData(entityForm);
-  const clips = [...drawerBody.querySelectorAll("[data-reel-clip]")].map((card) => {
-    const field = (name) => card.querySelector(`[data-reel-clip-field="${name}"]`).value;
-    return {
-      id: card.dataset.reelClip,
-      sourceUrl: field("sourceUrl").trim(),
-      startSeconds: Number.parseFloat(field("startSeconds")),
-      endSeconds: Number.parseFloat(field("endSeconds")),
-      songId: field("songId"),
-      headline: field("headline").trim(),
-      attributionText: field("attributionText").trim(),
-      lyricsLines: field("lyricsLines").replace(/\r\n/gu, "\n").split("\n").map((line) => line.trim()).filter(Boolean),
-      crop: field("crop"),
-    };
-  });
-  return {
-    id: String(formData.get("id") ?? "").trim(),
-    title: String(formData.get("title") ?? "").trim(),
-    originalSongTitle: String(formData.get("originalSongTitle") ?? "").trim(),
-    hookText: String(formData.get("hookText") ?? "").trim(),
-    endCardText: String(formData.get("endCardText") ?? "").trim(),
-    postCaption: String(formData.get("postCaption") ?? ""),
-    status: String(formData.get("status") ?? "draft"),
-    clips,
-  };
-}
 
 async function saveDrawerEntity({ next = false } = {}) {
   if (!drawerState || busy) return;
@@ -1766,17 +1656,8 @@ async function saveDrawerEntity({ next = false } = {}) {
         toast(`로컬 사이트에도 반영했어요. · ${result.release.releaseId}`);
       }
     } else {
-      const reel = captureReel();
-      if (drawerState.mode === "create") {
-        await api("/api/reels", { method: "POST", body: { reel } });
-        toast("새 릴스 프로젝트를 만들었어요.");
-      } else {
-        await api(`/api/reels/${encodeURIComponent(drawerState.id)}`, {
-          method: "PUT",
-          body: { reel, expectedRevision: drawerState.revision },
-        });
-        toast("릴스 프로젝트를 저장했어요.");
-      }
+      const { editCount } = await saveReel();
+      toast(editCount ? `문구 ${editCount}곳을 저장했어요. 다시 렌더하면 영상에 반영돼요.` : "릴스를 저장했어요.");
     }
     if (isSong && !drawerState.pendingDraft) clearSongDraft();
     drawerState.dirty = false;
@@ -1786,6 +1667,10 @@ async function saveDrawerEntity({ next = false } = {}) {
       if (!next) setSongTab(tab);
       setDrawerExpanded(expanded);
       drawerBody.querySelector("#song-draft-status").textContent = next ? "다음 곡을 편집하고 있어요." : "저장 완료 · 계속 편집할 수 있어요.";
+    } else if (drawerState.type === "reel") {
+      const reelId = drawerState.id;
+      await loadState();
+      openReelDrawer(reelId);
     } else {
       closeDrawer();
       await loadState();
@@ -1860,7 +1745,7 @@ async function deleteReel(id) {
   if (!reel || busy) return;
   const confirmed = await askConfirm({
     title: `${reel.title}을 삭제할까요?`,
-    message: "릴스 기획 데이터가 목록에서 제거됩니다. 이미 생성된 로컬 렌더 파일은 자동으로 지우지 않아요.",
+    message: "후보 데이터와 렌더된 영상이 함께 지워져요.",
     confirmLabel: "릴스 삭제",
     phrase: reel.title,
     danger: true,
@@ -1868,10 +1753,7 @@ async function deleteReel(id) {
   if (!confirmed) return;
   setBusy(true, "삭제 중");
   try {
-    await api(`/api/reels/${encodeURIComponent(id)}`, {
-      method: "DELETE",
-      body: { expectedRevision: reel.revision },
-    });
+    await api(`/api/reels/${encodeURIComponent(id)}`, { method: "DELETE" });
     if (drawerState?.type === "reel" && drawerState.id === id) closeDrawer();
     await loadState();
     toast(`${reel.title}을 삭제했어요.`);
@@ -1883,21 +1765,18 @@ async function deleteReel(id) {
 }
 
 async function requestReelRender() {
-  if (drawerState?.type !== "reel" || drawerState.mode !== "edit" || busy) return;
-  if (drawerState.dirty) {
-    toast("렌더링하기 전에 변경 내용을 먼저 저장해 주세요.", "error");
-    return;
-  }
+  if (drawerState?.type !== "reel" || busy) return;
   const id = drawerState.id;
-  setBusy(true, "렌더 시작 중");
+  setBusy(true, drawerState.dirty ? "저장하고 렌더 시작 중" : "렌더 시작 중");
   try {
+    if (drawerState.dirty) await saveReel();
     const result = await api(`/api/reels/${encodeURIComponent(id)}?action=render`, {
       method: "POST",
       body: { expectedRevision: drawerState.revision },
     });
     await loadState({ render: false });
     openReelDrawer(id);
-    toast(result.started ? "영상 렌더링을 시작했어요." : "이미 이 프로젝트를 렌더링하고 있어요.");
+    toast(result.started ? "렌더를 시작했어요. 1~3분 걸려요." : "이미 렌더 중이에요.");
   } catch (error) {
     showError(error);
   } finally {
@@ -2792,13 +2671,10 @@ viewRoot.addEventListener("click", (event) => {
   }
   const createOrganizationButton = target.closest("[data-create-organization]");
   const createSongButton = target.closest("[data-create-song]");
-  const createReelButton = target.closest("[data-create-reel]");
   const editOrganizationButton = target.closest("[data-edit-organization]");
   const editSongButton = target.closest("[data-edit-song]");
-  const editReelButton = target.closest("[data-edit-reel]");
   const deleteOrganizationButton = target.closest("[data-delete-organization]");
   const deleteSongButton = target.closest("[data-delete-song]");
-  const deleteReelButton = target.closest("[data-delete-reel]");
   const organizationRow = target.closest("[data-organization-row]");
   const songRow = target.closest("[data-song-row]");
   const reelRow = target.closest("[data-reel-row]");
@@ -2823,13 +2699,10 @@ viewRoot.addEventListener("click", (event) => {
   else if (publishSongButton) publishSongIds([publishSongButton.dataset.publishSong]);
   else if (createOrganizationButton) openOrganizationDrawer();
   else if (createSongButton) openSongDrawer();
-  else if (createReelButton) openReelDrawer();
   else if (editOrganizationButton) openOrganizationDrawer(editOrganizationButton.dataset.editOrganization);
   else if (editSongButton) openSongDrawer(editSongButton.dataset.editSong);
-  else if (editReelButton) openReelDrawer(editReelButton.dataset.editReel);
   else if (deleteOrganizationButton) deleteOrganization(deleteOrganizationButton.dataset.deleteOrganization);
   else if (deleteSongButton) deleteSong(deleteSongButton.dataset.deleteSong);
-  else if (deleteReelButton) deleteReel(deleteReelButton.dataset.deleteReel);
   else if (target.closest("[data-bulk-request-enrichment]")) bulkRequestEnrichment();
   else if (target.closest("[data-clear-song-selection]")) {
     selectedSongIds.clear();
@@ -2922,8 +2795,7 @@ viewRoot.addEventListener("change", (event) => {
     updateSongStage(event.target.dataset.inlineSongStage, event.target.value, event.target);
   }
   if (event.target.id === "reel-status-filter") filters.reelStatus = event.target.value;
-  if (event.target.id === "reel-render-filter") filters.reelRenderStatus = event.target.value;
-  if (["reel-status-filter", "reel-render-filter"].includes(event.target.id)) applyReelFilters();
+  if (event.target.id === "reel-status-filter") applyReelFilters();
   if (event.target.id === "bulk-song-stage" && event.target.value) {
     const value = event.target.value;
     event.target.value = "";
@@ -3008,7 +2880,6 @@ entityForm.addEventListener("input", (event) => {
     }
     updateOrganizationPreview();
   }
-  if (drawerState.type === "reel") updateReelPreview();
   if (drawerState.type === "song") {
     if (event.target.matches('[data-video-field="sourceUrl"]')) queueVideoMetadata(event.target.closest("[data-video-slot]"));
     if (["descriptionText", "lyrics"].includes(event.target.name)) updateSongPreviews();
@@ -3021,7 +2892,6 @@ entityForm.addEventListener("change", () => {
   if (!drawerState || busy) return;
   drawerState.dirty = true;
   if (drawerState.type === "organization") updateOrganizationPreview();
-  if (drawerState.type === "reel") updateReelPreview();
   if (drawerState.type === "song") persistSongDraft();
 });
 
@@ -3060,34 +2930,26 @@ drawerBody.addEventListener("click", (event) => {
     if (id) playButton.outerHTML = `<iframe class="song-video-player" src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&start=${youtubeStartSeconds(source)}" title="선택한 영상 재생" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
     return;
   }
-  if (event.target.closest("[data-add-reel-clip]")) {
-    const list = document.querySelector("#reel-clip-list");
-    list.querySelector(".reel-empty-clips")?.remove();
-    const index = list.querySelectorAll("[data-reel-clip]").length;
-    list.insertAdjacentHTML("beforeend", reelClipEditor({ id: `clip-${Date.now().toString(36)}`, startSeconds: 0, endSeconds: 8, crop: "center" }, index));
-    drawerState.dirty = true;
-    updateReelPreview();
-    list.lastElementChild?.querySelector('[data-reel-clip-field="sourceUrl"]')?.focus();
+  const seekButton = event.target.closest("[data-seek]");
+  if (seekButton) {
+    const player = drawerBody.querySelector("#reel-player");
+    if (player) {
+      player.currentTime = Math.max(0, Number.parseFloat(seekButton.dataset.seek) || 0);
+      player.play().catch(() => {});
+    }
     return;
   }
-  const removeClipButton = event.target.closest("[data-remove-reel-clip]");
-  if (removeClipButton) {
-    event.preventDefault();
-    removeClipButton.closest("[data-reel-clip]").remove();
-    drawerState.dirty = true;
-    updateReelPreview();
+  const slotRequestButton = event.target.closest("[data-open-slot-request]");
+  if (slotRequestButton) {
+    const panel = slotRequestButton.closest("[data-slot]").querySelector(".reel-slot-request");
+    panel.hidden = !panel.hidden;
+    if (!panel.hidden) panel.querySelector("textarea").focus();
     return;
   }
-  const moveClipButton = event.target.closest("[data-move-clip]");
-  if (moveClipButton) {
-    event.preventDefault();
-    const card = moveClipButton.closest("[data-reel-clip]");
-    if (moveClipButton.dataset.moveClip === "up" && card.previousElementSibling) card.parentElement.insertBefore(card, card.previousElementSibling);
-    if (moveClipButton.dataset.moveClip === "down" && card.nextElementSibling) card.parentElement.insertBefore(card.nextElementSibling, card);
-    drawerState.dirty = true;
-    updateReelPreview();
-    return;
-  }
+  const submitRequestButton = event.target.closest("[data-submit-request]");
+  if (submitRequestButton) { submitReelRequest(submitRequestButton); return; }
+  const withdrawButton = event.target.closest("[data-withdraw-request]");
+  if (withdrawButton) { withdrawReelRequest(withdrawButton.dataset.withdrawRequest); return; }
   if (event.target.closest("[data-insert-note]")) {
     const input = document.querySelector("#description-input");
     const start = input.selectionStart;
@@ -3205,14 +3067,25 @@ window.setInterval(async () => {
   }
 }, 2500);
 
+// While a render runs, refresh quietly: only the list rows and the open drawer's render card change.
+// The player is left alone (so playback never stops) until a new render finishes.
 window.setInterval(async () => {
   const hasActiveRender = database.reels?.some((reel) => ["queued", "rendering"].includes(reel.render?.status));
-  if (!hasActiveRender || busy || drawerState?.dirty || originalOrderDirty() || reelPollInProgress) return;
+  if (!hasActiveRender || busy || originalOrderDirty() || reelPollInProgress) return;
   reelPollInProgress = true;
-  const openReelId = drawerState?.type === "reel" ? drawerState.id : null;
   try {
-    await loadState();
-    if (openReelId && reelById(openReelId)) openReelDrawer(openReelId);
+    const previous = new Map(database.reels.map((reel) => [reel.id, reel.render?.completedAt ?? null]));
+    const state = await api("/api/state");
+    database.reels = state.reels;
+    database.reelTools = state.reelTools;
+    reelCount.textContent = database.reels.length;
+    if (currentView === "reels") renderCurrentView();
+    const reel = drawerState?.type === "reel" ? reelById(drawerState.id) : null;
+    if (reel) {
+      drawerBody.querySelector("#reel-render-slot").innerHTML = renderCardHtml(reel, { toolsReady: Boolean(database.reelTools?.ready) });
+      const finishedNewRender = reel.render?.outputReady && reel.render.completedAt !== previous.get(reel.id);
+      if (finishedNewRender) drawerBody.querySelector("#reel-player-slot").innerHTML = playerHtml(reel);
+    }
   } catch (error) {
     showError(error);
   } finally {

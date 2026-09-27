@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { EditorialError, EditorialStore } from "./content-editorial-store.mjs";
 import { ContentJobStore } from "./content-job-store.mjs";
 import { ContentReleaseStore } from "./content-release-store.mjs";
-import { ReelStore, validateReel } from "./reel-store.mjs";
+import { ReelStore } from "./reel-store.mjs";
 import { detectReelTools, renderReel } from "./reel-renderer.mjs";
 import { fetchYouTubeMetadata } from "./youtube-metadata.mjs";
 import { readOriginalSongCatalog, saveOriginalSongOrder } from "./original-song-order.mjs";
@@ -42,6 +42,7 @@ const staticFiles = new Map([
   ["/priority.js", { filePath: path.join(adminDirectory, "priority.js"), type: "text/javascript; charset=utf-8" }],
   ["/workbench.js", { filePath: path.join(adminDirectory, "workbench.js"), type: "text/javascript; charset=utf-8" }],
   ["/song-editor.js", { filePath: path.join(adminDirectory, "song-editor.js"), type: "text/javascript; charset=utf-8" }],
+  ["/reel-review.js", { filePath: path.join(adminDirectory, "reel-review.js"), type: "text/javascript; charset=utf-8" }],
   ["/styles.css", { filePath: path.join(adminDirectory, "styles.css"), type: "text/css; charset=utf-8" }],
   ["/shared/inline-notes.mjs", { filePath: path.join(sharedDirectory, "inline-notes.mjs"), type: "text/javascript; charset=utf-8" }],
   ["/shared/youtube.mjs", { filePath: path.join(sharedDirectory, "youtube.mjs"), type: "text/javascript; charset=utf-8" }],
@@ -452,43 +453,47 @@ async function handleApi(request, response, url) {
     return sendJson(response, 200, result);
   }
 
-  if (url.pathname === "/api/reels" && request.method === "POST") {
-    const body = await readRequestJson(request);
-    const reel = await withMutation(() => reelStore.create(body.reel));
-    return sendJson(response, 201, { reel });
-  }
-
   const reelOutputMatch = url.pathname.match(/^\/api\/reels\/([a-z0-9-]+)\/output$/u);
   if (reelOutputMatch && request.method === "GET") {
     await reelStore.get(reelOutputMatch[1]);
     return sendVideo(request, response, reelStore.outputPath(reelOutputMatch[1]));
   }
 
+  const reelRequestsMatch = url.pathname.match(/^\/api\/reels\/([a-z0-9-]+)\/requests$/u);
+  if (reelRequestsMatch && request.method === "POST") {
+    const body = await readRequestJson(request);
+    const result = await withMutation(() => reelStore.addRequest(reelRequestsMatch[1], body));
+    return sendJson(response, 201, result);
+  }
+  const reelRequestMatch = url.pathname.match(/^\/api\/reels\/([a-z0-9-]+)\/requests\/([a-z0-9-]+)$/u);
+  if (reelRequestMatch && request.method === "DELETE") {
+    const reel = await withMutation(() => reelStore.withdrawRequest(reelRequestMatch[1], reelRequestMatch[2]));
+    return sendJson(response, 200, { reel });
+  }
+
   const reelMatch = url.pathname.match(/^\/api\/reels\/([a-z0-9-]+)$/u);
   if (reelMatch && request.method === "PUT") {
     const body = await readRequestJson(request);
-    const reel = await withMutation(() => reelStore.save(reelMatch[1], body.reel, body.expectedRevision));
+    const reel = await withMutation(() => reelStore.save(reelMatch[1], body.changes, body.expectedRevision));
     return sendJson(response, 200, { reel });
   }
   if (reelMatch && request.method === "POST" && url.searchParams.get("action") === "render") {
     const body = await readRequestJson(request);
     const reel = await reelStore.get(reelMatch[1]);
     if (reel.revision !== body.expectedRevision) {
-      throw new EditorialError("REVISION_CONFLICT", "릴스 프로젝트가 변경되었습니다. 새로고침한 뒤 다시 시도해 주세요.", 409);
+      throw new EditorialError("REVISION_CONFLICT", "릴스가 변경되었습니다. 새로고침한 뒤 다시 시도해 주세요.", 409);
     }
     if (!detectReelTools().ready) {
-      throw new EditorialError("REEL_TOOLS_MISSING", "영상 렌더링에는 ffmpeg와 yt-dlp 설치가 필요합니다.", 503);
+      throw new EditorialError("REEL_TOOLS_MISSING", "렌더에는 ffmpeg, ffprobe, yt-dlp, swift가 필요합니다.", 503);
     }
-    validateReel(reel, { requireRenderable: true });
     if (!activeReelRenders.has(reel.id)) {
-      await reelStore.writeRenderStatus(reel.id, { status: "queued", progress: 0, phase: "렌더 대기", error: null, outputReady: false });
+      await reelStore.writeRenderStatus(reel.id, { status: "queued", progress: 0, phase: "렌더 대기", error: null });
     }
     const started = startReelRender(reel.id);
     return sendJson(response, started ? 202 : 200, { started, render: await reelStore.readRenderStatus(reel.id) });
   }
   if (reelMatch && request.method === "DELETE") {
-    const body = await readRequestJson(request);
-    const result = await withMutation(() => reelStore.delete(reelMatch[1], body.expectedRevision));
+    const result = await withMutation(() => reelStore.delete(reelMatch[1]));
     return sendJson(response, 200, result);
   }
 
@@ -520,6 +525,8 @@ async function handleRequest(request, response) {
 }
 
 await Promise.all([store.initialize(), jobStore.initialize(), reelStore.initialize(), releaseStore.initialize()]);
+const interruptedRenders = await reelStore.recoverInterruptedRenders();
+if (interruptedRenders.length) console.log(`중단된 렌더를 실패로 정리했습니다: ${interruptedRenders.join(", ")}`);
 const server = createServer(handleRequest);
 server.listen(port, host, () => {
   console.log("응원가 콘텐츠 Admin");

@@ -68,17 +68,17 @@ npm run content:unpublish -- <song-id> [song-id...]
 npm run content:validate
 ```
 
-## 릴스·쇼츠 제작
+## 릴스 검토
 
-Admin의 `릴스 제작`에서는 영상 URL과 원본 기준 시작·종료 구간을 클립 순서대로 입력할 수 있습니다. 각 클립에는 연결 응원가, 장면 제목, 재생 내내 보일 출처 문구, 한 줄씩 전환될 응원가 가사와 세로 크롭 중심을 저장합니다. 저장 후 `세로 영상 만들기`를 누르면 URL의 지정 구간만 받아 1080×1920 H.264/AAC MP4로 합성합니다.
-
-렌더에는 `ffmpeg`와 `yt-dlp`가 필요합니다. 현재 개발 Mac에는 설치되어 있습니다. CLI로 직접 렌더하려면 다음 명령을 사용합니다.
+릴스는 Admin에서 새로 만들지 않습니다. Claude가 기획·스펙 작성·렌더까지 마친 후보를 올리면, 사용자가 Admin의 `릴스 검토`에서 영상을 보며 화면 문구를 바로 고치거나 수정 요청을 남기고, 채팅으로 알려 주면 Claude가 반영합니다.
 
 ```bash
-npm run reels:render -- <reel-id>
+npm run reels:review -- requests          # 열린 수정 요청 보기
+npm run reels:review -- show <reel-id>    # 화면 문구와 타임코드
+npm run reels:render -- <reel-id>         # 렌더
 ```
 
-기획 데이터는 `content/production/reels/`에 버전 관리되고, 다운로드 캐시와 결과 MP4는 Git에서 제외되는 `.local/`에 저장됩니다. 자세한 제작 규칙은 [릴스·쇼츠 제작 도구](docs/REELS_WORKFLOW.md)를 참고하세요.
+후보 데이터는 `content/production/reels/`에 버전 관리되고, 원본 구간·오디오·폰트 캐시와 결과 MP4는 Git에서 제외되는 `.local/`에 저장됩니다. 렌더에는 `ffmpeg`, `ffprobe`, `yt-dlp`, `swift`가 필요합니다. 자세한 흐름과 스펙 형식은 [릴스 제작·검토 흐름](docs/REELS_WORKFLOW.md), 에이전트용 작업 기준과 요청 처리 절차는 [릴스 제작 에이전트 지침](docs/REELS_AGENT_GUIDE.md)을 참고하세요.
 
 ## 곡 주소와 공유 미리보기
 
@@ -98,7 +98,7 @@ npm run reels:render -- <reel-id>
 - `content/releases/`: 사용자가 로컬 사이트에 공개한 불변 릴리스
 - `src/data/generated/catalog.json`: 현재 로컬 사이트가 읽는 공개 카탈로그
 - `src/events/korea-yonsei-games-2026/eventCuration.json`: 고연전 이벤트 큐와 Admin 작업 우선순위 기준
-- `content/production/reels/`: 릴스·쇼츠 기획 데이터
+- `content/production/reels/`: 릴스 후보(렌더 스펙, 검토 상태, 수정 요청)
 - `admin/`: 로컬 콘텐츠 편집 화면
 
 현재 필드와 입력 순서는 [data/README.md](data/README.md)를 참고하세요. 차기 편집 데이터와 배포 흐름은 [콘텐츠 수집·편집·배포 운영 규칙](docs/CONTENT_WORKFLOW.md)을 따릅니다.
@@ -114,7 +114,8 @@ npm run reels:render -- <reel-id>
 | `npm run typecheck` | TypeScript 검사 |
 | `npm run build` | 프로덕션 빌드 |
 | `npm run check` | 위 세 검사를 한 번에 실행 |
-| `npm run reels:render -- <reel-id>` | 저장된 릴스 프로젝트를 MP4로 렌더 |
+| `npm run reels:render -- <reel-id>` | 릴스 후보를 MP4로 렌더 |
+| `npm run reels:review -- <command>` | 릴스 후보 등록·수정 요청 확인·해결 |
 | `npm run share:images` | 곡별 공유 미리보기 이미지를 `public/og/`에 생성 |
 
 원본 Figma 파일: <https://www.figma.com/design/tBEvz22FWSKS0OngtoO2Um/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C>

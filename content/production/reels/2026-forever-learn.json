@@ -1,0 +1,186 @@
+{
+  "id": "2026-forever-learn",
+  "title": "FOREVER · 연대 응원단이 부르는 고대 응원가",
+  "concept": "라이벌 인정: 연대 응원단이 이끄는 고려대 〈FOREVER〉 (하늘 끝까지 편과 짝)",
+  "caption": "이번엔 연대가 고대 응원가를.\n9.22 합동응원전 교환 응원, 연대 응원단이 이끈 고려대 〈FOREVER〉. 워워부터 FOREVER까지 그대로.\n서로의 노래를 불러주는 사이, 영원한 라이벌이자 친구.\n\n영상: 디카츄의 사진창고\n\n#연고전 #고연전 #FOREVER #합동응원 #교환응원",
+  "status": "revised",
+  "spec": {
+    "color": "blue",
+    "credit": "영상 디카츄의 사진창고",
+    "segments": [
+      {
+        "source": "https://www.youtube.com/watch?v=Wyp-1N68Tas",
+        "start": 226.6,
+        "end": 287.5,
+        "grade": "blue",
+        "punches": [
+          {
+            "t": 35.6
+          },
+          {
+            "t": 48.6
+          }
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "t0": 0,
+        "t1": 3,
+        "y": 830,
+        "dim": true,
+        "items": [
+          {
+            "style": "kicker",
+            "text": "9.22 합동응원전 · 교환 응원"
+          },
+          {
+            "style": "big",
+            "text": "이번엔 연대가\n고대 응원가를"
+          },
+          {
+            "style": "label",
+            "text": "연대 응원단 × 고려대 〈FOREVER〉",
+            "color": "red"
+          }
+        ]
+      },
+      {
+        "t0": 55.7,
+        "t1": 60.9,
+        "y": 860,
+        "dim": true,
+        "items": [
+          {
+            "style": "kicker",
+            "text": "영원한 라이벌이자 친구"
+          },
+          {
+            "style": "big",
+            "text": "연대여\n더 높은 꿈을 고대하라"
+          },
+          {
+            "style": "sub",
+            "text": "양교 응원가 예습은 프로필 링크에서"
+          }
+        ]
+      }
+    ],
+    "statusLines": [],
+    "lyrics": [
+      {
+        "t0": 3.1,
+        "t1": 10,
+        "text": "워워 워 워워워 워 워워 워",
+        "label": "연대 응원단이 이끄는 떼창 · 어깨동무"
+      },
+      {
+        "t0": 10.1,
+        "t1": 16,
+        "text": "워 워워 워 워 워워워 워"
+      },
+      {
+        "t0": 16.1,
+        "t1": 23,
+        "text": "워워 워 워워워 워 워워 워"
+      },
+      {
+        "t0": 23.1,
+        "t1": 29,
+        "text": "워 워워 워 워 워"
+      },
+      {
+        "t0": 29.1,
+        "t1": 35.5,
+        "text": "우리의 함성은 신화가 되리라"
+      },
+      {
+        "t0": 35.6,
+        "t1": 42,
+        "text": "울려라 이곳에 FOREVER"
+      },
+      {
+        "t0": 42.1,
+        "t1": 48.5,
+        "text": "우리의 함성은 신화가 되리라"
+      },
+      {
+        "t0": 48.6,
+        "t1": 55.5,
+        "text": "울려라 이곳에 FOREVER"
+      }
+    ],
+    "bands": [
+      {
+        "t0": 3,
+        "t1": 55.6
+      }
+    ],
+    "flashes": [
+      {
+        "t": 35.6,
+        "a": 0.25
+      },
+      {
+        "t": 48.6,
+        "a": 0.25
+      }
+    ],
+    "dims": []
+  },
+  "requests": [
+    {
+      "id": "rq-muilcdbn-e371",
+      "target": null,
+      "time": 0,
+      "note": "얘도 고려대 응원단의 하늘끝까지 처럼 연세대 응원단의 FOREVER로 가자",
+      "status": "resolved",
+      "createdAt": "2026-09-26T16:15:20.435Z",
+      "resolvedAt": "2026-09-26T16:18:31.492Z",
+      "resolution": "연대 응원단이 부르는 고대 FOREVER로 바꿈: 하늘 끝까지 편과 짝을 이루는 라이벌 인정 구성(도입 '이번엔 연대가 고대 응원가를', 엔딩 '서로의 노래를 불러주는 사이')"
+    },
+    {
+      "id": "rq-muilohd8-d715",
+      "target": null,
+      "time": 27.5,
+      "note": "앞뒤로 영상 분량을 더 늘려도 될거같음.\n워워워워워 워워워워 어꺠동무\n워워워워 워워워워\n우리의 함성은 신하가 되리라 울려라 이곳에 포에버\n우리의 함성은 신화가 되리라 울려라 이곳에 포에버\n여기까지",
+      "status": "resolved",
+      "createdAt": "2026-09-26T16:24:45.548Z",
+      "resolvedAt": "2026-09-26T16:33:48.107Z",
+      "resolution": "226.6~285.5초로 확장(58.9초): 워워 네 소절(첫 소절 '어깨동무' 라벨) → 후렴 두 번 → 두 번째 '울려라 이곳에 FOREVER'에서 끝. 두 FOREVER에 줌 펀치."
+    },
+    {
+      "id": "rq-muilpcdd-ac0a",
+      "target": "lyrics.2.label",
+      "time": 16.2,
+      "note": "이건 없애도 될듯",
+      "status": "resolved",
+      "createdAt": "2026-09-26T16:25:25.729Z",
+      "resolvedAt": "2026-09-26T16:33:48.223Z",
+      "resolution": "'FOREVER까지 완벽' 라벨 삭제"
+    },
+    {
+      "id": "rq-muilpjya-2c00",
+      "target": "lyrics.1.label",
+      "time": 9.7,
+      "note": "이것도 없애자",
+      "status": "resolved",
+      "createdAt": "2026-09-26T16:25:35.554Z",
+      "resolvedAt": "2026-09-26T16:33:48.334Z",
+      "resolution": "'고대 가사도 그대로' 라벨 삭제"
+    },
+    {
+      "id": "rq-muim27ox-9c71",
+      "target": "stacks.1.items.1.text",
+      "time": 55.7,
+      "note": "이걸 조금더 보여주면 좋겠는데? 2초정도 더",
+      "status": "resolved",
+      "createdAt": "2026-09-26T16:35:26.193Z",
+      "resolvedAt": "2026-09-26T17:10:23.758Z",
+      "resolution": "영상 끝을 2초 늘려(60.9초) 엔딩 '연대여 / 더 높은 꿈을 고대하라'를 약 5초 동안 보여 줌"
+    }
+  ],
+  "revision": 19,
+  "createdAt": "2026-09-26T15:40:57.970Z",
+  "updatedAt": "2026-09-26T17:13:48.157Z"
+}

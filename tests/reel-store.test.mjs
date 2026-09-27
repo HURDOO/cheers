@@ -1,110 +1,166 @@
 import assert from "node:assert/strict";
-import { mkdtemp } from "node:fs/promises";
+import { mkdtemp, readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { EditorialError } from "../scripts/content-editorial-store.mjs";
-import { buildAssSubtitles } from "../scripts/reel-renderer.mjs";
-import { ReelStore, reelDuration, validateReel } from "../scripts/reel-store.mjs";
+import { buildFilterGraph } from "../scripts/reel-renderer.mjs";
+import { ReelStore, specDuration, textSlots } from "../scripts/reel-store.mjs";
 
 async function fixture() {
   const projectRoot = await mkdtemp(path.join(tmpdir(), "cheers-reel-test-"));
   return { projectRoot, store: new ReelStore(projectRoot) };
 }
 
-const sampleInput = {
-  id: "shared-original-demo",
-  title: "같은 원곡 응원가 모음",
-  originalSongTitle: "테스트 원곡",
-  hookText: "같은 멜로디가 이렇게 달라집니다",
-  endCardText: "전체 응원가는 프로필 링크에서",
-  postCaption: "테스트 게시물",
-  status: "ready",
-  clips: [
-    {
-      id: "clip-one",
-      songId: "first-song",
-      sourceUrl: "https://www.youtube.com/watch?v=abcdefghijk",
-      startSeconds: 12.5,
-      endSeconds: 20,
-      headline: "첫 번째 응원가",
-      attributionText: "YouTube @첫채널 · 첫 영상",
-      lyricsLines: ["첫 줄", "둘째 줄"],
-      crop: "center",
+function candidate(overrides = {}) {
+  return {
+    id: "demo-reel",
+    title: "데모 릴스",
+    concept: "테스트 컨셉",
+    caption: "캡션 #태그",
+    spec: {
+      color: "red",
+      credit: "영상 테스트 채널",
+      segments: [
+        { source: "https://www.youtube.com/watch?v=abcdefghijk", start: 10, end: 16, grade: "red", punches: [{ t: 4, shake: true }] },
+        { source: "https://www.youtube.com/watch?v=lmnopqrstuv", start: 100, end: 104, grade: "blue" },
+      ],
+      stacks: [{ t0: 0, t1: 2.5, y: 830, items: [{ style: "kicker", text: "머리말" }, { style: "big", text: "첫 줄\n둘째 줄" }, { style: "bar" }] }],
+      statusLines: [{ t0: 2.5, t1: 9, text: "반주 OFF", pulse: true }],
+      lyrics: [{ t0: 3, t1: 5, text: "첫 가사", label: "2022" }, { t0: 5.1, t1: 8, text: "둘째 가사" }],
+      bands: [{ t0: 2.5, t1: 9 }],
+      flashes: [{ t: 6, a: 0.2 }],
+      dims: [],
     },
-    {
-      id: "clip-two",
-      sourceUrl: "https://youtu.be/lmnopqrstuv",
-      startSeconds: 4,
-      endSeconds: 10,
-      headline: "두 번째 응원가",
-      attributionText: "YouTube @둘째채널 · 둘째 영상",
-      lyricsLines: ["셋째 줄"],
-      crop: "right",
-    },
-  ],
-};
-
-test("릴스 프로젝트를 만들고 클립 순서와 자막을 수정한다", async () => {
-  const { store } = await fixture();
-  const created = await store.create(sampleInput);
-
-  assert.equal(created.id, "shared-original-demo");
-  assert.equal(created.clips.length, 2);
-  assert.equal(reelDuration(created), 13.5);
-  assert.equal(created.render.status, "idle");
-
-  const saved = await store.save(created.id, {
-    ...sampleInput,
-    status: "approved",
-    clips: [...sampleInput.clips].reverse(),
-  }, created.revision);
-  assert.equal(saved.revision, 2);
-  assert.equal(saved.status, "approved");
-  assert.equal(saved.clips[0].id, "clip-two");
-});
-
-test("각 클립의 화면 출처와 올바른 구간이 있어야 렌더할 수 있다", async () => {
-  const { store } = await fixture();
-  const created = await store.create({ ...sampleInput, clips: [] });
-
-  assert.throws(
-    () => validateReel(created, { requireRenderable: true }),
-    (error) => error instanceof EditorialError && error.code === "REEL_CLIP_REQUIRED",
-  );
-  await assert.rejects(
-    () => store.save(created.id, {
-      ...sampleInput,
-      clips: [{ ...sampleInput.clips[0], attributionText: "" }],
-    }, created.revision),
-    (error) => error instanceof EditorialError && error.code === "REEL_ATTRIBUTION_REQUIRED",
-  );
-});
-
-test("ASS 자막에 훅·클립별 출처·가사·마지막 안내를 시간순으로 만든다", () => {
-  const reel = {
-    ...sampleInput,
-    revision: 1,
-    createdAt: new Date(0).toISOString(),
-    updatedAt: new Date(0).toISOString(),
-    format: { width: 1080, height: 1920, fps: 30 },
+    ...overrides,
   };
-  const subtitles = buildAssSubtitles(reel);
+}
 
-  assert.match(subtitles, /Style: Source,Pretendard/u);
-  assert.match(subtitles, /출처 · YouTube @첫채널 · 첫 영상/u);
-  assert.match(subtitles, /첫 줄/u);
-  assert.match(subtitles, /0:00:07\.50,0:00:13\.50,Source/u);
-  assert.match(subtitles, /전체 응원가는 프로필 링크에서/u);
+test("registers a candidate and lists every on-screen text slot in time order", async () => {
+  const { store } = await fixture();
+  const reel = await store.upsertCandidate(candidate());
+  assert.equal(reel.status, "candidate");
+  assert.equal(reel.revision, 1);
+  assert.equal(reel.duration, 10);
+  assert.deepEqual(reel.slots.map(({ path: slotPath }) => slotPath), [
+    "credit",
+    "stacks.0.items.0.text",
+    "stacks.0.items.1.text",
+    "statusLines.0.text",
+    "lyrics.0.label",
+    "lyrics.0.text",
+    "lyrics.1.text",
+  ]);
+  assert.equal(reel.slots.find(({ kind }) => kind === "big").multiline, true);
+  await assert.rejects(store.upsertCandidate(candidate()), (error) => error.code === "REEL_ID_CONFLICT");
 });
 
-test("렌더 상태는 기획 revision과 분리해 갱신한다", async () => {
-  const { store } = await fixture();
-  const created = await store.create(sampleInput);
-  await store.writeRenderStatus(created.id, { status: "rendering", progress: 42, phase: "클립 연결" });
-  const loaded = await store.get(created.id);
+test("admin edits may only change text slots and keep line breaks in big titles", async () => {
+  const { store, projectRoot } = await fixture();
+  const reel = await store.upsertCandidate(candidate());
+  const saved = await store.save(reel.id, {
+    caption: "새 캡션",
+    edits: [{ path: "stacks.0.items.1.text", value: "새 첫 줄\r\n새 둘째 줄" }, { path: "lyrics.1.text", value: "  바뀐   가사 " }],
+  }, reel.revision);
+  assert.equal(saved.revision, 2);
+  assert.equal(saved.spec.stacks[0].items[1].text, "새 첫 줄\n새 둘째 줄");
+  assert.equal(saved.spec.lyrics[1].text, "바뀐 가사");
+  assert.equal(saved.caption, "새 캡션");
+  const stored = JSON.parse(await readFile(path.join(projectRoot, "content", "production", "reels", "demo-reel.json"), "utf8"));
+  assert.equal(stored.slots, undefined, "runtime fields are not persisted");
 
-  assert.equal(loaded.revision, 1);
-  assert.equal(loaded.render.status, "rendering");
-  assert.equal(loaded.render.progress, 42);
+  await assert.rejects(store.save(reel.id, { edits: [{ path: "segments.0.start", value: "0" }] }, saved.revision),
+    (error) => error instanceof EditorialError && error.code === "INVALID_REEL_TEXT_PATH");
+  await assert.rejects(store.save(reel.id, { edits: [{ path: "lyrics.1.text", value: "   " }] }, saved.revision),
+    (error) => error.code === "REEL_TEXT_REQUIRED");
+  await assert.rejects(store.save(reel.id, { caption: "x" }, reel.revision), (error) => error.code === "REVISION_CONFLICT");
+});
+
+test("requests move the reel through changes_requested, revised and back", async () => {
+  const { store } = await fixture();
+  const reel = await store.upsertCandidate(candidate());
+  const { reel: requested, request } = await store.addRequest(reel.id, { target: "lyrics.0.text", time: 3.04, note: "가사를 더 짧게" });
+  assert.equal(requested.specHash, reel.specHash, "requests do not change what the render shows");
+  assert.equal(requested.status, "changes_requested");
+  assert.equal(request.time, 3);
+  await assert.rejects(store.addRequest(reel.id, { target: "nope", note: "x" }), (error) => error.code === "INVALID_REEL_TEXT_PATH");
+  await assert.rejects(store.addRequest(reel.id, { note: "  " }), (error) => error.code === "REEL_REQUEST_EMPTY");
+
+  const kept = await store.save(reel.id, { status: "candidate", caption: "캡션만 저장" }, requested.revision);
+  assert.equal(kept.status, "changes_requested", "saving a form opened before the request keeps the request state");
+
+  const open = await store.openRequests();
+  assert.equal(open.length, 1);
+  assert.equal(open[0].targetSlot.text, "첫 가사");
+
+  const resolved = await store.resolveRequest(reel.id, request.id, "짧게 바꿈");
+  assert.equal(resolved.status, "revised");
+  assert.equal(resolved.requests[0].resolution, "짧게 바꿈");
+  assert.equal((await store.openRequests()).length, 0);
+
+  const { reel: again, request: second } = await store.addRequest(reel.id, { note: "전체 톤 조정" });
+  assert.equal(again.status, "changes_requested");
+  const withdrawn = await store.withdrawRequest(reel.id, second.id);
+  assert.equal(withdrawn.status, "revised");
+  assert.equal(withdrawn.requests.length, 1);
+});
+
+test("re-registering a spec answers open requests and keeps request history", async () => {
+  const { store } = await fixture();
+  const reel = await store.upsertCandidate(candidate());
+  await store.addRequest(reel.id, { note: "도입 줄이기" });
+  const current = await store.get(reel.id);
+  await store.save(reel.id, { status: "approved" }, current.revision);
+  const replaced = await store.upsertCandidate(candidate({ title: "데모 릴스 v2" }), { replace: true });
+  assert.equal(replaced.status, "revised");
+  assert.equal(replaced.revision, 4);
+  assert.equal(replaced.requests.length, 1);
+  assert.equal(replaced.createdAt, reel.createdAt);
+});
+
+test("rejects invalid specs", async () => {
+  const { store } = await fixture();
+  const bad = (spec) => store.upsertCandidate(candidate({ id: "bad-reel", spec: { ...candidate().spec, ...spec } }));
+  await assert.rejects(bad({ color: "green" }), (error) => error.code === "INVALID_REEL_COLOR");
+  await assert.rejects(bad({ segments: [] }), (error) => error.code === "INVALID_REEL_SEGMENTS");
+  await assert.rejects(bad({ segments: [{ source: "file:///x.mp4", start: 0, end: 5, grade: "red" }] }), (error) => error.code === "INVALID_REEL_SOURCE_URL");
+  await assert.rejects(bad({ segments: [{ source: "https://youtu.be/x", start: 5, end: 5, grade: "red" }] }), (error) => error.code === "INVALID_REEL_SEGMENT");
+  await assert.rejects(bad({ segments: [{ source: "https://youtu.be/x", start: 0, end: 5, grade: "red", punches: [{ t: 9 }] }] }), (error) => error.code === "INVALID_REEL_PUNCH");
+  await assert.rejects(bad({ segments: [{ source: "https://youtu.be/x", start: 0, end: 200, grade: "red" }] }), (error) => error.code === "REEL_TOO_LONG");
+  await assert.rejects(bad({ stacks: [{ t0: 0, t1: 1, items: [{ style: "fancy", text: "x" }] }] }), (error) => error.code === "INVALID_REEL_STYLE");
+  await assert.rejects(bad({ lyrics: [{ t0: 3, t1: 2, text: "x" }] }), (error) => error.code === "INVALID_REEL_TIMING");
+});
+
+test("renders left running by a dead process are marked failed on recovery", async () => {
+  const { store } = await fixture();
+  await store.upsertCandidate(candidate());
+  await store.upsertCandidate(candidate({ id: "live-reel" }));
+  await store.writeRenderStatus("demo-reel", { status: "rendering", progress: 63, pid: 111 });
+  await store.writeRenderStatus("live-reel", { status: "rendering", progress: 10, pid: 222 });
+  const recovered = await store.recoverInterruptedRenders((pid) => pid === 222);
+  assert.deepEqual(recovered, ["demo-reel"]);
+  assert.equal((await store.readRenderStatus("demo-reel")).status, "failed");
+  assert.equal((await store.readRenderStatus("live-reel")).status, "rendering");
+});
+
+test("delete removes the candidate", async () => {
+  const { store } = await fixture();
+  await store.upsertCandidate(candidate());
+  await store.delete("demo-reel");
+  assert.deepEqual(await store.list(), []);
+  await assert.rejects(store.get("demo-reel"), (error) => error.code === "REEL_NOT_FOUND");
+});
+
+test("filter graph trims each cached clip relative to its download start and joins audio per segment", () => {
+  const spec = candidate().spec;
+  assert.equal(specDuration(spec), 10);
+  assert.equal(textSlots(spec).length, 7);
+  const graph = buildFilterGraph(spec, [{ videoFrom: 9 }, { videoFrom: 99 }], [-3, 1.5]);
+  assert.match(graph, /\[0:v\]trim=1:7,/u);
+  assert.match(graph, /\[2:v\]trim=1:5,/u);
+  assert.match(graph, /\[1:a\]atrim=10:16,.*volume=-3\.00dB,afade=t=in:d=0\.3/u);
+  assert.match(graph, /\[3:a\]atrim=100:104,.*volume=1\.50dB,afade=t=in:d=0\.04,afade=t=out:st=2\.8:d=1\.2/u);
+  assert.match(graph, /gte\(t,4\)\*26\*sin/u, "shake is applied to the punched segment");
+  assert.match(graph, /colorbalance=bs=0\.08/u, "blue grade on the second segment");
+  assert.match(graph, /\[bg\]\[4:v\]overlay/u, "overlay is the input after all segment pairs");
 });
