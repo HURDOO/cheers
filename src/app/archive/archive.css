@@ -2167,3 +2167,101 @@ html[data-theme="light"] .archive .sing__lyrics {
     gap: 64px;
   }
 }
+
+/*
+ * 실험(기본 배치): 추천 순서 그대로 카드를 흘리고, 다른 응원석과 같은 멜로디인 곡은 그 곡들과 한 묶음으로 둡니다.
+ * 칸 수(--cols)와 칸 차지(span)는 TeamPage에서 계산합니다. 묶음은 쪼개지 않고 한 칸 안에서 넘기지도 않습니다.
+ * 묶음이 남은 칸에 안 들어가 생긴 빈칸은 바로 뒤의 한 장짜리 카드를 당겨 메웁니다.
+ * 묶음 카드가 한 줄 칸 수보다 많을 때만 줄 전체를 화면 끝까지 넘기는 카드 줄로 둡니다(폰의 묶음과 같음).
+ */
+.tmix {
+  --gap: 16px;
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr));
+  gap: 48px var(--gap);
+  padding-top: 22px;
+}
+
+.tmix__item {
+  display: flex;
+  min-width: 0;
+}
+
+.tmix__item > .lcard {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.tmix__group {
+  position: relative;
+  min-width: 0;
+}
+
+/* 묶음 위 이름표와 묶음 폭만큼 이어지는 가는 선 */
+.tmix__label {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.tmix__label span {
+  flex-shrink: 0;
+  padding: 0 7px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.tmix__label b {
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+}
+
+.tmix__label::after {
+  content: "";
+  flex: 1 1 24px;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.tmix__cards {
+  display: flex;
+  gap: var(--gap);
+}
+
+.tmix__cards .lcard {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* 넘기는 묶음: 화면 끝까지 닿게 두고, 카드 그림자·빛이 잘리지 않게 위아래 여백을 두고 같은 만큼 당깁니다. */
+.tmix__group--strip .tmix__cards {
+  margin: -10px calc(var(--gutter) * -1) -30px;
+  padding: 10px var(--gutter) 30px;
+  overflow-x: auto;
+  scroll-padding-inline: var(--gutter);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.tmix__group--strip .tmix__cards::-webkit-scrollbar {
+  display: none;
+}
+
+/* 카드는 그리드 한 칸 폭에서 조금 줄여 다음 카드가 보이게 합니다. */
+.tmix__group--strip .tmix__cards .lcard {
+  flex: 0 0 calc((100% - (var(--cols, 1) - 1) * var(--gap) - 36px) / var(--cols, 1));
+  scroll-snap-align: start;
+}
