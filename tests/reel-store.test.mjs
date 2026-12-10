@@ -129,6 +129,15 @@ test("rejects invalid specs", async () => {
   await assert.rejects(bad({ segments: [{ source: "https://youtu.be/x", start: 0, end: 200, grade: "red" }] }), (error) => error.code === "REEL_TOO_LONG");
   await assert.rejects(bad({ stacks: [{ t0: 0, t1: 1, items: [{ style: "fancy", text: "x" }] }] }), (error) => error.code === "INVALID_REEL_STYLE");
   await assert.rejects(bad({ lyrics: [{ t0: 3, t1: 2, text: "x" }] }), (error) => error.code === "INVALID_REEL_TIMING");
+  await assert.rejects(bad({ lyrics: [{ t0: 3, t1: 5, text: "x", color: "green" }] }), (error) => error.code === "INVALID_REEL_COLOR");
+});
+
+test("keeps a per-lyric school color for reels that mix both schools", async () => {
+  const { store } = await fixture();
+  const spec = candidate().spec;
+  const reel = await store.upsertCandidate(candidate({ spec: { ...spec, lyrics: [{ ...spec.lyrics[0], color: "blue" }, spec.lyrics[1]] } }));
+  assert.equal(reel.spec.lyrics[0].color, "blue");
+  assert.equal("color" in reel.spec.lyrics[1], false);
 });
 
 test("renders left running by a dead process are marked failed on recovery", async () => {

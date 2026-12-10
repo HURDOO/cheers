@@ -1,0 +1,189 @@
+{
+  "id": "2026-score-battle-wonsirim-baennorae",
+  "title": "원시림 vs 뱃노래 · 득점 부문 대결",
+  "concept": "라이벌 도발: 같은 합동응원전 무대의 두 득점곡을 이어 붙여 투표를 붙인다. 원시림 '앉고 서고 STOP'과 뱃노래 '연대생 우는 소리'",
+  "caption": "연고전/고연전 응원가 대결 1라운드: 득점 부문\n골 들어가면 터지는 그 노래\n🔵 원시림 (since 1989) vs 🔴 뱃노래 (since 1974)\n졸업생도 재학생도 다 아는 곡이니까 학번 상관없이 한 표씩\n\n영상: 청춘테이프 (2026 연고대 상반기 합동응원전)",
+  "status": "candidate",
+  "spec": {
+    "color": "blue",
+    "credit": "영상 청춘테이프",
+    "segments": [
+      {
+        "source": "https://www.youtube.com/watch?v=WTD_tXiKBoI",
+        "start": 60.75,
+        "end": 85.8,
+        "grade": "blue",
+        "punches": [
+          {
+            "t": 6.2,
+            "shake": true
+          },
+          {
+            "t": 12.7,
+            "shake": true
+          },
+          {
+            "t": 15.95
+          }
+        ]
+      },
+      {
+        "source": "https://www.youtube.com/watch?v=WTD_tXiKBoI",
+        "start": 356.05,
+        "end": 376.2,
+        "grade": "red",
+        "punches": [
+          {
+            "t": 10.15
+          }
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "t0": 0,
+        "t1": 3.1,
+        "y": 830,
+        "dim": true,
+        "items": [
+          {
+            "style": "kicker",
+            "text": "연고전/고연전 응원가 대결 · 득점 부문"
+          },
+          {
+            "style": "big",
+            "text": "골 넣으면\n터지는 노래"
+          },
+          {
+            "style": "sub",
+            "text": "🔵 원시림 vs 🔴 뱃노래"
+          }
+        ]
+      },
+      {
+        "t0": 25.05,
+        "t1": 26.85,
+        "y": 830,
+        "dim": true,
+        "items": [
+          {
+            "style": "kicker",
+            "text": "고려대 · since 1974"
+          },
+          {
+            "style": "big",
+            "text": "뱃노래"
+          }
+        ]
+      },
+      {
+        "t0": 42.4,
+        "t1": 45.2,
+        "y": 860,
+        "dim": true,
+        "items": [
+          {
+            "style": "kicker",
+            "text": "2026 연고대 상반기 합동응원전"
+          },
+          {
+            "style": "big",
+            "text": "원시림 vs 뱃노래\n당신의 선택은?"
+          },
+          {
+            "style": "sub",
+            "text": "댓글로 한 표 · 응원가 전체는 프로필 링크에서"
+          }
+        ]
+      }
+    ],
+    "statusLines": [],
+    "lyrics": [
+      {
+        "t0": 3.2,
+        "t1": 6.1,
+        "text": "앉고! 서고!",
+        "label": "연세대 · 원시림 since 1989",
+        "color": "blue"
+      },
+      {
+        "t0": 6.2,
+        "t1": 9.35,
+        "text": "STOP! 뛰고 뛰고 뛰고",
+        "color": "blue"
+      },
+      {
+        "t0": 9.45,
+        "t1": 12.6,
+        "text": "앉고! 서고!",
+        "color": "blue"
+      },
+      {
+        "t0": 12.7,
+        "t1": 15.85,
+        "text": "STOP! 뛰고 뛰고 뛰고",
+        "color": "blue"
+      },
+      {
+        "t0": 15.95,
+        "t1": 24.9,
+        "text": "다시 한번 힘을 내서 뛰어라!",
+        "color": "blue"
+      },
+      {
+        "t0": 26.95,
+        "t1": 31,
+        "text": "어기야 디여차 어기야 디여 어기여차",
+        "color": "red"
+      },
+      {
+        "t0": 31.1,
+        "t1": 35.1,
+        "text": "뱃놀이 가잔다",
+        "color": "red"
+      },
+      {
+        "t0": 35.2,
+        "t1": 38.8,
+        "text": "즐거운 고연전 날에",
+        "color": "red"
+      },
+      {
+        "t0": 38.9,
+        "t1": 42.3,
+        "text": "연대생 우는 소리",
+        "label": "가사 그대로입니다",
+        "color": "red"
+      }
+    ],
+    "bands": [
+      {
+        "t0": 3.1,
+        "t1": 25
+      },
+      {
+        "t0": 26.85,
+        "t1": 42.3
+      }
+    ],
+    "flashes": [
+      {
+        "t": 6.2,
+        "a": 0.25
+      },
+      {
+        "t": 12.7,
+        "a": 0.25
+      },
+      {
+        "t": 25.05,
+        "a": 0.35
+      }
+    ],
+    "dims": []
+  },
+  "requests": [],
+  "revision": 2,
+  "createdAt": "2026-09-27T08:01:25.700Z",
+  "updatedAt": "2026-09-27T08:03:41.396Z"
+}
