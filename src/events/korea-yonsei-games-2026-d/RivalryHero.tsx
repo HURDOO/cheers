@@ -19,7 +19,7 @@ export function getTitlePose(camp: Side, side: Side) {
   };
 }
 
-export function RivalryHero({ side }: { side: Side }) {
+export function RivalryHero({ side, onChange }: { side: Side; onChange: (side: Side) => void }) {
   const opponent = side === "korea" ? "yonsei" : "korea";
   const stage = useRef<HTMLDivElement>(null);
   const reducedMotion = useReducedMotion();
@@ -72,10 +72,12 @@ export function RivalryHero({ side }: { side: Side }) {
               const active = side === camp;
               return (
                 <motion.div className={`rivalry-hero__camp is-${camp}`} key={camp} data-active={active} initial={false} animate={{ x: active ? (camp === "yonsei" ? 6 : -6) : 0, y: active ? -16 : 16, scale: active ? 1.04 : .85 }} transition={spring}>
-                  <div className="rivalry-hero__crest" data-school={camp}>
-                    <img src={`/events/korea-yonsei-games-2026-alt/${LOGOS[camp]}`} alt="" width="180" height="180" />
-                  </div>
-                  <p>{SIDE_META[camp].name}</p>
+                  <button className="rivalry-hero__pick" type="button" aria-label={`${SIDE_META[camp].name} 응원석 선택`} aria-pressed={active} onClick={() => onChange(camp)}>
+                    <span className="rivalry-hero__crest" data-school={camp}>
+                      <img src={`/events/korea-yonsei-games-2026-alt/${LOGOS[camp]}`} alt="" width="180" height="180" />
+                    </span>
+                    <span className="rivalry-hero__name">{SIDE_META[camp].name}</span>
+                  </button>
                 </motion.div>
               );
             })}
