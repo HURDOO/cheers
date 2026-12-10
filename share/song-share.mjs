@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { parseInlineNotes } from "../shared/inline-notes.mjs";
 
@@ -14,6 +14,10 @@ export function songSharePath(songId) {
 
 export function songShareImagePath(songId) {
   return `/${SHARE_IMAGE_DIR}/songs/${songId}.jpg`;
+}
+
+export function teamSharePath(teamId) {
+  return `/teams/${encodeURIComponent(teamId)}/`;
 }
 
 function readJson(root, file) {
@@ -72,4 +76,25 @@ export function loadShareSongs(root) {
 
 export function shareImageExists(publicDir, imagePath) {
   return existsSync(path.join(publicDir, imagePath));
+}
+
+/**
+ * 팀 페이지(content/facts/teams/*.json)마다 공유 페이지에 필요한 값을 만듭니다.
+ * 공개 카탈로그에 있는 팀만 다룹니다. 화면의 팀 페이지와 같은 파일을 읽습니다.
+ */
+export function loadShareTeams(root) {
+  const catalog = readJson(root, "src/data/generated/catalog.json");
+  const teams = new Map(catalog.organizations.map((team) => [team.id, team]));
+  const directory = path.join(root, "content/facts/teams");
+  if (!existsSync(directory)) return [];
+  return readdirSync(directory)
+    .filter((file) => file.endsWith(".json"))
+    .sort()
+    .map((file) => readJson(root, path.join("content/facts/teams", file)))
+    .filter((page) => teams.has(page.teamId))
+    .map((page) => ({
+      id: page.teamId,
+      pageTitle: page.title,
+      description: page.lead || `${teams.get(page.teamId).name} 응원가`,
+    }));
 }
