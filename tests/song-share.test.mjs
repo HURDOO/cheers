@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import test from "node:test";
@@ -39,7 +39,7 @@ test("공유 메타 태그는 값을 이스케이프하고 절대 주소를 쓴�
   assert.match(block, /og:image" content="https:\/\/cheers\.app\.hurdoo\.kr\/og\/songs\/a\.jpg"/u);
 });
 
-test("운영 빌드는 팀 페이지마다 정적 index.html을 만든다", () => {
+test("운영 빌드는 팀 페이지마다 정적 index.html을 만든다", (t) => {
   // 운영 Nginx는 try_files $uri $uri/ =404라서 /teams/<id>/에도 실제 파일이 있어야 한다.
   const teamIds = readdirSync(path.join(root, "content/facts/teams"))
     .filter((file) => file.endsWith(".json"))
@@ -47,6 +47,7 @@ test("운영 빌드는 팀 페이지마다 정적 index.html을 만든다", () =
   assert.deepEqual(loadShareTeams(root).map(({ id }) => id).sort(), [...teamIds].sort());
 
   const outDir = mkdtempSync(path.join(tmpdir(), "cheers-pages-"));
+  t.after(() => rmSync(outDir, { recursive: true, force: true }));
   writeFileSync(path.join(outDir, "index.html"), [
     "<html><head><title>응원가 아카이브</title>",
     '<meta name="description" content="" />',
