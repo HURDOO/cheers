@@ -15,3 +15,13 @@
 - 결의 공식 음원: https://www.youtube.com/watch?v=CH_zRglbRMM
 - 2024 응원법 가이드 Chapter 1: https://www.youtube.com/watch?v=Q8Zz0QJijNk
 - 2024 공식 플레이리스트: https://www.youtube.com/watch?v=KmSnSWHs4s4
+
+## 가사 출처 확인
+
+2024년 곡별 공식 음원과 응원법 가이드 1장을 확보했다. 명륜 대동제 기록에서 현장 구호를 구분해 대조할 수 있다. 확인한 공식 음원 설명란에서는 가사 원문을 찾지 못했다.
+
+[공식 음원](https://www.youtube.com/watch?v=CH_zRglbRMM) · [응원법 가이드 1장](https://www.youtube.com/watch?v=Q8Zz0QJijNk) · [2024 명륜 대동제](https://www.youtube.com/watch?v=a1sV98sCe3o)
+
+## 가사 입력 기준
+
+킹고응원단 공식 음원·가사 영상(CH_zRglbRMM)의 화면 가사와 음원을 대조해 전체 가사를 등록했다.

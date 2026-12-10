@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-minjogui-oechim",
+  "checkedAt": "2026-08-09",
+  "basis": "content/editorial/songs/sungkyunkwan-university-minjogui-oechim/research.md",
+  "year": 2024,
+  "tags": [],
+  "origin": {
+    "verdict": "verified",
+    "kind": "derivative",
+    "title": "혼연일체",
+    "artist": "삼성 라이온즈 응원가",
+    "meta": "2022 · 김상헌 작사·작곡",
+    "note": "삼성 측 허가를 받은 2차 창작 (응원단 고정 댓글)",
+    "sources": [
+      "pinned",
+      "bugsSamsung"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "2024 명륜 대동제·ESKARA",
+      "verdict": "verified",
+      "sources": [
+        "myeongnyun2024",
+        "eskara2024"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2024년 (공식 음원 제목 표기)",
+      "verdict": "reported",
+      "sources": [
+        "audio"
+      ]
+    },
+    {
+      "label": "동작 배우기",
+      "value": "공식 응원법 가이드 2장 (2024)",
+      "verdict": "verified",
+      "sources": [
+        "guide"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "원곡 ‘혼연일체’는 삼성의 2022 캐치프레이즈로 만든 구단 창작곡 — 라이온즈파크에선 7회말 전 통천·휴대폰 플래시와 함께 부름",
+      "verdict": "verified",
+      "sources": [
+        "bugsSamsung",
+        "samsungLive"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "audio",
+      "kind": "cheer-squad",
+      "label": "공식 음원 ‘민족의 외침 (2024)’",
+      "url": "https://www.youtube.com/watch?v=mBLcPDR2rOY"
+    },
+    {
+      "id": "pinned",
+      "kind": "cheer-squad",
+      "label": "공식 음원 고정 댓글 — 원곡 ‘혼연일체’ 명시",
+      "url": "https://www.youtube.com/watch?v=mBLcPDR2rOY"
+    },
+    {
+      "id": "bugsSamsung",
+      "kind": "music",
+      "label": "벅스 — 삼성 라이온즈 ‘혼연일체’ 음원",
+      "url": "https://music.bugs.co.kr/album/4074250"
+    },
+    {
+      "id": "samsungLive",
+      "kind": "club",
+      "label": "라이온즈TV — 혼연일체 응원가 배우기",
+      "url": "https://www.youtube.com/watch?v=4Z3U9bQpG8Q"
+    },
+    {
+      "id": "guide",
+      "kind": "cheer-squad",
+      "label": "응원법 가이드 2장: 민족의 외침",
+      "url": "https://www.youtube.com/watch?v=-2ScQzGg5Zg"
+    },
+    {
+      "id": "myeongnyun2024",
+      "kind": "cheer-squad",
+      "label": "2024 명륜 대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=fyp485o2R54"
+    },
+    {
+      "id": "eskara2024",
+      "kind": "cheer-squad",
+      "label": "2024 ESKARA 공식 영상",
+      "url": "https://www.youtube.com/watch?v=2NLAbd2Y6Bo"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-achim-iseul",
+  "checkedAt": "2026-12-07",
+  "basis": "research/deep/sogang-university-retired-songs.md",
+  "year": 2015,
+  "yearLabel": "2015 확인",
+  "tags": [
+    "예전 응원가",
+    "리딩곡"
+  ],
+  "rows": [
+    {
+      "label": "처음 확인",
+      "value": "2015 OR 공식 영상 ‘리딩곡’ 표기 (2014 OT 현장 영상도 있음)",
+      "verdict": "verified",
+      "sources": [
+        "or2015"
+      ]
+    },
+    {
+      "label": "마지막 확인",
+      "value": "2019 응원대제전 TROS",
+      "verdict": "verified",
+      "sources": [
+        "tros2019"
+      ]
+    },
+    {
+      "label": "부르던 때",
+      "value": "신입생 OR · 응원교육 · 응원대제전 TROS",
+      "verdict": "verified",
+      "sources": [
+        "edu2018",
+        "tros2019"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2018 새내기 응원교육 영상의 첫 곡",
+      "verdict": "verified",
+      "sources": [
+        "edu2018"
+      ]
+    },
+    {
+      "text": "2022년 이후 공식 공연 목록에는 나오지 않는다",
+      "verdict": "verified",
+      "sources": [
+        "yt"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "or2015",
+      "kind": "cheer-squad",
+      "label": "2015 OR 리딩곡 아침이슬",
+      "url": "https://www.youtube.com/watch?v=V0bpHBDpn5Y"
+    },
+    {
+      "id": "edu2018",
+      "kind": "cheer-squad",
+      "label": "2018 새내기 응원교육 01. 아침이슬",
+      "url": "https://www.youtube.com/watch?v=aoaXJzPcMl0"
+    },
+    {
+      "id": "tros2019",
+      "kind": "cheer-squad",
+      "label": "2019 응원제전 TROS 04. 아침이슬",
+      "url": "https://www.youtube.com/watch?v=MJfNGwjglmo"
+    },
+    {
+      "id": "yt",
+      "kind": "cheer-squad",
+      "label": "트라이파시 공식 유튜브",
+      "url": "https://www.youtube.com/@TRIPATHY"
+    },
+    {
+      "id": "encykorea",
+      "kind": "wiki",
+      "label": "한국민족문화대백과사전 — 아침이슬",
+      "url": "https://encykorea.aks.ac.kr/Article/E0072209"
+    }
+  ]
+}

@@ -1,9 +1,13 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Check, ExternalLink, Mic, Share2 } from "lucide-react";
+import { layoutLyrics, type LyricLayout } from "../../../shared/lyrics.mjs";
 import { InlineNotes } from "../components/InlineNotes";
 import { getCheerSong, getOriginalSong } from "../../data/catalog";
+import { getSongFacts, getTeamPage, isShown, teamHref, type SongFactSheet } from "../../data/facts";
 import type { CheerSong, OriginalSong } from "../../data/types";
+import { FactNotes, FactOriginPanel, FactRows, FactSources } from "./FactSheet";
 import { LyricCard, openSongLink, songStyle, type Navigate } from "./LyricCard";
+import { LyricsView, useShowCalls } from "./LyricsView";
 import { SingAlong } from "./SingAlong";
 import { VideoPlayer } from "./VideoPlayer";
 import {
@@ -13,7 +17,6 @@ import {
   originalYearLabel,
   songHref,
   songsOfOriginal,
-  toStanzas,
   yearBadge,
 } from "./lib";
 
@@ -101,25 +104,26 @@ function ShareButton({ song }: { song: CheerSong }) {
   );
 }
 
-function Lyrics({ song, onSing }: { song: CheerSong; onSing: () => void }) {
-
-  const stanzas = toStanzas(song.lyrics);
-
+function Lyrics({ layout, showCalls, onToggleCalls, onSing }: {
+  layout: LyricLayout;
+  showCalls: boolean;
+  onToggleCalls: () => void;
+  onSing: () => void;
+}) {
   return (
     <section className="lyrics" aria-labelledby="lyrics-title">
       <div className="lyrics__head">
         <h2 id="lyrics-title" className="section-label">가사</h2>
+        {layout.hasCalls && (
+          <button type="button" className="sing-button sing-button--quiet" onClick={onToggleCalls}>
+            {showCalls ? "구호 숨기기" : "구호 보기"}
+          </button>
+        )}
         <button type="button" className="sing-button sing-button--quiet" onClick={onSing}>
           <Mic size={15} /> 따라 부르기
         </button>
       </div>
-      <div className="lyrics__body">
-        {stanzas.map((stanza, index) => (
-          <p key={index}>
-            {stanza.map((line, lineIndex) => <span key={lineIndex}>{line}</span>)}
-          </p>
-        ))}
-      </div>
+      <LyricsView layout={layout} showCalls={showCalls} className="lyrics__body" />
     </section>
   );
 }
@@ -154,6 +158,27 @@ function Facts({ song }: { song: CheerSong }) {
   );
 }
 
+/** 조사 결과로 만든 개조식 정보 블록. 있으면 기존 '기본 정보' 자리를 대신합니다. */
+function FactSheetSection({ song, sheet }: { song: CheerSong; sheet: SongFactSheet }) {
+  return (
+    <section aria-labelledby="facts-title">
+      <h2 id="facts-title" className="section-label">기본 정보</h2>
+      {sheet.tags.length > 0 && (
+        <ul className="fact-tags" aria-label="특징">
+          {sheet.tags.map((tag) => <li key={tag}>{tag}</li>)}
+        </ul>
+      )}
+      <FactRows
+        rows={sheet.rows}
+        sources={sheet.sources}
+        extra={song.aliases.length ? [{ label: "다른 이름", value: song.aliases.join(", ") }] : []}
+      />
+      <FactNotes notes={sheet.notes} sources={sheet.sources} />
+      <FactSources sources={sheet.sources} checkedAt={sheet.checkedAt} />
+    </section>
+  );
+}
+
 export function SongPage({ song, navigate, singing, onSing }: {
   song: CheerSong;
   navigate: Navigate;
@@ -172,6 +197,15 @@ export function SongPage({ song, navigate, singing, onSing }: {
     .slice(0, 3);
   const heroLines = [song.symbolicLine1, song.symbolicLine2].filter(Boolean);
   const hasLyrics = song.lyrics.some((line) => line.trim());
+  const lyricLayout = useMemo(() => layoutLyrics(song.lyricsSource), [song.lyricsSource]);
+  const [showCalls, toggleCalls] = useShowCalls();
+  const facts = getSongFacts(song.id);
+  // 정보 블록에 원곡 근거(확인 수준·출처)가 있으면 그 패널을 우선합니다. 같은 원곡 연결은 카탈로그 관계로 따로 이어집니다.
+  const factOrigin = facts?.origin && isShown(facts.origin) && (facts.origin.kind !== "unknown" || isUnlinked(original))
+    ? facts.origin
+    : null;
+  const sourceCheer = song.sourceCheerSongId ? getCheerSong(song.sourceCheerSongId) : undefined;
+  const teamPage = getTeamPage(song.teamId);
   const openSing = () => onSing(true);
   const closeSing = useCallback(() => onSing(false), [onSing]);
 
@@ -181,12 +215,16 @@ export function SongPage({ song, navigate, singing, onSing }: {
 
   return (
     <article className="song" style={songStyle(song, heroLines)}>
-      {singing && hasLyrics && <SingAlong song={song} onClose={closeSing} />}
+      {singing && hasLyrics && <SingAlong song={song} layout={lyricLayout} showCalls={showCalls} onToggleCalls={toggleCalls} onClose={closeSing} />}
       <header className="song__hero">
         <div className="song__heading">
           <p className="song__meta">
             <span>{song.teamType === "baseball" ? "야구" : "대학"}</span>
-            <span>{song.team}</span>
+            {teamPage ? (
+              <a className="song__team-link" href={teamHref(song.teamId)}>{song.team} 응원가 전체 →</a>
+            ) : (
+              <span>{song.team}</span>
+            )}
             {yearBadge(song) && <span>{yearBadge(song)}</span>}
           </p>
           <h1 ref={titleRef} tabIndex={-1} className="song__title">{song.title}</h1>
@@ -208,21 +246,27 @@ export function SongPage({ song, navigate, singing, onSing }: {
 
       <div className="song__layout">
         <aside className="song__aside">
-          <OriginPanel song={song} original={original} navigate={navigate} />
+          {factOrigin && facts ? (
+            <FactOriginPanel origin={factOrigin} sources={facts.sources} sourceCheer={sourceCheer} navigate={navigate} />
+          ) : (
+            <OriginPanel song={song} original={original} navigate={navigate} />
+          )}
           <VideoPlayer key={song.id} song={song} />
         </aside>
 
         <div className="song__main">
-          {hasLyrics && <Lyrics song={song} onSing={openSing} />}
-          <Facts song={song} />
-          <section className="story" aria-labelledby="story-title">
-            <h2 id="story-title" className="section-label">이야기</h2>
-            {story.trim() ? (
-              <InlineNotes text={story} className="story__body" />
-            ) : (
-              <p className="story__body">이 곡의 이야기는 정리하고 있어요.</p>
-            )}
-          </section>
+          {hasLyrics && <Lyrics layout={lyricLayout} showCalls={showCalls} onToggleCalls={toggleCalls} onSing={openSing} />}
+          {facts ? <FactSheetSection song={song} sheet={facts} /> : <Facts song={song} />}
+          {(story.trim() || !facts) && (
+            <section className="story" aria-labelledby="story-title">
+              <h2 id="story-title" className="section-label">이야기</h2>
+              {story.trim() ? (
+                <InlineNotes text={story} className="story__body" />
+              ) : (
+                <p className="story__body">이 곡의 이야기는 정리하고 있어요.</p>
+              )}
+            </section>
+          )}
           {(song.sources?.length ?? 0) > 0 && (
             <section className="refs" aria-labelledby="refs-title">
               <h2 id="refs-title" className="section-label">참고 자료</h2>

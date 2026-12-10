@@ -5,9 +5,11 @@ import {
   SITE_NAME,
   SITE_ORIGIN,
   loadShareSongs,
+  loadShareTeams,
   shareImageExists,
   songShareImagePath,
   songSharePath,
+  teamSharePath,
 } from "./song-share.mjs";
 
 /** 검색엔진에 알릴 공개 페이지. 이벤트 시안 페이지들은 각자 noindex라 넣지 않습니다. */
@@ -45,8 +47,23 @@ export function shareMetaBlock({ title, description, pagePath, imagePath }) {
   ].join("\n      ");
 }
 
+function renderPage(template, { title, description, pagePath, imagePath }) {
+  const pageTitle = `${title} — ${SITE_NAME}`;
+  return template
+    .replace(/<title>[\s\S]*?<\/title>/u, `<title>${escapeHtml(pageTitle)}</title>`)
+    .replace(/<meta name="description" content="[^"]*" \/>/u, `<meta name="description" content="${escapeHtml(description)}" />`)
+    .replace(SHARE_BLOCK, shareMetaBlock({ title, description, pagePath, imagePath }));
+}
+
+function writePage(outDir, pagePath, html) {
+  const target = path.join(outDir, ...pagePath.split("/").filter(Boolean).map((part) => decodeURIComponent(part)), "index.html");
+  mkdirSync(path.dirname(target), { recursive: true });
+  writeFileSync(target, html);
+}
+
 /**
- * 빌드 결과의 아카이브 index.html을 바탕으로 /songs/<id>/index.html을 곡마다 만듭니다.
+ * 빌드 결과의 아카이브 index.html을 바탕으로 /songs/<id>/index.html을 곡마다,
+ * /teams/<id>/index.html을 팀 페이지마다 만듭니다.
  * 앱 번들은 같고, 카카오톡·메신저 미리보기가 읽는 제목·설명·이미지만 곡별로 다릅니다.
  * 운영 Nginx는 실제 파일만 서빙하므로(try_files) 곡 주소마다 파일이 있어야 합니다.
  */
@@ -75,24 +92,27 @@ export function songSharePages() {
         const hasImage = shareImageExists(publicDir, imagePath);
         if (!hasImage) missingImages.push(song.id);
 
-        const pageTitle = `${song.pageTitle} — ${SITE_NAME}`;
-        const html = template
-          .replace(/<title>[\s\S]*?<\/title>/u, `<title>${escapeHtml(pageTitle)}</title>`)
-          .replace(/<meta name="description" content="[^"]*" \/>/u, `<meta name="description" content="${escapeHtml(song.description)}" />`)
-          .replace(SHARE_BLOCK, shareMetaBlock({
-            title: song.pageTitle,
-            description: song.description,
-            pagePath: songSharePath(song.id),
-            imagePath: hasImage ? imagePath : DEFAULT_SHARE_IMAGE,
-          }));
+        writePage(outDir, songSharePath(song.id), renderPage(template, {
+          title: song.pageTitle,
+          description: song.description,
+          pagePath: songSharePath(song.id),
+          imagePath: hasImage ? imagePath : DEFAULT_SHARE_IMAGE,
+        }));
+      });
 
-        const target = path.join(outDir, "songs", song.id, "index.html");
-        mkdirSync(path.dirname(target), { recursive: true });
-        writeFileSync(target, html);
+      // 팀 페이지도 운영 Nginx(try_files)가 찾을 실제 파일이 있어야 404가 나지 않습니다.
+      const teams = loadShareTeams(root);
+      teams.forEach((team) => {
+        writePage(outDir, teamSharePath(team.id), renderPage(template, {
+          title: team.pageTitle,
+          description: team.description,
+          pagePath: teamSharePath(team.id),
+          imagePath: DEFAULT_SHARE_IMAGE,
+        }));
       });
 
       const lastmod = String(JSON.parse(readFileSync(path.join(root, "src/data/generated/catalog.json"), "utf8")).generatedAt ?? "").slice(0, 10);
-      const urls = [...INDEXED_STATIC_PATHS, ...songs.map(({ id }) => songSharePath(id))];
+      const urls = [...INDEXED_STATIC_PATHS, ...teams.map(({ id }) => teamSharePath(id)), ...songs.map(({ id }) => songSharePath(id))];
       writeFileSync(path.join(outDir, "sitemap.xml"), [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -101,7 +121,7 @@ export function songSharePages() {
         "",
       ].join("\n"));
 
-      console.log(`곡별 공유 페이지 ${songs.length}개와 sitemap.xml을 만들었습니다.`);
+      console.log(`곡별 공유 페이지 ${songs.length}개, 팀 페이지 ${teams.length}개와 sitemap.xml을 만들었습니다.`);
       if (missingImages.length) {
         console.warn(`공유 이미지가 없어 기본 이미지를 쓰는 곡 ${missingImages.length}개: ${missingImages.join(", ")}`);
         console.warn("npm run share:images 로 공유 이미지를 다시 만드세요.");

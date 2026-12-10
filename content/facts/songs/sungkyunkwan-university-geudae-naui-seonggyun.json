@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-geudae-naui-seonggyun",
+  "checkedAt": "2026-08-09",
+  "basis": "research/deep/batches/2026-08-08-sungkyunkwan-university-a.json",
+  "year": 2025,
+  "tags": [
+    "어깨동무",
+    "떼창"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "commissioned",
+    "title": "자작곡",
+    "artist": "킹고응원단",
+    "note": "2025 ESKARA 공식 영상에 ‘#자작곡’ 표기",
+    "sources": [
+      "eskara2025"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "응원 OT에서 동작을 먼저 배우고 다 같이 · 학교 사랑 노래 묶음",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "campusmix"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2025년 (응원단 공식 영상 표기)",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "eskara2025"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "공식 모음 영상 ‘인사캠 VS 자과캠 성뽕 대결’에 ‘성대를 좋아해’·‘성대를 사랑해’와 함께 수록",
+      "verdict": "verified",
+      "sources": [
+        "campusmix"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=0SRKMyV9f-E"
+    },
+    {
+      "id": "eskara2025",
+      "kind": "cheer-squad",
+      "label": "2025 ESKARA 공식 영상",
+      "url": "https://www.youtube.com/watch?v=9GIw9bpc2XI"
+    },
+    {
+      "id": "campusmix",
+      "kind": "cheer-squad",
+      "label": "인사캠 VS 자과캠 성뽕 대결 (공식 모음)",
+      "url": "https://www.youtube.com/watch?v=-GYFlabif04"
+    }
+  ]
+}

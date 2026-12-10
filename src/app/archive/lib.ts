@@ -1,14 +1,18 @@
 import { parseInlineNotes } from "../../../shared/inline-notes.mjs";
 import { CHEER_SONGS, ORIGINAL_SONGS, TEAMS, getOriginalSong } from "../../data/catalog";
+import { getSongFacts, isShown } from "../../data/facts";
 import type { CheerSong, OriginalSong } from "../../data/types";
 
 export type TeamFilter = "all" | "baseball" | "university" | string;
 
 /** 연도를 알 수 없으면 null을 돌려주고, 화면에서는 배지를 생략합니다. */
 export function yearBadge(song: CheerSong) {
+  // 정보 블록에 공식 표기 연도가 있으면 그 값을 씁니다.
+  const facts = getSongFacts(song.id);
+  if (facts?.year) return facts.yearLabel ?? String(facts.year);
   if (song.timelineYear === null) {
     const label = song.yearLabel?.trim();
-    return label && label !== "-" && label !== "—" ? label : null;
+    return label && label !== "-" && label !== "—" && label !== "시기 미상" ? label : null;
   }
   if (song.yearStatus === "confirmed" && song.year !== null) return String(song.year);
   if (song.yearStatus === "earliest-documented") return `${song.timelineYear} 확인`;
@@ -27,18 +31,29 @@ export function isCommissioned(song: CheerSong, original = getOriginalSong(song.
   return song.originType === "commissioned-original" || original?.kind === "commissioned";
 }
 
-/** 카드 하단에 붙는 "원곡 · 제목" 한 줄. */
-export function originLine(song: CheerSong) {
+/** 카드 하단에 붙는 "원곡 · 제목" 한 줄. 카탈로그에 원곡 연결이 없으면 정보 블록의 원곡을 씁니다. */
+export function originLine(song: CheerSong): { label: string; title: string; artist?: string } | null {
   const original = getOriginalSong(song.originalSongId);
-  if (!original || isUnlinked(original)) return null;
-  if (isCommissioned(song, original)) return { label: "자체 제작", title: original.title };
-  return { label: "원곡", title: original.title };
+  if (original && !isUnlinked(original)) {
+    if (isCommissioned(song, original)) return { label: "자체 제작", title: original.title };
+    return { label: "원곡", title: original.title, artist: original.artist };
+  }
+  const origin = getSongFacts(song.id)?.origin;
+  if (!origin || !isShown(origin) || origin.kind === "unknown") return null;
+  if (origin.kind === "commissioned") return { label: "자체 제작", title: song.title };
+  if (origin.kind === "derivative") return { label: "바탕", title: origin.title, artist: origin.artist };
+  return { label: origin.verdict === "verified" ? "원곡" : "알려진 원곡", title: origin.title, artist: origin.artist };
 }
 
 const originalOrder = new Map(ORIGINAL_SONGS.map((original, index) => [original.id, index]));
 
+/** 정렬에 쓰는 연도. 화면 배지와 같은 값을 쓰도록 정보 블록 연도를 먼저 봅니다. */
+function songYear(song: CheerSong) {
+  return getSongFacts(song.id)?.year ?? song.timelineYear ?? Number.MAX_SAFE_INTEGER;
+}
+
 function byTimeline(left: CheerSong, right: CheerSong) {
-  return (left.timelineYear ?? Number.MAX_SAFE_INTEGER) - (right.timelineYear ?? Number.MAX_SAFE_INTEGER);
+  return songYear(left) - songYear(right);
 }
 
 /** Admin에서 정한 원곡 순서를 따르고, 같은 원곡 안에서는 오래된 순. */
@@ -102,7 +117,7 @@ export function matchesSearch(song: CheerSong, query: string) {
   if (!normalizedQuery) return true;
 
   const original = getOriginalSong(song.originalSongId);
-  return [song.title, ...song.aliases, ...song.symbolicLines, ...song.lyrics, song.team, song.region, original?.title, original?.artist]
+  return [song.title, ...song.aliases, ...song.symbolicLines, ...song.lyrics, ...song.lyricsSource, song.team, song.region, original?.title, original?.artist]
     .filter(Boolean)
     .some((value) => value!.toLocaleLowerCase("ko").includes(normalizedQuery));
 }
@@ -121,16 +136,6 @@ export function matchedLyricLines(song: CheerSong, query: string) {
   const index = lines.findIndex(includes);
   if (index < 0) return null;
   return lines[index + 1] ? [lines[index], lines[index + 1]] : [lines[index - 1] ?? "", lines[index]].filter(Boolean);
-}
-
-/** 빈 줄을 기준으로 가사를 절 단위로 나눕니다. */
-export function toStanzas(lyrics: string[]) {
-  const stanzas: string[][] = [[]];
-  lyrics.forEach((line) => {
-    if (line.trim()) stanzas[stanzas.length - 1].push(line);
-    else if (stanzas[stanzas.length - 1].length) stanzas.push([]);
-  });
-  return stanzas.filter((stanza) => stanza.length);
 }
 
 /** 가사 줄이 카드 폭을 꽉 채우도록 쓰는 대략적인 글자 폭(공백은 좁게). */

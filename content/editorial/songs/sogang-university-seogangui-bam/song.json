@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-seogangui-bam",
+    "organizationId": "sogang-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "서강의 밤",
+    "aliases": [
+      "서밤"
+    ],
+    "symbolicLines": [
+      "그대 자랑 서강",
+      "청년 서강이 나는 좋아"
+    ],
+    "descriptionText": "‘서밤’이라는 줄임말로 더 자주 불리는 리딩곡이다. 공식 채널의 첫 기록은 2019년 2월 교외 OR의 〈서밤〉 무대이고, 2018년 공식 영상에는 없다.[* 2019 교외 OR 06. 서밤: https://www.youtube.com/watch?v=fr01NnzPqf8]\n\n트라이파시가 2021년 서강 메들리 영상에서 ‘고유 응원곡’으로 꼽은 곡이며, 2026 Odyssey 5월 축제까지 이어진다.[* 2026 Odyssey 서강의 밤: https://www.youtube.com/watch?v=ZIt9zRr3eSY] 응원단의 다른 공연곡 〈아름다운 밤〉과는 제목만 비슷하다. 만든 사람은 공개되지 않았다.",
+    "lyrics": {
+      "lines": [
+        "(자 모두 뛰어!)",
+        "나 나나나 나나나 나나나나나나 나 나나나 나나나",
+        "",
+        "오늘 밤 그대 모습에 반해버렸네",
+        "가뭄 끝 단비를 맞은 것처럼",
+        "빛나는 그대 청춘에 반해버려서",
+        "난 그대의 자랑이 되고 싶어요",
+        "",
+        "그래요 오늘 밤만큼은 그대와",
+        "저 멀리 떠날 수 있을 것 같아요",
+        "(다 같이 크게!) (알바트로스! YEAH!)",
+        "",
+        "그대 자랑 서강 (서강!)",
+        "뜨거운 그대가 있는",
+        "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+        "그대 자랑 서강 (서강!)",
+        "화끈한 우리가 있는",
+        "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+        "",
+        "나 나나나 나나나 나나나나나나 나 나나나 나나나",
+        "",
+        "거친 파도 험난한 길이 우릴 막아도",
+        "우린 함께 이겨낼 수 있을 거야",
+        "",
+        "그래요 오늘 밤만큼은 그대와",
+        "더 높이 오를 수 있을 것 같아요",
+        "(다 같이 크게!) (알바트로스! YEAH!)",
+        "",
+        "그대 자랑 서강 (서강!)",
+        "뜨거운 그대가 있는",
+        "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+        "그대 자랑 서강 (서강!)",
+        "화끈한 우리가 있는",
+        "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+        "",
+        "(박수! 박수!)",
+        "",
+        "그대 자랑 서강 (서강!)",
+        "뜨거운 그대가 있는",
+        "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+        "그대 자랑 서강 (서강!)",
+        "화끈한 우리가 있는",
+        "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+        "",
+        "청년 서강이 난 너무 좋아",
+        "",
+        "나 나나나 나나나 나나나나나나 나 나나나 나나나"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "늦어도 2019 · 공식 영상 기록"
+      },
+      {
+        "label": "종류",
+        "value": "리딩곡"
+      },
+      {
+        "label": "제작진",
+        "value": "공개 자료 미확인"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZIt9zRr3eSY",
+        "videoId": "ZIt9zRr3eSY",
+        "title": "[서강대학교 응원단 트라이파시] 2026 Odyssey 5월 축제 본판 무대 | 서강의 밤",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=vlQs2dmyS-0",
+        "videoId": "vlQs2dmyS-0",
+        "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 06. 서강의 밤",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-07T02:37:26.000Z",
+    "updatedAt": "2026-12-09T04:07:40.000Z",
+    "descriptionStatus": "draft"
+  }
+}

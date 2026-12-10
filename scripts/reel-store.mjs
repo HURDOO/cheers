@@ -307,6 +307,7 @@ export function normalizeSpec(input) {
       ...timed(lyric),
       text: text(lyric?.text, MAX_TEXT),
       ...(lyric?.label !== undefined && lyric?.label !== null ? { label: text(lyric.label, MAX_TEXT) } : {}),
+      ...(lyric?.color ? { color: String(lyric.color) } : {}),
     })),
     bands: (input.bands ?? []).map(timed),
     flashes: (input.flashes ?? []).map((flash) => ({ t: number(flash?.t), a: number(flash?.a ?? 0.35) })),
@@ -348,6 +349,7 @@ export function validateReel(reel) {
   for (const item of [...spec.lyrics, ...spec.statusLines]) {
     if (!inRange(item)) throw new EditorialError("INVALID_REEL_TIMING", "가사·상태 문구의 표시 시간이 올바르지 않습니다.");
     if (!item.text) throw new EditorialError("REEL_TEXT_REQUIRED", "비어 있는 화면 문구가 있습니다.");
+    if (item.color && !COLORS.has(item.color)) throw new EditorialError("INVALID_REEL_COLOR", "가사 색상은 red 또는 blue여야 합니다.");
   }
   return reel;
 }

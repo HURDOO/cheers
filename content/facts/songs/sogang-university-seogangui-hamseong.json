@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-seogangui-hamseong",
+  "checkedAt": "2026-12-07",
+  "basis": "research/deep/sogang-university-originals-review.md",
+  "year": 2015,
+  "tags": [
+    "리딩곡"
+  ],
+  "origin": {
+    "kind": "unknown",
+    "title": "원곡 미확인",
+    "note": "2015 신곡 표기 · 작사·작곡 크레딧 비공개",
+    "verdict": "verified",
+    "sources": [
+      "sc"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 불린 해",
+      "value": "2015년 2월 26일 신입생 OR 대동제",
+      "verdict": "verified",
+      "sources": [
+        "or2015",
+        "sc"
+      ]
+    },
+    {
+      "label": "부르는 때",
+      "value": "OR · 응원대제전 · 축제",
+      "verdict": "verified",
+      "sources": [
+        "card2026",
+        "tros2025"
+      ]
+    },
+    {
+      "label": "이어 부르는 곡",
+      "value": "최근 OR에서 〈서강의 밤〉과 한 블록",
+      "verdict": "verified",
+      "sources": [
+        "or2026"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "〈TROS〉와 함께 서강대 최초의 학교 이름 응원가 두 곡 가운데 하나",
+      "verdict": "verified",
+      "sources": [
+        "sc"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc",
+      "kind": "cheer-squad",
+      "label": "트라이파시 SoundCloud 서강의 함성 (2015 신곡)",
+      "url": "https://soundcloud.com/sgu-tripathy/8mokpjn7i4di"
+    },
+    {
+      "id": "or2015",
+      "kind": "cheer-squad",
+      "label": "2015 OR 리딩곡 서강의 함성",
+      "url": "https://www.youtube.com/watch?v=KDzAiePK5Vk"
+    },
+    {
+      "id": "or2026",
+      "kind": "cheer-squad",
+      "label": "2026 교외 OR 서강의 함성&서강의 밤",
+      "url": "https://www.youtube.com/watch?v=y9w_rqZEYMA"
+    },
+    {
+      "id": "card2026",
+      "kind": "cheer-squad",
+      "label": "2026 CARDINAL 서강의 함성",
+      "url": "https://www.youtube.com/watch?v=__qqs5iaYYU"
+    },
+    {
+      "id": "tros2025",
+      "kind": "cheer-squad",
+      "label": "2025 응원대제전 TROS 03. 서강의 함성",
+      "url": "https://www.youtube.com/watch?v=zyuGVm0Irow"
+    }
+  ]
+}

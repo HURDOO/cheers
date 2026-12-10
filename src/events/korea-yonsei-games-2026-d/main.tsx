@@ -30,9 +30,20 @@ function ListenDeepLink() {
   return null;
 }
 
-function PlaybackAwareSwitch({ side, onChange }: Parameters<typeof RivalrySwitch>[0]) {
+type SideChangeProps = Parameters<typeof RivalrySwitch>[0];
+
+// Changing schools swaps every song list, so any open player must close first.
+function usePlaybackAwareChange(onChange: SideChangeProps["onChange"]): SideChangeProps["onChange"] {
   const { close } = useDPlayback();
-  return <RivalrySwitch side={side} onChange={(nextSide) => { close(); onChange(nextSide); }} />;
+  return (nextSide) => { close(); onChange(nextSide); };
+}
+
+function PlaybackAwareSwitch({ side, onChange }: SideChangeProps) {
+  return <RivalrySwitch side={side} onChange={usePlaybackAwareChange(onChange)} />;
+}
+
+function PlaybackAwareHero({ side, onChange }: SideChangeProps) {
+  return <RivalryHero side={side} onChange={usePlaybackAwareChange(onChange)} />;
 }
 
 function ConceptDPage() {
@@ -41,7 +52,7 @@ function ConceptDPage() {
     <KoreaYonseiGamesCPage
       concept="D"
       renderSchoolPicker={(props) => <PlaybackAwareSwitch {...props} />}
-      renderHero={({ side }) => <RivalryHero side={side} />}
+      renderHero={(props) => <PlaybackAwareHero {...props} />}
       renderSongs={({ side, content }) => <SongSections key={`songs-${side}`} side={side} content={content} />}
       renderFooter={({ side }) => <Finale side={side} />}
       renderRivalry={({ side, contents }) => <RivalryStory key={`rivalry-${side}`} side={side} contents={contents} />}

@@ -1352,23 +1352,182 @@ html[data-theme="light"] .archive {
 
 /* 가사 */
 
-.lyrics__body {
-  display: grid;
-  gap: 28px;
-}
+/* 가사 표기(docs/LYRICS_NOTATION.md)를 그리는 LyricsView. 곡 페이지와 따라 부르기가 함께 씁니다. */
 
-.lyrics__body p {
-  margin: 0;
-  padding-left: 20px;
-  border-left: 3px solid var(--c1);
-}
-
-.lyrics__body span {
-  display: block;
+.lv {
+  --team-ink: color-mix(in oklab, var(--c1) 50%, #fff);
+  --lv-gut: 40px;
+  --lv-gap: 28px;
+  --lv-line: 1.7;
+  --lv-mark: var(--text-3);
+  --lv-bar: var(--line-strong);
+  --lv-mask: var(--bg);
   font-size: clamp(19px, 1.9vw, 22px);
+}
+
+html[data-theme="light"] .archive .lv {
+  --team-ink: color-mix(in oklab, var(--c1) 88%, #000);
+}
+
+.lv-row {
+  display: grid;
+  grid-template-columns: var(--lv-gut) minmax(0, 1fr);
+  padding-bottom: var(--lv-gap);
+}
+
+.lv-row:last-child {
+  padding-bottom: 0;
+}
+
+.lv-gut {
+  position: relative;
+}
+
+/* 바는 절 아래 여백까지 이어져 다음 절의 바와 붙고, 회차 끝에서만 끊깁니다. */
+.lv-seg {
+  position: absolute;
+  top: 0;
+  bottom: calc(-1 * var(--lv-gap));
+  left: 14px;
+  border-left: 1.5px solid var(--lv-bar);
+}
+
+.lv-seg.is-start {
+  top: 0.62em;
+}
+
+.lv-seg.is-end {
+  bottom: 0.35em;
+}
+
+/* 절 맨 위 지시문([무반주] 등)은 바 범위 밖에 둡니다. */
+.lv-row.has-head .lv-seg.is-start {
+  top: calc(var(--lv-line) * 1em + 6px + 0.62em);
+}
+
+.lv-seg b {
+  position: absolute;
+  top: -0.5em;
+  left: 0;
+  padding: 0 3px;
+  background: var(--lv-mask);
+  color: var(--lv-mark);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  transform: translate(calc(-50% - 0.75px), -25%);
+}
+
+.lv-stanza {
+  margin: 0;
   font-weight: 700;
-  line-height: 1.7;
+  line-height: var(--lv-line);
   letter-spacing: -0.025em;
+}
+
+.lv-line {
+  display: block;
+}
+
+.lv-call {
+  margin: 0 0.25em;
+  color: var(--team-ink);
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.lv-call.is-echo {
+  font-size: 0.66em;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.lv-line--call {
+  padding-left: 1.4em;
+}
+
+.lv-line--call .lv-call {
+  margin: 0;
+  font-size: 0.8em;
+}
+
+.lv-ov {
+  display: inline-grid;
+  justify-items: start;
+  margin: 0 0.2em 0 0.1em;
+}
+
+.lv-ov__lyric {
+  border-bottom: 1.5px solid color-mix(in oklab, var(--team-ink) 45%, transparent);
+  color: var(--text-2);
+}
+
+.lv-ov__call {
+  margin-bottom: 4px;
+  color: var(--team-ink);
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+/* *연호*: 글자 위 드러냄표 */
+.lv-shout {
+  -webkit-text-emphasis-style: dot;
+  text-emphasis-style: dot;
+  -webkit-text-emphasis-color: var(--team-ink);
+  text-emphasis-color: var(--team-ink);
+  -webkit-text-emphasis-position: over right;
+  text-emphasis-position: over right;
+}
+
+.lv-cue {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+
+.lv-line--cue {
+  margin: 2px 0 6px;
+  text-align: center;
+}
+
+.lv-stanza > .lv-line--cue:first-child:not(:last-child) {
+  margin-top: 0;
+  text-align: left;
+}
+
+.lv-times {
+  margin-left: 8px;
+  color: var(--lv-mark);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.lv-again {
+  margin: 0;
+  color: var(--lv-mark);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.lv-mark {
+  color: var(--accent);
 }
 
 .lyrics__head {
@@ -1515,18 +1674,67 @@ html[data-theme="light"] .archive {
   -webkit-overflow-scrolling: touch;
 }
 
-.sing__stanza {
+.sing__lyrics {
+  --team-ink: rgba(255, 255, 255, 0.82);
+  --lv-gut: 44px;
+  --lv-gap: 1.4em;
+  --lv-line: 1.4;
+  --lv-mark: rgba(255, 255, 255, 0.72);
+  --lv-bar: rgba(255, 255, 255, 0.32);
+  --text-2: rgba(255, 255, 255, 0.72);
+  --surface-2: rgba(0, 0, 0, 0.25);
   max-width: 900px;
-  margin: 0 auto 1.4em;
+  margin: 0 auto;
   font-size: calc(clamp(26px, 7vw, 46px) * var(--sing-scale, 1));
+}
+
+html[data-theme="light"] .archive .sing__lyrics {
+  --team-ink: rgba(255, 255, 255, 0.82);
+}
+
+.sing__lyrics .lv-stanza {
   font-weight: 800;
-  line-height: 1.4;
   letter-spacing: -0.035em;
 }
 
-.sing__stanza span {
-  display: block;
+.sing__lyrics .lv-line {
   text-wrap: balance;
+}
+
+/* 팀 색 배경 위라 숫자 뒤를 가리지 않고, 바를 숫자 아래에서 시작합니다. */
+.sing__lyrics .lv-seg.is-start {
+  top: 1.1em;
+}
+
+.sing__lyrics .lv-row.has-head .lv-seg.is-start {
+  top: calc(var(--lv-line) * 1em + 6px + 1.1em);
+}
+
+.sing__lyrics .lv-seg b {
+  top: -0.95em;
+  background: none;
+  font-size: 13px;
+}
+
+.sing__lyrics .lv-shout {
+  -webkit-text-emphasis-color: #fff;
+  text-emphasis-color: #fff;
+}
+
+.sing__calls {
+  height: 42px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.sing__calls[aria-pressed="false"] {
+  opacity: 0.55;
+  text-decoration: line-through;
 }
 
 .sing__top {
@@ -1649,4 +1857,411 @@ html[data-theme="light"] .archive {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ── 정보 블록 · 팀 페이지 (성대 샘플) ───────────────────────────────────────
+ * 조사 결과를 개조식으로 보여 주는 블록입니다. 항목마다 출처 칩을 붙입니다.
+ */
+
+.src-chips {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: 8px;
+  vertical-align: 1px;
+}
+
+.src-chip {
+  padding: 1px 7px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  color: var(--text-3) !important;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.src-chip:hover {
+  color: var(--text) !important;
+}
+
+.fact-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.fact-tags li {
+  padding: 4px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fact-notes {
+  margin-top: 28px;
+}
+
+.fact-notes h3 {
+  margin: 0 0 12px;
+  color: var(--text-3);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.fact-notes ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fact-notes li {
+  position: relative;
+  padding-left: 16px;
+  color: var(--body);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.fact-notes li::before {
+  content: "";
+  position: absolute;
+  top: 0.72em;
+  left: 2px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.fact-sources {
+  margin-top: 24px;
+  color: var(--text-3);
+  font-size: 13px;
+}
+
+.fact-sources summary {
+  width: fit-content;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.fact-sources ul {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fact-sources a {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  color: var(--text-2) !important;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.fact-sources a:hover {
+  color: var(--text) !important;
+}
+
+.fact-sources a span {
+  flex-shrink: 0;
+  padding: 1px 7px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  color: var(--text-3);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.fact-sources a svg {
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.fact-footnote {
+  margin: 14px 0 0;
+  color: var(--text-3);
+  font-size: 12px;
+}
+
+.origin__sources {
+  margin: 14px 0 0;
+}
+
+.origin__sources .src-chips {
+  margin-left: 0;
+}
+
+.song__team-link {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #111 !important;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.song__team-link:hover {
+  background: #fff;
+}
+
+.team__lead {
+  margin: 16px 0 0;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: clamp(16px, 2vw, 19px);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.team__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 24px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.team__stats b {
+  margin: 0 2px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.team-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 0 0 20px;
+  padding: 16px 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: var(--bg-raised);
+}
+
+.team-banner:hover {
+  border-color: var(--line-hover);
+}
+
+.team-banner span {
+  color: var(--text-2);
+  font-size: 14px;
+}
+
+.team-banner b {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* ── 팀 페이지 ───────────────────────────────────────────────────────────── */
+
+/* 학교 구호는 흐린 배경 글씨로만 둡니다. 좁은 화면에서는 히어로 맨 아래에 흘려 두고,
+ * 넓은 화면에서는 제목·숫자와 겹치지 않게 오른쪽 아래에 깝니다. */
+.team__slogan {
+  position: relative;
+  z-index: 0;
+  max-width: var(--max);
+  margin: -12px auto 0;
+  padding: 0 var(--gutter) 22px;
+  color: rgba(255, 255, 255, 0.1);
+  font-size: clamp(26px, 8.4vw, 56px);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+.team__slogan span {
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .team__slogan {
+    position: absolute;
+    right: max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)));
+    bottom: 22px;
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.09);
+    font-size: clamp(48px, 5vw, 84px);
+    text-align: right;
+  }
+}
+
+/* 폰에서 카드 줄을 넘길 때 카드가 화면 끝에 붙지 않고 여백에 맞춰 멈추게 합니다. */
+.team .shared__songs {
+  scroll-padding-inline: var(--gutter);
+}
+
+/* 카드 줄은 가로로 넘기는 영역이라 바깥이 잘립니다. 이 팀 카드의 빛이 잘리지 않게 여백을 둡니다. */
+.team .shared__songs {
+  margin-bottom: -28px;
+  padding-top: 10px;
+  padding-bottom: 40px;
+}
+
+@media (min-width: 900px) {
+  .team .shared__songs {
+    margin-inline: -18px;
+    padding-inline: 18px;
+    scroll-padding-inline: 18px;
+  }
+
+  /* 넓은 화면에서는 세 장까지 줄 안에 들어오도록 조금씩 줄어들게 둡니다. */
+  .team .shared__songs .lcard {
+    flex: 0 1 290px;
+    min-width: 250px;
+  }
+}
+
+/* 계보 줄에서 이 팀 곡: 대표 가사를 조금 켜 두고 카드 아래에 팀색 빛을 깝니다. 다른 팀 카드는 홈과 같습니다. */
+.team .lcard--focus {
+  box-shadow:
+    var(--card-shadow),
+    0 16px 36px -14px color-mix(in srgb, var(--c2) 85%, transparent);
+}
+
+.team .lcard--focus .lcard__lyrics {
+  color: rgba(255, 255, 255, 0.66);
+  text-shadow: 0 0 24px rgba(255, 255, 255, 0.18);
+}
+
+/* 가리키면 다른 카드처럼 끝까지 밝아집니다. */
+.team .lcard--focus:hover .lcard__lyrics,
+.team .lcard--focus:focus-visible .lcard__lyrics {
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 0 28px rgba(255, 255, 255, 0.35);
+}
+
+.team__facts-body {
+  display: grid;
+  gap: 32px;
+}
+
+@media (min-width: 900px) {
+  .team__facts-body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 64px;
+  }
+}
+
+/*
+ * 실험(기본 배치): 추천 순서 그대로 카드를 흘리고, 다른 응원석과 같은 멜로디인 곡은 그 곡들과 한 묶음으로 둡니다.
+ * 칸 수(--cols)와 칸 차지(span)는 TeamPage에서 계산합니다. 묶음은 쪼개지 않고 한 칸 안에서 넘기지도 않습니다.
+ * 묶음이 남은 칸에 안 들어가 생긴 빈칸은 바로 뒤의 한 장짜리 카드를 당겨 메웁니다.
+ * 묶음 카드가 한 줄 칸 수보다 많을 때만 줄 전체를 화면 끝까지 넘기는 카드 줄로 둡니다(폰의 묶음과 같음).
+ */
+.tmix {
+  --gap: 16px;
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr));
+  gap: 48px var(--gap);
+  padding-top: 22px;
+}
+
+.tmix__item {
+  display: flex;
+  min-width: 0;
+}
+
+.tmix__item > .lcard {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.tmix__group {
+  position: relative;
+  min-width: 0;
+}
+
+/* 묶음 위 이름표와 묶음 폭만큼 이어지는 가는 선 */
+.tmix__label {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.tmix__label span {
+  flex-shrink: 0;
+  padding: 0 7px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.tmix__label b {
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+}
+
+.tmix__label::after {
+  content: "";
+  flex: 1 1 24px;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.tmix__cards {
+  display: flex;
+  gap: var(--gap);
+}
+
+.tmix__cards .lcard {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* 넘기는 묶음: 화면 끝까지 닿게 두고, 카드 그림자·빛이 잘리지 않게 위아래 여백을 두고 같은 만큼 당깁니다. */
+.tmix__group--strip .tmix__cards {
+  margin: -10px calc(var(--gutter) * -1) -30px;
+  padding: 10px var(--gutter) 30px;
+  overflow-x: auto;
+  scroll-padding-inline: var(--gutter);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.tmix__group--strip .tmix__cards::-webkit-scrollbar {
+  display: none;
+}
+
+/* 카드는 그리드 한 칸 폭에서 조금 줄여 다음 카드가 보이게 합니다. */
+.tmix__group--strip .tmix__cards .lcard {
+  flex: 0 0 calc((100% - (var(--cols, 1) - 1) * var(--gap) - 36px) / var(--cols, 1));
+  scroll-snap-align: start;
 }

@@ -1,4 +1,5 @@
 import publicCatalogData from "./generated/catalog.json";
+import { plainLyricLines } from "../../shared/lyrics.mjs";
 import originalSongData from "../../data/original-songs.json";
 import type {
   CatalogFile,
@@ -209,7 +210,8 @@ export const CHEER_SONGS: readonly CheerSong[] = publicCatalog.songs.map((publis
     .filter((id) => originalSongById.has(id));
   const sourceCheerSongId = relationshipTargets(published, "source-cheer-song")[0];
   const videos = published.videos.map((video) => toYouTubeMedia(published, video)).sort((left, right) => (left.rank ?? 99) - (right.rank ?? 99));
-  const previewLines = published.lyrics.lines.filter((line) => line.trim() !== "");
+  const plainLyrics = plainLyricLines(published.lyrics.lines);
+  const previewLines = plainLyrics.filter((line) => line.trim() !== "");
   const yearValue = timelineYear(published);
   const record: CheerSongRecord = {
     id: published.id,
@@ -228,7 +230,7 @@ export const CHEER_SONGS: readonly CheerSong[] = publicCatalog.songs.map((publis
     yearLabel: published.legacy?.yearLabel || published.quickFacts[0]?.value || "시기 미상",
     chronologyNote: published.legacy?.chronologyNote ?? "",
     ...(published.legacy?.durationSeconds ? { durationSeconds: published.legacy.durationSeconds } : {}),
-    lyrics: published.lyrics.lines,
+    lyrics: plainLyrics,
     description: published.legacy?.description || published.descriptionText,
     descriptionText: published.descriptionText,
     usageContext: published.legacy?.usageContext ?? "",
@@ -246,6 +248,7 @@ export const CHEER_SONGS: readonly CheerSong[] = publicCatalog.songs.map((publis
     teamColorAlt: team.colors.secondary,
     region: team.region,
     duration: videos[0]?.durationSeconds ?? record.durationSeconds ?? null,
+    lyricsSource: published.lyrics.lines,
     lyricLine1: previewLines[0] ?? "",
     lyricLine2: previewLines[1] ?? "",
     symbolicLine1: record.symbolicLines[0],

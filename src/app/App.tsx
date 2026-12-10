@@ -1,17 +1,20 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowLeft, Moon, Sun } from "lucide-react";
-import { getCheerSong } from "../data/catalog";
+import { TEAMS, getCheerSong } from "../data/catalog";
+import { getTeamPage } from "../data/facts";
 import { HomePage } from "./archive/HomePage";
 import { SongPage } from "./archive/SongPage";
+import { TeamPage } from "./archive/TeamPage";
 import { FILTER_TEAMS, songHref, type TeamFilter } from "./archive/lib";
 import "./archive/archive.css";
 
 const SITE_TITLE = "응원가 아카이브";
 const EVENT_URL = "/events/korea-yonsei-games-2026/";
 
-type Route = { songId: string | null; filter: TeamFilter; query: string; sing: boolean };
+type Route = { songId: string | null; teamId: string | null; filter: TeamFilter; query: string; sing: boolean };
 
 const SONG_PATH = /^\/songs\/([^/]+)\/?$/u;
+const TEAM_PATH = /^\/teams\/([^/]+)\/?$/u;
 
 /** 곡 주소는 /songs/<id>/ 입니다. 예전 ?song=<id> 링크도 그대로 엽니다. */
 function readRoute(): Route {
@@ -20,17 +23,21 @@ function readRoute(): Route {
   const songId = pathMatch ? decodeURIComponent(pathMatch[1]) : params.get("song");
   const team = params.get("team") ?? params.get("type") ?? "all";
   const validFilter = team === "baseball" || team === "university" || FILTER_TEAMS.some(({ id }) => id === team);
+  const teamMatch = window.location.pathname.match(TEAM_PATH);
+  const teamId = teamMatch ? decodeURIComponent(teamMatch[1]) : null;
 
   return {
     songId: songId && getCheerSong(songId) ? songId : null,
+    teamId: teamId && getTeamPage(teamId) ? teamId : null,
     filter: validFilter ? team : "all",
     query: params.get("q") ?? "",
     sing: params.get("mode") === "sing",
   };
 }
 
-function routeUrl({ songId, filter, query, sing }: Route) {
+function routeUrl({ songId, teamId, filter, query, sing }: Route) {
   if (songId) return `${songHref(songId)}${sing ? "?mode=sing" : ""}`;
+  if (teamId) return `/teams/${encodeURIComponent(teamId)}/`;
   const params = new URLSearchParams();
   if (filter !== "all") params.set("team", filter);
   if (query) params.set("q", query);
@@ -83,6 +90,8 @@ export default function App() {
   const [route, setRoute] = useState<Route>(readRoute);
   const homeScroll = useRef(0);
   const song = route.songId ? getCheerSong(route.songId) ?? null : null;
+  const teamPage = !song && route.teamId ? getTeamPage(route.teamId) ?? null : null;
+  const team = teamPage ? TEAMS.find(({ id }) => id === teamPage.teamId) ?? null : null;
   const isFirstRender = useRef(true);
 
   const routeRef = useRef(route);
@@ -98,7 +107,7 @@ export default function App() {
         window.history.go(-depth);
         return;
       }
-      const next = { ...current, songId: null, sing: false };
+      const next = { ...current, songId: null, teamId: null, sing: false };
       window.history.pushState(null, "", routeUrl(next));
       setRoute(next);
       window.scrollTo({ top: 0 });
@@ -146,13 +155,14 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = song ? `${song.title} · ${song.team} — ${SITE_TITLE}` : SITE_TITLE;
+    document.title = song ? `${song.title} · ${song.team} — ${SITE_TITLE}`
+      : teamPage ? `${teamPage.title} — ${SITE_TITLE}` : SITE_TITLE;
     if (isFirstRender.current) {
       isFirstRender.current = false;
       return;
     }
     trackPageView();
-  }, [song]);
+  }, [song, teamPage]);
 
   const updateList = useCallback((patch: Partial<Pick<Route, "filter" | "query">>) => {
     const next = { ...routeRef.current, ...patch };
@@ -164,7 +174,7 @@ export default function App() {
     <div className="archive">
       <header className="topbar">
         <div className="topbar__inner">
-          {song ? (
+          {song || teamPage ? (
             <a
               className="topbar__back"
               href="/"
@@ -191,6 +201,8 @@ export default function App() {
       <main>
         {song ? (
           <SongPage song={song} navigate={navigate} singing={route.sing} onSing={setSing} />
+        ) : teamPage && team ? (
+          <TeamPage team={team} page={teamPage} navigate={navigate} />
         ) : (
           <HomePage
             filter={route.filter}

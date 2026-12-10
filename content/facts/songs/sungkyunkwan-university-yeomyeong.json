@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-yeomyeong",
+  "checkedAt": "2026-08-09",
+  "basis": "research/deep/batches/2026-08-08-sungkyunkwan-university-b.json",
+  "year": 2011,
+  "tags": [
+    "입문 추천",
+    "어깨동무"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "unknown",
+    "title": "원곡 미확인",
+    "note": "공식 자료와 팬 영상 댓글에서 원곡 단서를 찾지 못함 (2026년 12월)",
+    "sources": [
+      "guide"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "응원 OT 교육곡 · 대동제·ESKARA 피날레에도 등장",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "festival2016"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2011년 (응원단 공식 영상 표기)",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "festival2026"
+      ]
+    },
+    {
+      "label": "동작 배우기",
+      "value": "공식 응원법 가이드 8장 (2024)",
+      "verdict": "verified",
+      "sources": [
+        "guide"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2014 신입생 OT부터 2026 문행대동제까지 공식 영상 기록이 이어지는 곡",
+      "verdict": "verified",
+      "sources": [
+        "ot2014",
+        "festival2026"
+      ]
+    },
+    {
+      "text": "2014년 공식 영상은 이 곡을 ‘희망의 빛’으로 소개",
+      "verdict": "reported",
+      "sources": [
+        "ot2014"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=_WXaVWEQTlY"
+    },
+    {
+      "id": "festival2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=9YAk27vwRFA"
+    },
+    {
+      "id": "guide",
+      "kind": "cheer-squad",
+      "label": "응원법 가이드 8장: 여명",
+      "url": "https://www.youtube.com/watch?v=3RBUSWVOKCU"
+    },
+    {
+      "id": "ot2014",
+      "kind": "cheer-squad",
+      "label": "2014 신입생 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=drLq_CVJsIE"
+    },
+    {
+      "id": "festival2016",
+      "kind": "cheer-squad",
+      "label": "2016 인사캠 대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=kiBGYASgH9Y"
+    }
+  ]
+}

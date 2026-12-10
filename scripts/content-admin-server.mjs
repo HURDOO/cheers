@@ -45,6 +45,7 @@ const staticFiles = new Map([
   ["/reel-review.js", { filePath: path.join(adminDirectory, "reel-review.js"), type: "text/javascript; charset=utf-8" }],
   ["/styles.css", { filePath: path.join(adminDirectory, "styles.css"), type: "text/css; charset=utf-8" }],
   ["/shared/inline-notes.mjs", { filePath: path.join(sharedDirectory, "inline-notes.mjs"), type: "text/javascript; charset=utf-8" }],
+  ["/shared/lyrics.mjs", { filePath: path.join(sharedDirectory, "lyrics.mjs"), type: "text/javascript; charset=utf-8" }],
   ["/shared/youtube.mjs", { filePath: path.join(sharedDirectory, "youtube.mjs"), type: "text/javascript; charset=utf-8" }],
 ]);
 

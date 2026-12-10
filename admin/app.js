@@ -1178,8 +1178,8 @@ function songForm(song, organizationId, seed = null) {
     </section>
     ${existing ? researchSection(value, latestJob) : ""}
     <section class="form-section" data-song-panel="lyrics">
-      <header class="form-section-header"><div><h3>가사</h3><p>한 줄씩 입력해요. 공개 화면에서는 처음 두 줄만 먼저 보여요.</p></div></header>
-      <label class="field"><span>전체 가사</span><textarea name="lyrics" rows="9">${escapeHtml(value.lyrics?.lines?.join("\n") ?? "")}</textarea></label>
+      <header class="form-section-header"><div><h3>가사</h3><p>반복과 구호는 표기대로 적으면 공개 화면에서 풀어 보여요.</p></div></header>
+      <label class="field"><span>전체 가사</span><textarea name="lyrics" rows="9">${escapeHtml(value.lyrics?.lines?.join("\n") ?? "")}</textarea><p class="field-help">한 줄씩, 절 사이는 빈 줄. <code>( )</code> 뒤에 받는 구호 · <code>{가사|구호}</code> 동시에 외치는 말 · <code>[ ]</code> 지시문 · <code>*단어*</code> 다 같이 연호 · 줄 끝 <code>×2</code> 그 줄, 절 밑 <code>×2</code> 그 절 · <code>|:</code> … <code>:|</code> 사이 전체. 자세한 규칙은 docs/LYRICS_NOTATION.md</p></label>
     </section>
     <section class="form-section">
       <header class="form-section-header"><div><h3>간단 정보</h3><p>세 항목까지 표시해요. 첫 라벨은 사용 시작으로 고정돼요.</p></div></header>
@@ -2314,7 +2314,7 @@ function renderLyricsWorkPanel(song) {
         </div>
       </div>
       <div class="work-lyrics-editor">
-        <label class="field"><span>전체 가사 <small>한 줄씩 · 공개 화면에서는 처음 두 줄을 먼저 보여요</small></span><textarea id="work-lyrics-input" rows="16">${escapeHtml(draft.text)}</textarea></label>
+        <label class="field"><span>전체 가사</span><textarea id="work-lyrics-input" rows="16">${escapeHtml(draft.text)}</textarea><p class="field-help">한 줄씩, 절 사이는 빈 줄. <code>( )</code> 뒤에 받는 구호 · <code>{가사|구호}</code> 동시에 외치는 말 · <code>[ ]</code> 지시문 · <code>*단어*</code> 다 같이 연호 · 줄 끝 <code>×2</code> 그 줄, 절 밑 <code>×2</code> 그 절 · <code>|:</code> … <code>:|</code> 사이 전체. 자세한 규칙은 docs/LYRICS_NOTATION.md</p></label>
         <details class="editor-preview" open><summary>공개 화면 미리보기</summary><div class="editor-reading" id="work-lyrics-preview"></div></details>
       </div>
     </div>

@@ -15,3 +15,13 @@
 - 2026 문행대동제 플레이리스트: https://www.youtube.com/watch?v=5TuN6DY8fdQ
 - 찬란 공식 공연 영상: https://www.youtube.com/watch?v=FGSLLhPxB30
 - 성균관대 총동창회 인터뷰: https://alumni.skku.edu/alumni/circular/interview.do?article.offset=30&articleLimit=10&articleNo=59367&mode=view
+
+## 가사 출처 확인
+
+2026 문행대동제 공식 교차편집은 0:16부터 곡 본편을 표시한다. 같은 해 ESKARA 공연을 비교 자료로 쓸 수 있다. 확인한 공연 설명에는 가사 원문이 실려 있지 않다.
+
+[문행대동제 본편 0:16](https://www.youtube.com/watch?v=FGSLLhPxB30&t=16s) · [ESKARA 공식 공연](https://www.youtube.com/watch?v=S-3S378LhBE)
+
+## 가사 입력 기준
+
+2026 문행대동제 킹고응원단 공식 플레이리스트 음원(5TuN6DY8fdQ, Track 05)을 대조해 전체 가사를 등록했다.

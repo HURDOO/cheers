@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "songId": "lg-twins-choehu-ui-gyeoltu",
+  "checkedAt": "2026-12-05",
+  "basis": "research/deep/batches/2026-08-08-lg-c.json",
+  "year": 2015,
+  "tags": [
+    "팀 응원가",
+    "후반부"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "최후의 결투",
+    "artist": "홍대성",
+    "meta": "2014 · 영화 《군도: 민란의 시대》 OST",
+    "verdict": "verified",
+    "sources": [
+      "mv2026"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "경기 후반 대형 응원 · 통천 응원과 함께",
+      "verdict": "reported",
+      "sources": [
+        "ks2023"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2015년 · 저작권 문제로 쉬었다가 2021년 부활",
+      "verdict": "reported",
+      "sources": [
+        "mv2021"
+      ]
+    },
+    {
+      "label": "지금도",
+      "value": "2026 시즌 구단 공식 응원가 MV",
+      "verdict": "verified",
+      "sources": [
+        "mv2026"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2023 한국시리즈 5차전 떼창 영상이 따로 모일 만큼 큰 경기에서 부르는 곡",
+      "verdict": "reported",
+      "sources": [
+        "ks2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mv2026",
+      "kind": "club",
+      "label": "LGTWINSTV — 26시즌 응원가 MV [최후의 결투]",
+      "url": "https://www.youtube.com/watch?v=p0ZnClEQzSk"
+    },
+    {
+      "id": "mv2021",
+      "kind": "fan",
+      "label": "LG 트윈스 응원가 ‘최후의 결투’ 뮤직비디오 (2021)",
+      "url": "https://www.youtube.com/watch?v=IOY-Qihm1Ls"
+    },
+    {
+      "id": "ks2023",
+      "kind": "fan",
+      "label": "2023 한국시리즈 5차전 최후의 결투 응원 모음",
+      "url": "https://www.youtube.com/watch?v=XnKnVLFbTzY"
+    }
+  ]
+}

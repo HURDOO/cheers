@@ -24,7 +24,7 @@
         "워워워워워 워워워워워",
         "이곳에 가득 피우리라",
         "",
-        "워어어 어어 어 (X8)",
+        "워어어 어어 어 ×8",
         "",
         "워워워워워 지금 이 순간",
         "우리의 함성 꽃이 되어",
@@ -68,8 +68,9 @@
         "targetId": "coldplay-viva-la-vida"
       }
     ],
-    "revision": 4,
+    "revision": 5,
     "createdAt": "2026-09-05T06:15:38.118Z",
-    "updatedAt": "2026-09-20T17:44:05.680Z"
+    "updatedAt": "2026-12-05T19:36:20.526Z",
+    "descriptionStatus": "polished"
   }
 }

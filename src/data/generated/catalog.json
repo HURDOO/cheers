@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "releaseId": "20260926T155849791Z-ec9f7770fa",
-  "generatedAt": "2026-09-26T15:58:49.791Z",
+  "releaseId": "20261210T101212306Z-87b4fa3c87",
+  "generatedAt": "2026-12-10T10:12:12.306Z",
   "organizations": [
     {
       "id": "doosan-bears",
@@ -89,6 +89,28 @@
       "colors": {
         "primary": "#041E42",
         "secondary": "#D00F31"
+      }
+    },
+    {
+      "id": "samsung-lions",
+      "name": "삼성 라이온즈",
+      "abbreviation": "SSL",
+      "type": "baseball",
+      "region": "대구",
+      "colors": {
+        "primary": "#074CA1",
+        "secondary": "#0A2A5C"
+      }
+    },
+    {
+      "id": "sogang-university",
+      "name": "서강대학교",
+      "abbreviation": "Sogang",
+      "type": "university",
+      "region": "서울",
+      "colors": {
+        "primary": "#9D2235",
+        "secondary": "#4A4A4A"
       }
     },
     {
@@ -425,7 +447,7 @@
           "달려 달려 나가자 (야!)",
           "으쌰 으쌰 베어스 (야!)",
           "싸워 싸워 이기자 (야!)",
-          "두산 베어스",
+          "두산 베어스~",
           "",
           "왔어 왔어 우리가 왔어 허슬두!",
           "왔어 왔어 우리가 왔어 허슬두!",
@@ -500,8 +522,8 @@
         "description": "짧은 구호와 팀명을 반복하며 어깨동무·호응을 유도하는 빠른 응원가다.",
         "usageContext": "선취점, 홈런, 대량 득점 등 분위기가 크게 오를 때 어깨동무를 하고 사용된다."
       },
-      "sourceRevision": 4,
-      "contentHash": "36775257cf587dd49c80a6c7074fc6577e3f9caebad1e19455ffb958f6ba3d67"
+      "sourceRevision": 6,
+      "contentHash": "9f51bd113c9ccc4066de5de0af32b15dc29595e60896130251786a20c55ebadf"
     },
     {
       "id": "hanwha-eagles-saranghanda-eagles",
@@ -617,14 +639,29 @@
       "descriptionText": "한양대학교를 대표하는 응원가로, 한양대 응원가 가운데 가장 널리 알려지고 사랑받는 곡 중 하나다. 익숙한 멜로디와 함께 수많은 학생이 한꺼번에 참여하는 대형 떼창곡으로, 축제와 응원제에서 특히 큰 호응을 얻는다.[* 한대신문 「하나의 한양을 응원하는 이름, RHooters」: https://www.hynews.ac.kr/news/articleView.html?idxno=13296]\n\n본곡에 들어가기 전에는 전주의 “오~ 오오오” 선율에 맞춰 ‘애국한양! 무적한대! 영원토록! 승리하라!’라는 구호를 외친다. 이때 허리를 뒤로 크게 젖히며 구호를 외치는 것이 포인트로, 본곡이 시작되면 서로 어깨를 걸고 한양의 승리를 함께 노래한다. 응원석 전체가 같은 구호와 동작으로 움직이다 곧바로 대규모 떼창으로 이어지는 것이 이 곡의 가장 큰 특징이다.[* 한양대학교 응원가 관련 기록: https://namu.wiki/w/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80][* RHooters 공식 ‘한양을 위하여’ 영상: https://www.youtube.com/watch?v=sovNdLkcpG0]\n\n전주가 끝나고 본곡이 시작되면 관중들은 서로 어깨를 걸고 몸을 숙였다 펴며 한양의 승리를 외친다. 짧은 구호보다는 응원석 전체가 같은 선율과 동작으로 움직이는 데 초점이 맞춰져 있어, 음원으로 들을 때보다 실제 축제나 응원제 현장에서 더욱 존재감이 큰 곡이다.[* RHooters 공식 ‘한양을 위하여’ 영상: https://www.youtube.com/watch?v=sovNdLkcpG0]\n\n원곡은 이탈리아 심포닉 메탈 밴드 Rhapsody의 1998년 곡 〈Emerald Sword〉다. 두산 베어스가 2015년부터 같은 곡을 개사한 ‘승리를 위하여’를 사용한 뒤, 한양대학교에서는 2016년 이를 다시 학교에 맞게 변형한 ‘한양을 위하여’를 사용하기 시작했다. [* Rhapsody of Fire 공식 곡 페이지: https://www.rhapsodyoffire.com/emerald-sword/][* 2025년 루터스 창단 50주년 공연에서는 2016년 당시 응원단이 직접 이 곡을 다시 공연했으며, 영상에도 ‘SINCE 2016’이라고 명시되어 있다. https://www.youtube.com/watch?v=yW3x77vFT3o] 같은 해 성균관대학교에서도 같은 원곡을 쓴 ‘승리를 위하여’가 등장했다.[* 킹고응원단 2026 상반기 응원 OT 「승리를 위하여」: https://www.youtube.com/watch?v=TPos2AcyLX4]\n\n때문에 두산의 ‘승리를 위하여’를 알고 있는 사람에게는 처음부터 상당히 익숙하게 들린다. 선율뿐 아니라 승리를 반복해서 외치는 가사 구조와 응원 방식도 비슷해, 야구장에서 먼저 이 곡을 접한 사람이라면 한양대 응원가를 처음 듣고도 금방 따라갈 수 있다. 반대로 한양대 학생이 잠실야구장에서 두산판을 들으면 익숙한 선율에서 학교 이름 대신 두산을 외치는 묘한 경험을 하게 된다.\n\n‘한양을 위하여’는 라치오스를 비롯한 각종 교내 행사에서 꾸준히 사용되며 한양대학교 축제의 대표적인 떼창곡으로 자리잡았다. 응원단 공연에서만 끝나는 것도 아니어서, 축제에 초청된 아티스트가 직접 이 곡을 부르며 학생들의 떼창을 유도하기도 한다.\n\n특히 잔나비와의 인연이 유명하다. 2022년 라치오스에서 잔나비가 ‘한양을 위하여’를 준비해 왔지만 코로나19 이후 대면 응원 문화가 끊겼던 탓에 학생들이 곡을 제대로 따라 부르지 못하는 일이 있었다. 이후 2024년 잔나비가 다시 같은 곡을 부르자 이번에는 관객들이 곧바로 떼창에 참여했고, 한양교지는 이를 한양의 응원 문화가 다시 자리잡은 장면으로 소개했다.[* 한양교지 「라치오스: 파도가 지나간 자리」: https://hygyoji.com/boards/144/view][* 2024 라치오스 잔나비 무대: https://www.youtube.com/watch?v=ddRnTqmokFg]\n\n한양대학교 응원단 루터스가 최근 신규 응원가를 여럿 발표하고 응원제를 확대하고 있는데, 그중에서도 ‘한양을 위하여’는 여전히 기존 한양 응원 문화를 상징하는 대표곡의 위치를 유지하고 있다. 2025년 한대신문 인터뷰에서도 루터스 단장이 가장 많이 알려진 곡으로 ‘한양을 위하여’를 가장 먼저 꼽았고, 부단장 역시 직접 이 곡을 대표 응원가로 표현했다.[* 한대신문 「하나의 한양을 응원하는 이름, RHooters」: https://www.hynews.ac.kr/news/articleView.html?idxno=13296]\n\n서울캠퍼스에서만 사용하는 응원가도 아니다. 서울캠퍼스의 라치오스뿐 아니라 ERICA캠퍼스의 응원 행사에서도 사용되며, 두 캠퍼스가 각자 다른 축제와 응원 문화를 가지고 있으면서도 이 곡에서는 같은 ‘한양’의 이름으로 응원한다.[* 2026 서울캠퍼스 공연: https://www.youtube.com/watch?v=IEubV-pE9ZA][* 2026 ERICA 공연: https://www.youtube.com/watch?v=eG5vI8VYmnM]\n\n- 공식 제목은 ‘한양을 위하여’다. 루터스 공식 채널에서도 이 제목으로 독립된 응원가 영상을 공개하고 있다.[* RHooters 공식 단독 영상: https://www.youtube.com/watch?v=sovNdLkcpG0] 다만 두산 베어스의 ‘승리를 위하여’와 같은 선율과 비슷한 구성을 사용하기 때문에, 일부 학생들은 이 곡 역시 ‘승리를 위하여’라고 부르기도 한다.",
       "lyrics": {
         "lines": [
-          "오~오오오 (애국한양! 무적한대!)",
-          "오~오오오 (영원토록! 승리하라!)",
+          "오~오오오 (애국한양!) 오~오오오 (무적한대!)",
+          "오~오오오 (영원토록!) 오~오오오 (승리하라!)",
           "",
           "한양의 승리를 위하여",
           "오늘도 힘차게 외치자",
           "하늘에 소리쳐 우리의 함성을",
           "한양의 승리를 위하여",
-          "(X4)"
+          "",
+          "한양의 승리를 위하여",
+          "오늘도 힘차게 외치자",
+          "하늘에 소리쳐 우리의 함성을",
+          "한양의 승리를 위하여",
+          "",
+          "[무반주]",
+          "한양의 승리를 위하여",
+          "오늘도 힘차게 외치자",
+          "하늘에 소리쳐 우리의 함성을",
+          "한양의 승리를 위하여",
+          "",
+          "한양의 승리를 위하여",
+          "오늘도 힘차게 외치자",
+          "하늘에 소리쳐 우리의 함성을",
+          "한양의 승리를 위하여"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -706,8 +743,136 @@
         "description": "한양대 응원단 RHooters가 축제·응원행사에서 사용하는 집단 합창곡이다. 공식 제목은 ‘한양을 위하여’다.",
         "usageContext": "라치오스 축제, 응원단 공식 영상, 교내 방송과 아티스트 협업 무대에서 사용된다."
       },
-      "sourceRevision": 6,
-      "contentHash": "7c04f89f43ff7cfcf874994437ccb922dbad740815ce42d42547baed748e23b1"
+      "sourceRevision": 7,
+      "contentHash": "8037e15fd6ee5aea6f1e8b6f276ecd9b070423e1ad395f875052246c62e796bc"
+    },
+    {
+      "id": "kia-tigers-kang-han-ul",
+      "organizationId": "kia-tigers",
+      "title": "강한울 응원가",
+      "aliases": [
+        "강한울 응원가 (KIA)"
+      ],
+      "symbolicLines": [
+        "강한울 오 강한울",
+        "강한울을 위하여"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "강한울 오 강한울",
+          "기아 타이거즈",
+          "외쳐라 타이거즈",
+          "강한울을 위하여",
+          "(X2)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "2014년 · KIA 시절 (2014~2016)"
+        },
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=ulkPeIaJrdM",
+          "videoId": "ulkPeIaJrdM",
+          "title": "KIA타이거즈 강한울 응원가(코리아 오 코리아)",
+          "channelName": "뽀찌타이거즈",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=sOaUkOa2YrE",
+          "videoId": "sOaUkOa2YrE",
+          "title": "기아 강한울 응원가(2014)",
+          "channelName": "응원가 아카이브",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "the-crack-korea-oh-korea"
+        }
+      ],
+      "sourceRevision": 5,
+      "contentHash": "d171c97c40582430815d5c190dcabe75b8d50cf4d45c49d4a7601f0dae7e7c64"
+    },
+    {
+      "id": "kia-tigers-kia-eopsineun-motsara",
+      "organizationId": "kia-tigers",
+      "title": "KIA 없이는 못 살아",
+      "aliases": [
+        "기아 없이는 못 살아",
+        "KIA 없이는 못살아"
+      ],
+      "symbolicLines": [
+        "KIA 없이는 못 살아",
+        "정말 정말 못 살아"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "KIA 없이는 못 살아~",
+          "정말 정말 못 살아~"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "늦어도 2008년부터"
+        },
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=2KH16aQ56DM",
+          "videoId": "2KH16aQ56DM",
+          "title": "부산 사직 | KIA vs 롯데 | KIA 팀응원가 - 기아 없이는 못살아",
+          "channelName": "응하컬 - 응원가로 하나되는 컬렉션",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=6RiMyqT3_t0",
+          "videoId": "6RiMyqT3_t0",
+          "title": "기아없이는 못살아 (원곡 그대없이는못살아_패티김)",
+          "channelName": "dsHaha_",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "patti-kim-geudae-eopsineun-motsara"
+        }
+      ],
+      "sourceRevision": 4,
+      "contentHash": "641127c8a5d4b6d5f7b69405e24d2518c953fec0d473c5e011dd27492144d42d"
     },
     {
       "id": "kia-tigers-kiareul-eungwonhara",
@@ -904,18 +1069,29 @@
       "descriptionText": "고려대학교에서 가장 오래 살아남은 현역 응원가 가운데 하나이자, 득점과 승리, 그리고 응원의 마지막을 책임지는 곡이다. 곡을 소개할 때도 “민족의 노래! 승리의 노래! 뱃노래!”라는 선창이 거의 한 세트처럼 따라붙는다. 「민족의 아리아」가 오늘날 고려대를 상징하는 대표적인 떼창이라면, 「뱃노래」는 그보다 훨씬 오래전부터 고대의 ‘승리’를 맡아온 노래에 가깝다.\n[* 참고: 2025 입실렌티 「민족의 노래! 승리의 노래! 뱃노래!」 영상: https://www.youtube.com/watch?v=lcixKZpZYwU]\n\n고연전에서는 역할이 아주 명확하다. 고려대가 득점했을 때, 경기를 이겼을 때, 그리고 응원 전체를 마칠 때 꺼내는 승리곡이다. 그래서 경기를 보지 않고 응원에만 정신이 팔려 있어도 「뱃노래」가 시작되면 점수가 났다는 사실을 알 수 있을 정도다. 특히 농구처럼 득점이 잦은 경기에서는 이 곡을 계속 반복하게 되는데, 허리를 크게 움직이는 응원법까지 겹쳐 다음 날 몸이 남아나지 않는다는 농담도 따라붙는다.\n[* 참고: 2014 정기 고연전 농구 승리 후 뱃노래 현장 영상: https://www.youtube.com/watch?v=XjjAVWMSoac]\n\n무엇보다 유명한 것은 제목 그대로 ‘배를 타는’ 응원 동작이다. 경기장 관중석에서는 옆 사람과 어깨를 걸고 몸을 크게 앞뒤로 움직이고, 합동응원전이나 입실렌티에서는 아예 바닥에 줄지어 앉아 앞사람의 어깨를 잡은 채 일제히 앞뒤로 몸을 젓는다. 수많은 사람이 같은 박자로 상체를 숙였다 일으키는 모습을 멀리서 보면 정말 한 배에 탄 뱃사공들이 함께 노를 젓는 듯하다. 노래 제목과 응원 동작이 이보다 직접적으로 맞아떨어지는 곡도 드물다.\n[* 참고: 고려대학교 「뱃노래」 응원법·조정 퍼포먼스 정리: https://m.namu.moe/w/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%EB%8C%80%20%EC%9D%B4%EC%A0%84]\n\n경기장에서 부르는 「뱃노래」와 입실렌티에서 듣는 「뱃노래」는 느낌도 조금 다르다. 경기 중에는 득점 직후 필요한 부분을 반복하며 빠르게 분위기를 끌어올리는 반면, 판쓸이 응원에서는 곡을 길게 이어가며 마지막을 장식한다. 주요 공연과 응원이 모두 끝난 뒤 남은 사람들이 다시 바닥에 앉아 서로의 어깨를 잡고 「뱃노래」를 부르는 장면은 사실상 입실렌티의 엔딩처럼 자리 잡았다. 그래서 이 곡은 고연전에서 이겼을 때만 부르는 승리곡을 넘어, ‘오늘 응원의 피날레를 장식한다’는 신호이기도 하다.\n[* 참고: 2022 입실렌티 판쓸이 응원 영상: https://www.youtube.com/watch?v=WFLXcX9xICQ]\n[* 참고: 2026 입실렌티 3부 피날레 영상: https://www.youtube.com/watch?v=0I68AUpqaqc&t=1114s]\n\n「뱃노래」가 처음 등장한 것은 1974년이다. 고려대학교 교우회의 고연전 연표에도 그해의 주요 사건으로 ‘응원곡 뱃노래 등장’이 기록돼 있으며, 당시 자료를 정리한 고대신문에는 신곡 「뱃노래」가 ‘최고의 극찬’을 받았다고 적혀 있다. 등장하자마자 강한 인상을 남긴 곡이 반세기를 넘겨 현역으로 살아남은 셈이다. 원곡은 경상도 민요 「뱃노래」로, 익숙한 ‘어기여차’ 가락에 고려대식 편곡과 연세대를 겨냥한 가사가 붙었다.\n[* 참고: 고려대학교 교우회 고연전 연표: https://kuaa.or.kr/member/bulletin/coverStoryFeature.do?actionMode=S&contentsIdx=0&currentPage=5&numPerPage=10&searchStr=&search_numPerPage=10&seqStr=0]\n[* 참고: 고대신문 「열정과 우정, 고연전의 역사-5」: https://www.kunews.ac.kr/news/articleView.html?idxno=12010]\n[* 참고: 고려대학교 응원단 공식 OT: https://www.youtube.com/watch?v=YbADjuEahzg]\n[* 참고: 국립국악원 교과서 표준악보집 「뱃노래」: https://www.gugak.go.kr/userfiles/files/textbook_final.pdf]\n[* 참고: 민요 「뱃노래」는 뱃일에서 불리던 노동요가 통속민요로 다듬어진 계통으로, ‘뱃노래’라는 이름 자체는 여러 지역의 어업 노동요에도 폭넓게 쓰인다. 고려대판의 정확한 1974년 편곡·개사자는 현재 확인되는 자료만으로는 명확하지 않다. - 국립국악원 국악사전 「뱃노래」: https://www.gugak.go.kr/ency/topic/view/842]\n\n1974년에 등장한 노래가 50년 넘게 최신 응원가들과 나란히 현역으로 남아 있는 이유는 의외로 단순하다. 점수가 나면 부르고, 이기면 부르고, 마지막에는 모두가 서로의 어깨를 잡고 다시 부른다. 언제 이 노래를 꺼내야 하고, 나오면 무엇을 해야 하는지가 세대를 넘어 공유되어 있는 곡이다. 고려대의 수많은 응원가 중에서도 「뱃노래」가 유독 오래 살아남은 힘은 바로 거기에 있다.\n\n- 지금 입실렌티나 합동응원전에서 볼 수 있는 바닥에 줄지어 앉아 노를 젓는 ‘조정 퍼포먼스’는 곡 자체보다 훨씬 늦게 생겼다. 2012년경부터 시작된 것으로 알려져 있는데, Young Tigers·조정부 계열에서 시작됐다는 설과 2012 입실렌티에서 자작자동차공학회가 처음 했다는 설이 함께 전해진다. 2014년 고연전 5전 전승 때에는 응원단 주도로 수백 명이 함께 노를 젓는 대형 퍼포먼스로까지 확대됐다. 따라서 1974년 기록에 등장하는 ‘힘찬 율동’과 오늘날의 앉아서 노 젓기는 구분해서 보는 편이 맞다. [* 참고: 고려대학교 「뱃노래」 응원법·조정 퍼포먼스 정리: https://m.namu.moe/w/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%EB%8C%80%20%EC%9D%B4%EC%A0%84]\n- 오래된 곡답게 세대에 따른 작은 가사 차이도 있다. 오늘날에는 첫 구절을 ‘즐거운 고연전 날에’라고 부르지만, 1980~90년대에는 ‘신나는 고연전 날에’라고 부르는 경우도 많았다고 전해진다.\n[* 참고: 고려대학교 「뱃노래」 과거 가사 정리: https://www.readonly.wiki/w/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80]\n- 프로야구에서도 이 곡의 서로 다른 부분을 들을 수 있다. 두산 베어스는 가사 없이 ‘빰빰빠밤빰’으로 이어지는 대목을 짧은 리듬 응원으로, 롯데 자이언츠는 ‘어기여차’가 반복되는 대목을 중심으로 사용한다. 두산의 정확한 최초 도입 연도는 확인되지 않지만 관련 응원가 자료에서는 적어도 구단명이 두산으로 바뀐 1999년 이전 OB 베어스 시절부터 사용한 것으로 정리한다. 반면 롯데가 고려대 「뱃노래」를 구단에 맞게 개사해 사용한다는 사실은 2014년 일간스포츠의 대학·프로 응원가 계보 기사에서도 확인된다. 고려대판 한 곡을 듣다 보면 두 구단 팬들에게 각각 익숙한 대목이 차례로 나타나는 셈이다.\n[* 참고: 「뱃노래」의 KBO 사용 계보 정리: https://www.namu.moe/w/%EB%B1%83%EB%85%B8%EB%9E%98]\n[* 참고: 일간스포츠 「대학응원가와 프로 응원가는 왜 같을까」: https://sports.news.nate.com/view/20140208n04707]",
       "lyrics": {
         "lines": [
+          "[느리게]",
           "즐거운 고연전 날에 연대생 우는 소리",
           "지고 가는 연대생이 처량도 하구나",
-          "어기야 디어차 (어기여차) 어기야 디여 어기여차",
+          "어기야 디어차 어기야 디여 어기여차",
           "뱃놀이 가잔다",
           "",
-          "어기여차 에헤 어기여차쿵 (X4)",
+          "[빠르게]",
+          "어기여차 에헤 어기여차쿵 (하나!)",
+          "어기여차 에헤 어기여차쿵 (둘!)",
+          "어기여차 에헤 어기여차쿵 (셋!)",
+          "어기여차 에헤 어기여차쿵 (넷!)",
+          "",
           "빰빰빠밤빰 빰빰빠밤빰 빰빰빠밤빰빰빠빰 빰빰빠밤빰",
           "",
-          "즐거운 고연전 날에 연대생 우는 소리",
+          "즐거운 고연전 날에 연대생 우는 소리 (으쌰라 으쌰)",
           "지고 가는 연대생이 처량도 하구나",
-          "어기야 디어차 (어기여차) 어기야 디여 어기여차",
-          "뱃놀이 가잔다 (X2)"
+          "어기야 디어차 (어기여차!) 어기야 디여 어기여차",
+          "뱃놀이 가잔다",
+          "",
+          "즐거운 고연전 날에 연대생 우는 소리 (으쌰라 으쌰)",
+          "지고 가는 연대생이 처량도 하구나",
+          "어기야 디어차 (어기여차!) 어기야 디여 어기여차",
+          "뱃놀이 가잔다"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -1007,8 +1183,8 @@
         "description": "한국 전통민요를 응원용으로 편곡한 고려대의 대표 승리곡으로, 득점이나 경기 승리 직후 모두 어깨를 걸고 앞뒤로 움직이는 모습이 핵심이다.",
         "usageContext": "고연전 득점·골·승리 직후, 입실렌티 피날레와 판쓸이 응원, 단과대·뒤풀이 응원에서 반복된다."
       },
-      "sourceRevision": 6,
-      "contentHash": "4ce8bd7566575f71fbb81c4a071261aca2ef202381a08b92fa281af9fc11f846"
+      "sourceRevision": 7,
+      "contentHash": "8ffb10d046869e93dbf7bee58fe91e8a550db1d56e9c27b6cc15b4a8d89c7158"
     },
     {
       "id": "korea-university-chulsapyo",
@@ -1026,20 +1202,22 @@
           "동쪽에 밝음이 해와 달 같도다",
           "우리의 의기를 크게 하고서",
           "밝은 다스림 펼쳐야 하리라",
-          "X2",
+          "×2",
           "",
+          "[어이! x4]",
           "백! 전! 곧은 기개로",
           "불! 패! 승리하리라",
           "백! 전! 높은 지조로",
           "불! 패! 승리하리라",
           "",
-          "(고대! x8)",
+          "[고대 연호]",
           "",
+          "[어이! x4]",
           "백! 전! 곧은 기개로",
           "불! 패! 승리하리라",
           "백! 전! 높은 지조로",
           "불! 패! 승리하리라",
-          "X2"
+          "×2"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -1078,8 +1256,8 @@
           "targetId": "handel-sarabande-hwv-437"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "6b4d313e01910f011d3014325c26b232f562c9899aac87c72fbae8c89d70426a"
+      "sourceRevision": 5,
+      "contentHash": "eae4c59d7a52c65da3c8dbb9ec513242124e643c5ed00e48b7c4285718db1bb7"
     },
     {
       "id": "korea-university-deureora-boara-geurigo-gieokhara",
@@ -1096,18 +1274,18 @@
       "descriptionText": "고려대학교를 대표하는 응원가 중 하나로, 긴 제목 때문에 흔히 ‘들보기’라는 약칭으로 불린다. 웅장한 멜로디에 맞춰 서로 어깨동무를 하고 움직이는 대형 떼창곡으로, 2007년 처음 등장한 이후 현재까지 입실렌티와 정기 고연전 등 주요 응원 행사에서 꾸준히 사용되고 있다.[* 고려대학교 응원가 관련 기록: https://namu.wiki/w/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%EB%8C%80][* 2026 입실렌티 현장 영상: https://www.youtube.com/watch?v=C8jjjhSHK18&t=12s]\n\n입실렌티에서는 행사 후반의 ‘판쓸이 응원’을 장식하는 대표곡으로도 사용된다. 들보기 이후 Forever, 민족의 아리아가 이어지고 마지막에는 뱃노래로 응원을 마무리하는 구성이 자주 등장한다. [* 2023 입실렌티 판쓸이 응원: https://www.youtube.com/watch?v=ZpXWQZ3Nm1I][* 2026 입실렌티 3부 판쓸이 응원: https://www.youtube.com/watch?v=0I68AUpqaqc]\n\n응원은 전주부터 응원단과 관중의 선창·후창으로 시작한다. 이어 본곡에서는 어깨동무를 한 채 좌우로 움직이고, ‘아-아’로 이어지는 부분에서는 관중석 전체가 앞뒤로 몸을 크게 젖히며 노래한다. 중간의 ‘기억하라 우리의 붉은 함성을’ 뒤에는 ‘민족고대’를 네 박자로 끊어 외치는 구호도 들어간다. 단순히 노래만 따라 부르기보다 수천 명이 같은 박자와 동작을 맞추는 데서 현장감이 살아나는 곡이다.[* 고려대학교 자유전공학부 2020 새내기 자료집: https://sis.korea.ac.kr/sis/join/notice.do?articleNo=179103&attachNo=146961&mode=download][* 고려대학교 응원가 관련 기록: https://namu.wiki/w/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%EB%8C%80]\n\n원곡은 1986년 애니메이션 영화 《천공의 성 라퓨타》의 엔딩곡 〈君をのせて(너를 태우고, Carrying You)〉다. 미야자키 하야오가 작사하고 히사이시 조가 작곡했으며 이노우에 아즈미가 불렀다. 원곡의 서정적인 선율을 거의 그대로 사용하면서도, 고려대에서는 붉은 함성과 학교를 향한 구호를 더해 장중한 응원가로 완전히 다른 분위기를 만들어낸다.[* 스튜디오 지브리 〈君をのせて〉 관련 소개: https://www.ghibli.jp/info/004156/][* 원곡 작사·작곡 정보: https://www.uta-net.com/song/5063/?target=composer]\n\n이 곡은 2007년에 만들어졌다. 고려대학교 교우회보에서도 같은 해 발표된 응원가로 기록하고 있으며, 이후 오랜 기간 살아남아 고려대의 대표적인 장수 응원가로 자리잡았다. 2023년 신입생 입학식에서도 응원단이 ‘엘리제를 위하여’, ‘민족의 아리아’와 함께 이 곡의 응원 동작을 신입생들에게 가르치는 등 새로 입학한 학생들이 처음 배우는 주요 응원가 중 하나로 사용되고 있다.[* 고려대학교 교우회보 제628호 「응원가도 진화한다」: https://www.scribd.com/document/1004670663/%25EA%25B5%2590%25EC%259A%25B0%25ED%259A%258C%25EB%25B3%25B4-628][* 고대신문 「마음속 ‘고대 정신’ 품고, 새로운 길 개척하라」: https://www.kunews.ac.kr/news/articleView.html?idxno=40571]\n\n특히 제작 과정에서부터 ‘모두가 함께하는 응원’을 의도했다는 점이 이 곡의 특징이다. 도입부에는 ‘기억하라 우리의 붉은 함성을’이라는 내용에 맞춘 수어 동작이 들어가 있는데, 고려대학교 교우회보에서도 응원전에서 소외될 수 있는 청각장애인을 배려해 수어를 사용했다고 설명한다.[* 고려대학교 교우회보 제628호 「응원가도 진화한다」: https://www.scribd.com/document/1004670663/%25EA%25B5%2590%25EC%259A%25B0%25ED%259A%258C%25EB%25B3%25B4-628]\n\n당시 응원단 부단장으로 이 곡을 기획했다고 밝힌 정우성 역시 훗날 “소외 없는 함성을 만들고 싶었다”고 제작 당시를 회고했다. 청각장애가 있는 학우들도 함께 어깨를 걸 수 있도록 수어를 넣었으며, 자신이 알기로는 고려대학교 응원곡 가운데 처음으로 수어 동작을 도입한 곡이었다고 설명했다. ‘들어라, 보아라, 그리고 기억하라’라는 제목 자체가 이 제작 의도와 묘하게 맞아떨어지는 부분이기도 하다.[* 당시 기획자의 공개 회고: https://kr.linkedin.com/in/ji-yun-park-7331a3aa]\n\n이 곡에서 가장 눈에 띄는 장면은 후반의 ‘아-아’ 부분이다. 관중들이 어깨를 건 상태에서 선율에 맞춰 일제히 허리를 뒤로 젖히며 소리를 내는데, 수천 명이 동시에 같은 음과 동작을 반복하면서 관중석 전체가 크게 출렁인다. 곡의 마지막에는 음을 한층 높여 같은 부분을 반복해 분위기를 더욱 끌어올린다.[* 고려대학교 응원가 관련 기록: https://namu.wiki/w/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%EB%8C%80][* 고려대학교 응원단 공식 영상: https://www.youtube.com/watch?v=8iGlLcy2TXc]\n\n- 2008년 정기 고연전에 친선 방문한 일본 와세다대학교 법대·로스쿨 학생들이 이 곡을 특히 좋아했고, 원곡인 〈君をのせて〉를 일본어로 함께 불렀다는 일화가 전해진다. 일본 애니메이션의 주제가가 고려대 응원가가 된 뒤 다시 일본 대학생들과 함께 불렸다는 재미있는 사례다. 다만 당시 영상이나 와세다 측 기록이 확인된 이야기는 아니어서 구전 일화 정도로 보는 것이 좋다.[* 관련 일화를 소개한 스포츠니어스 기사: https://www.sports-g.com/news/articleView.html?idxno=10058]\n- 원곡의 선율은 프로야구장에서도 익숙하다. ‘들어라 보아라 그리고 기억하라’의 후반부 선율은 이승엽의 삼성 라이온즈 응원가에, 앞부분의 선율은 kt wiz의 팀 응원가 ‘승리를 위하여’에도 사용됐다.[* 관련 응원가 비교 자료: https://librewiki.net/wiki/%EC%9C%84%ED%82%A4%EB%8F%85%3A%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC_%EC%9D%91%EC%9B%90%EA%B0%80/%EC%97%B0%EA%B3%A0%EB%8C%80_%EC%9D%91%EC%9B%90%EA%B0%80_%EB%AA%A8%ED%8B%B0%EB%B8%8C]\n- 연세대학교와 합동응원을 할 때는 연세대의 ‘서시’와 서로 교환해 부르는 경우도 있다. 두 곡 모두 느리고 웅장한 선율에 대규모 떼창이 중심이라는 공통점이 있어 양교를 대표하는 장중한 응원가끼리 맞붙는 구도가 만들어진다.[* 2024 합동응원 영상: https://www.youtube.com/watch?v=OzdKakiI7N8]",
       "lyrics": {
         "lines": [
-          "기억하라! 우리의! 붉은! 함성을!",
-          "들어라! 보아라! 그리고! 기억하라!",
+          "기억하라! (기억하라!) 우리의! (우리의!) 붉은! (붉은!) 함성을! (함성을!)",
+          "들어라! (들어라!) 보아라! (보아라!) 그리고! (그리고!) 기억하라!",
           "",
-          "들어라 그대여 보아라 그대여",
+          "|:",
+          "들어라 그대여 (들어라 그대여) 보아라 그대여 (보아라 그대여)",
           "기억하라 우리의 붉은 함성을 (민족고대!)",
-          "들어라 그대여 보아라 그대여",
+          "들어라 그대여 (들어라 그대여) 보아라 그대여 (보아라 그대여)",
           "기억하라 우리의 붉은 함성을",
           "",
-          "아아 외쳐라 하늘이 듣도록",
-          "아아 뛰어라 땅이 울리도록",
-          "",
-          "(X2)"
+          "*아아* {외쳐라 하늘이 듣도록|어이x6}",
+          "*아아* {뛰어라 땅이 울리도록|어이x6}",
+          ":|"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -1172,8 +1350,8 @@
         "description": "응원단과 관중의 선창·후창, 어깨동무, 좌우 이동이 결합된 장중한 응원곡이며 긴 정식명 때문에 현장에서 ‘들보기’로 줄여 부른다.",
         "usageContext": "응원 OT·입학식 교육, 입실렌티·고연전 대규모 어깨동무 응원, 합동응원전에서 연세대 ‘서시’와 교차 배치되는 곡이다."
       },
-      "sourceRevision": 12,
-      "contentHash": "a93878e432184be4df71cb349786da52f702ba213684e7e3338047c837a201f0"
+      "sourceRevision": 13,
+      "contentHash": "d8670c0f67e6d6941d43d331bffa7e2a2c78dd6436e323d753604ab6b7cfcc71"
     },
     {
       "id": "korea-university-elise-reul-wihayeo",
@@ -1189,13 +1367,12 @@
       "descriptionText": "정미조가 1972년에 발표한 번안곡 ‘정열의 꽃’을 직접적인 음악적 바탕으로 삼고, 그 선율 계보가 Caterina Valente의 ‘Passion Flower’와 Beethoven의 ‘Für Elise’까지 이어지는 고려대의 전통 응원가다. 고려대 교우회 연표와 2024·2025 영상 표기는 1981년 도입에 일치하며, 공식 응원단 영상은 이 곡을 승리의 여신을 부르는 시작 응원으로 설명한다. 2026 입실렌티와 합동응원전에서도 사용을 직접 확인했다.\n\n### 현장에서\n\n- 응원 OT·합동응원전·입실렌티의 초반을 여는 전통적인 시작 응원으로 자주 배치한다.\n- 빠른 팔 동작과 구호, 관중의 반복 합창으로 분위기를 단번에 끌어올리는 역할을 한다.\n- 고연전 경기장뿐 아니라 개교 기념식과 교우 행사에서도 세대 공동의 대표 레퍼토리로 사용된다.\n\n### 더 알아보기\n\n공식 응원 OT는 제목의 엘리제를 승리를 가져오는 여신처럼 의인화하고, 이 곡을 응원의 시작을 여는 존재로 소개한다.[* 참고: https://www.youtube.com/watch?v=1VSZTxcxEcU]\n\n일부 오래된 팬 자료는 동명곡 때문에 가수를 김수희로 잘못 적지만, 공식 응원단과 음원 카탈로그는 고려대판의 직접 참조를 정미조의 1972년 곡으로 지지한다. 더 깊은 선율 계보에는 ‘Passion Flower’와 Beethoven 작품이 있다.[* 참고: https://m.pann.nate.com/feed/116319003 / https://www.youtube.com/watch?v=1VSZTxcxEcU]\n\n서로 다른 시기의 영상 댓글에서 졸업생이 수십 년 전부터 첫 곡으로 불렀던 기억을 남기고, 수험생은 진학 동기로 삼는 반응이 반복된다.[* 참고: https://www.youtube.com/watch?v=BiFQbhph_4U / https://www.youtube.com/watch?v=yqXDONSRZJw&t=10s]\n\n### 추가 확인\n\n2026 입실렌티 KODA 단독 구간 표본을 추가해 기존 장편 영상과 다른 촬영 출처를 확보했다.[* 추가 조사 자료: https://www.youtube.com/watch?v=A8N6So-WNu0]",
       "lyrics": {
         "lines": [
-          "가슴 속에 터지는 힘으로 힘으로",
-          "호적수를 눌러서 울려라 승전고를",
-          "지성의 힘으로 야성의 힘으로",
-          "엘리제도 기뻐해 고대의 승리를",
-          "엘리제도 기뻐해 고대의 승리를",
-          "",
-          "x2"
+          "가슴 속에 터지는(으쌰으쌰쌰) 힘으로(으쌰으쌰쌰) 힘으로(으쌰으쌰쌰 호우!)",
+          "호적수를 눌러서(으쌰으쌰쌰) 울려라(으쌰으쌰쌰) 승전고를(으쌰으쌰쌰 호우!)",
+          "{지성의 힘으로|올라간다 올라간다 올라간다!} {야성의 힘으로|올라간다 올라간다 호우!}",
+          "엘리제도 기뻐해(고대!) 고대의(고대!) 승리를(고대!)",
+          "엘리제도 기뻐해(고대!) 고대의(고대!) 승리를(고대!)",
+          "×2"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -1239,8 +1416,8 @@
           "targetId": "jeong-mi-jo-jeongyeol-ui-kkot"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "8d3019c663eed31356c8c7f6c241d0f3a6808eda85dc981ababac4fee282b4e0"
+      "sourceRevision": 5,
+      "contentHash": "a9c246a231a9339efeec00fbf302ce7fc78cee4eb823a490d03eff1cbd4db75f"
     },
     {
       "id": "korea-university-forever",
@@ -1259,15 +1436,20 @@
       "lyrics": {
         "lines": [
           "워-워-워워워 워워워워",
-          "워-어어 워워 워워워워 (x2)",
+          "워-어어 워워 워워워워",
+          "",
+          "워-워-워워워 워워워워",
+          "워-어어 워워워",
           "",
           "우리의 함성은 신화가 되리라",
-          "울려라 이곳에 Forever (x2)",
+          "울려라 이곳에 Forever",
+          "×2",
           "",
-          "(고대 연호)",
+          "[고대 연호]",
           "",
           "우리의 함성은 신화가 되리라",
-          "울려라 이곳에 Forever (x2)",
+          "울려라 이곳에 Forever",
+          "×2",
           "",
           "우리의 함성은 신화 되리라",
           "울려라 이곳에 Forever",
@@ -1354,8 +1536,8 @@
         "description": "짧고 반복적인 후렴과 웅장한 선율로 대규모 떼창을 만드는 대표곡이며 민족의 아리아와 함께 인기 응원가의 양대 축으로 취급된다.",
         "usageContext": "입실렌티와 합동응원전의 절정·마무리, 어깨동무와 점프 동작, 야간 휴대전화 조명, 신입생 응원 OT와 아티스트 축제 공연에 쓰인다."
       },
-      "sourceRevision": 4,
-      "contentHash": "d7a8886b3107865783c1a5390721a9722de1a8c93f7b29719a043af6d3f8e7c1"
+      "sourceRevision": 6,
+      "contentHash": "1b48039fa665dbf083e073b48309fdfe0a185fe3ed664047c334996cb47f7433"
     },
     {
       "id": "korea-university-godaereul-noraehara",
@@ -1380,7 +1562,7 @@
           "지금 이 순간 이 자리 이곳에서",
           "그대여 노래하라 고대를 노래하라",
           "",
-          "우리의! 불타는! 젊음을!",
+          "우리의!(우리의!) 불타는!(불타는!) 젊음을!(젊음을!)",
           "외쳐라 고대여! (외쳐라 고대여!)",
           "",
           "워-워- 워워워- 워워워- 워워워워-",
@@ -1431,8 +1613,8 @@
           "targetId": "andrea-bocelli-con-te-partiro"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "4966c84a54eaea1cd06dc8d5828ac6acd3903283d27c0051b7ca3c551f121c90"
+      "sourceRevision": 6,
+      "contentHash": "9ca8cd58df8c1e73320249c87421c982631f3eec3f51c9726bca1e84a3d79a46"
     },
     {
       "id": "korea-university-goraesanyang",
@@ -1450,6 +1632,7 @@
       "descriptionText": "",
       "lyrics": {
         "lines": [
+          "[1절]",
           "술마시고 노래하고 춤을 춰봐도",
           "가슴에는 하나 가득 슬픔 뿐이네",
           "(아 고래 아 고래 아 고래고래고래고래)",
@@ -1457,9 +1640,10 @@
           "보이는 건 모두 다 돌아앉았네",
           "(아 고래 아 고래 아 고래고래고래고래)",
           "",
-          "자 떠나자 (어디로) 동해바다로 (어떻게)",
-          "삼등 삼등 완행 열차 (뭐타고) 기차를 타고",
+          "자 떠나자 (어디로?) 동해바다로 (어떻게?)",
+          "삼등 삼등 완행 열차 (뭐타고?) 기차를 타고",
           "",
+          "[2절]",
           "간밤에 꾸어왔던 꿈의 세계는",
           "아침에 일어나면 잊혀지지만",
           "(아 고래 아 고래 아 고래고래고래고래)",
@@ -1467,9 +1651,9 @@
           "조그만 예쁜 고래 한 마리",
           "(아 고래 아 고래 아 고래고래고래고래)",
           "",
-          "자 떠나자 (어디로) 동해바다로 (어떻게)",
-          "삼등 삼등 완행 열차 (뭐타고) 기차를 타고",
-          "X2"
+          "자 떠나자 (어디로?) 동해바다로 (어떻게?)",
+          "삼등 삼등 완행 열차 (뭐타고?) 기차를 타고",
+          "×2"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -1504,8 +1688,8 @@
           "targetId": "song-chang-sik-goraesanyang"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "b9adcd6f55809212320b54ec03e1dd47ad2562aabdcbadb57d524447b2c00500"
+      "sourceRevision": 6,
+      "contentHash": "9adb824971aa176aa02e01fca149f91b05b4bfbc7b02123b78ba8ab935a8efb8"
     },
     {
       "id": "korea-university-hwaryeo-pieonan-hamseong",
@@ -1528,7 +1712,7 @@
           "워워워워워 워워워워워",
           "이곳에 가득 피우리라",
           "",
-          "워어어 어어 어 (X8)",
+          "워어어 어어 어 ×8",
           "",
           "워워워워워 지금 이 순간",
           "우리의 함성 꽃이 되어",
@@ -1572,8 +1756,8 @@
           "targetId": "coldplay-viva-la-vida"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "eb817195d44924e5be43dacf3138b7dbaf5cc72ff159ade1ad78f908f01928df"
+      "sourceRevision": 5,
+      "contentHash": "a1b40b055c0d54624e5e6cae238a4839c3fe7d2a048a96cbe5a1798bd91f3d23"
     },
     {
       "id": "korea-university-kkureora-yonsei",
@@ -1595,23 +1779,23 @@
           "꿇어라 연세여 워어어",
           "이유도 묻지 말고 빌어",
           "",
-          "이것이 너와 나의 눈높이 (x4)",
+          "이것이 너와 나의 눈높이 ×4",
           "",
-          "워어 워어어어 워어어 (x4)",
+          "워어 워어어어 워어어 ×4",
           "",
-          "이러다 새되겠네 연세",
-          "우리가 잘나가는 고대 이예",
-          "이러다 새되겠네 연세",
-          "우리가 잘나가는 고대 이예",
+          "이러다 새되겠네 *연세*",
+          "우리가 잘나가는 *고대* 이예",
+          "이러다 새되겠네 *연세*",
+          "우리가 잘나가는 *고대* 이예",
           "",
-          "워어 워어어어 워어어 (x4)",
+          "워어 워어어어 워어어 ×4",
           "",
           "꿇어라 연세여 워어어",
           "이유도 묻지 말고 꿇어",
           "꿇어라 연세여 워어어",
           "이유도 묻지 말고 빌어",
           "",
-          "이것이 너와 나의 눈높이 (x4)",
+          "이것이 너와 나의 눈높이 ×4",
           "",
           "꿇어라 연세여 워어어",
           "꿇어라 연세여 워어어",
@@ -1660,8 +1844,8 @@
           "targetId": "taio-cruz-hangover"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "afa206b8daeab18e00e41671ecf3a273c9099abe329a9e9c7d4cfe42e5d6753c"
+      "sourceRevision": 7,
+      "contentHash": "ee1b0afb7e17b3f5196ff625c24ab8b6ea5f72ab2ec734e20d1ba45080c21446"
     },
     {
       "id": "korea-university-minjogui-aria",
@@ -1689,6 +1873,7 @@
           "자 지축을 박차고 자 포효하라 그대",
           "조국의 영원한 고동이 되리라",
           "",
+          "[고대 연호]",
           "",
           "타오르는 자유",
           "나아가는 정의",
@@ -1783,8 +1968,8 @@
         "description": "고려대학교를 대표하는 장중한 군중 응원곡이다. 학교의 자유·정의·진리와 호랑이상을 연결하고, 후반부 무반주 떼창이 강한 상징으로 인식된다.",
         "usageContext": "입실렌티와 고연전의 절정, 응원 OT·입학식, 무반주 육성 떼창, 학교 홍보와 교내 합창·축제 편곡 공연에 쓰인다."
       },
-      "sourceRevision": 8,
-      "contentHash": "9bf9e28c780fb4d2a4156f90cd76105c4f94a5f4a9bccc99f66bba1f352dde93"
+      "sourceRevision": 9,
+      "contentHash": "58d011bdb5cdbf7cb1ad972aa4c641a53e6d52e7aaf61c9a09e5b096f9d93dcf"
     },
     {
       "id": "korea-university-seoktap",
@@ -1803,13 +1988,13 @@
           "하늘을 향해 불쑥 솟아오른 거대한 돌덩이(돌덩이)",
           "이름모를 석공의 땀과 눈물이 흘러내리네(내리네)",
           "은은한 너의 모습(아 너의 모습) 은은한 너의 모습",
-          "x2",
+          "×2",
           "",
-          "바람이 놀다간 바람이 놀다간 너의 가슴 속에(가슴 속에)",
-          "석공의 땀이 어린 석공의 손때 묻은 정과 쇠망치 그 소리가",
-          "아- 들려온다(고대!) 들려온다!(고대!) 들려-온-다!",
+          "바람이 놀다간 바람이 놀다간 너의 가슴 속에",
+          "석공의 땀이 어린 석공의 손때 묻은 정과 쇠망치",
+          "그 소리가 아- 들려온다!(고대!) 들려온다!(고대!) 들려-온다!",
           "",
-          "X2"
+          ":|"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -1844,8 +2029,8 @@
           "targetId": "jang-ae-hyang-seoktap"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "d4842561ec49ba3ad0e515d7df44648568262d4e84f1b7114dd5f3d179b5eeec"
+      "sourceRevision": 5,
+      "contentHash": "a9c14e0bc4044255445aa3e70181dc9088c47bfa5b06c2a60b600f882d1dc472"
     },
     {
       "id": "korea-university-seungni-ui-hamseong",
@@ -1866,8 +2051,8 @@
           "승리의 함성 외쳐라 고대",
           "영원한 승리 노래하라",
           "",
-          "승리를 위하여 함성을 외쳐라",
-          "우리는 승리한다 (x2)",
+          "승리를(승리를) 위하여(위하여) 함성을(함성을) 외쳐라(외쳐라)",
+          "우리는(우리는) *승리한다* ×2",
           "",
           "우리의 응원 하나가 되어",
           "뜨거운 오늘을 노래하라",
@@ -1918,8 +2103,8 @@
           "targetId": "korea-university-seungni-ui-hamseong-original"
         }
       ],
-      "sourceRevision": 7,
-      "contentHash": "680c7c2e0876a1c946d5d8523cd09909b9e925f05e3c1942bc6d0a6f4442236e"
+      "sourceRevision": 8,
+      "contentHash": "52668d27d88a20dc21521f5d7393af3699bc39d47a1b9c49bd102fac6d42c15f"
     },
     {
       "id": "korea-university-yeongwonhara",
@@ -1945,9 +2130,9 @@
           "",
           "아 가슴속 믿음으로",
           "아 너와나 하나되어",
-          "새 역사를 이루리로다",
+          "새 역사를 이루리로다 (어이! 어이! 어이! 어이!)",
           "",
-          "(X2)"
+          ":|"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -2012,8 +2197,8 @@
         "description": "빠른 전자 바이올린 선율 위에 학교의 혼·단결·새 역사를 강조하는 응원곡으로 어깨동무와 좌우 이동, 반복적인 고개 동작이 현장 특징이다.",
         "usageContext": "입실렌티와 고연전 응원 OT 중후반부, 기수부와 함께하는 공연에 쓰이며 롯데 자이언츠 ‘소리높여 외쳐보자’ 계열로 개사됐다."
       },
-      "sourceRevision": 4,
-      "contentHash": "db6ef26035772d4f58f524e53e26cffe6c6f4da83aa1e938c565fdbc06341a72"
+      "sourceRevision": 6,
+      "contentHash": "e86e0456c5869e82b143062b7f7314d90b167621dd505bf8affc747c2eeea4ab"
     },
     {
       "id": "korea-university-yeongwonhi",
@@ -2034,7 +2219,7 @@
         "lines": [
           "워 워어어어 워어어어 울려퍼질 메아리",
           "워 워어어어 워어어어 이 순간을 memory",
-          "(x2)",
+          "×2",
           "",
           "워어어 우리는 이곳에 소중한 추억이 되어",
           "워어어 우리는 이곳에 영원한 기억이 되어",
@@ -2042,13 +2227,13 @@
           "워 워어어어 워어어어 울려퍼질 메아리",
           "워 워어어어 워어어어 이 순간을 memory",
           "",
-          "",
+          "[한 글자씩 따라 외치기]",
           "하 나 되 어 / 고 려 대 학",
           "함 께 가 자 / 고 려 대 학",
           "",
           "워 워어어어 워어어어 울려퍼질 메아리",
           "워 워어어어 워어어어 이 순간을 memory",
-          "(x2)"
+          "×2"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -2083,8 +2268,8 @@
           "targetId": "sog-012-yeongwonhi"
         }
       ],
-      "sourceRevision": 7,
-      "contentHash": "2b4ecf9f3dd338a001c2a3e6a04c9f444b8ff24ce654379605b63b88f2557616"
+      "sourceRevision": 8,
+      "contentHash": "20de51d7045124578873c682daf77a844bb543b992c73349ac5cd034fb898749"
     },
     {
       "id": "korea-university-young-tigers",
@@ -2113,6 +2298,7 @@
           "처음부터 다시 걸어",
           "더 높이 더 멀리 뛰는 거야",
           "",
+          "[한 단어씩 따라 외치기]",
           "우리의! 빛나는! 오늘을! 위하여!",
           "우리의! 눈부신! 내일을! 위하여!",
           "",
@@ -2121,7 +2307,7 @@
           "우리는 아직 어려",
           "처음부터 다시 걸어",
           "더 높이 뛰는 거야",
-          "X2",
+          "×2",
           "",
           "We are Young Tigers",
           "We are Young Tigers",
@@ -2166,8 +2352,145 @@
           "targetId": "next-laura"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "79ebc63aee65c8352597a042314641ab08b4d55270efaca8baba89dd03a51c72"
+      "sourceRevision": 5,
+      "contentHash": "40e91e95e9724a8e82bfbcaadbeff8f3233e6a5c464eb1c02ddad33a644b176f"
+    },
+    {
+      "id": "lg-twins-choehu-ui-gyeoltu",
+      "organizationId": "lg-twins",
+      "title": "최후의 결투",
+      "aliases": [
+        "최후의 결투 응원가"
+      ],
+      "symbolicLines": [
+        "비상하라 무적LG",
+        "승리하라 무적LG"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "오오 비상하라 (무적 LG!)",
+          "오오 승리하라 (무적 LG!)",
+          "서울의 LG 승리를 위해",
+          "오오오오오오 (무적 LG!)",
+          "",
+          "다 같이 외쳐라",
+          "우리의 함성을",
+          "서울의 LG 승리를 위해",
+          "오오오오오오 (무적 LG!)",
+          "",
+          "오오 비상하라 (무적 LG!)",
+          "오오 승리하라 (무적 LG!)",
+          "서울의 LG 승리를 위해",
+          "오오오오오오 (무적 LG!)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "2015년 · 2021년 부활"
+        },
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=p0ZnClEQzSk",
+          "videoId": "p0ZnClEQzSk",
+          "title": "Urban warriors💫 26시즌 응원가 MV [최후의 결투]",
+          "channelName": "LGTWINSTV",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=XnKnVLFbTzY",
+          "videoId": "XnKnVLFbTzY",
+          "title": "[2023 KS 5차전] 한국시리즈에서 떼창하니 가슴이 웅장해지는🔥 역대급 LG트윈스 최후의 결투 응원 모음!! (feat. 통천응원 / 2023.11.13 vs KT)",
+          "channelName": "야직영[야구직관영상]",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "hong-dae-sung-choehu-ui-gyeoltu"
+        }
+      ],
+      "sourceRevision": 4,
+      "contentHash": "d4b346909bd8daa4d3be06bfec84277b3aed5315446315e9ffe7037ec88cbe05"
+    },
+    {
+      "id": "lg-twins-lg-eopsineun-motsara",
+      "organizationId": "lg-twins",
+      "title": "LG 없이는 못살아",
+      "aliases": [
+        "엘지 없이는 못살아",
+        "LG 없이는 못 살아"
+      ],
+      "symbolicLines": [
+        "LG 없이는 못살아",
+        "정말정말 못살아"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "LG 없이는 못살아",
+          "정말정말 못살아"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "늦어도 2008년부터"
+        },
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=QQNMYoZNCUk",
+          "videoId": "QQNMYoZNCUk",
+          "title": "LG 트윈스 응원가 - LG 없이는 못살아 [함라산스포츠]",
+          "channelName": "Hamrasan Sports",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=Wm3TMo_2MbQ",
+          "videoId": "Wm3TMo_2MbQ",
+          "title": "[160529] LG 9회말 lg없이는 못살아 응원가",
+          "channelName": ". DK",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "patti-kim-geudae-eopsineun-motsara"
+        }
+      ],
+      "sourceRevision": 4,
+      "contentHash": "01c8727b908f4659c534dfe24f39f580d39e94fc17ea1bb8a8f4d061fb5a5918"
     },
     {
       "id": "lg-twins-saranghanda-lg",
@@ -2637,6 +2960,1743 @@
       "contentHash": "c0ba92870585be4360652826a08af8b1f93f3622fc04a324776af772328f9914"
     },
     {
+      "id": "samsung-lions-honyeon-ilche",
+      "organizationId": "samsung-lions",
+      "title": "혼연일체",
+      "aliases": [
+        "혼연일체(渾然一體)",
+        "최강삼성"
+      ],
+      "symbolicLines": [
+        "최강삼성 라이온즈!",
+        "승리하라 라이온즈!"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "일어나! 짝, 짝짝, 짝짝",
+          "외쳐라! 짝, 짝짝, 짝짝",
+          "우리는! 삼!(짝) 성!(짝) 라!(짝) 이!(짝) 온!(짝) 즈!(짝)",
+          "",
+          "승리의 순간을 꿈꾸며 뜨겁게",
+          "바로 여기 우리의 심장이 뛰는 곳",
+          "누구보다 빠르게 누구보다 강하게",
+          "모두가 하나 되어 멈추지 않는다",
+          "",
+          "최강삼성 라이온즈! 승리하라 라이온즈!",
+          "푸른 새 시대를 만들어 나~가자!",
+          "최강삼성 라이온즈! 승리하라 라이온즈!",
+          "바로 지금 여기서 시작되리라~",
+          "",
+          "혼! 연! 일! 체!",
+          "최강삼성 라이온즈! 승리하라 라이온즈!",
+          "푸른 새 시대를 만들어 나~가자!",
+          "최강삼성 라이온즈! 승리하라 라이온즈!",
+          "바로 지금 여기서 시작되리라~ (X2)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "2022년"
+        },
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=4Z3U9bQpG8Q",
+          "videoId": "4Z3U9bQpG8Q",
+          "title": "[라이온즈tv] 라팍을 플래시로 가득 채워주세요! 혼연일체 팀 응원가 🎼 #응원가배우기",
+          "channelName": "LionsTV",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=1-sZuKlOC0c",
+          "videoId": "1-sZuKlOC0c",
+          "title": "삼성라이온즈 응원가 혼연일체  풀영상 , 2026.03.29. vs 롯데자이언츠 in 대구 삼성라이온즈파크",
+          "channelName": "라희온 | rahuion | 삼성라이온즈",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "samsung-lions-honyeon-ilche-original"
+        }
+      ],
+      "sourceRevision": 5,
+      "contentHash": "a7e6bc217828e581d201cdd9ba872a6fd213299c4ff90367d7022fe82617d27b"
+    },
+    {
+      "id": "sogang-university-achim-iseul",
+      "organizationId": "sogang-university",
+      "title": "아침이슬",
+      "aliases": [],
+      "symbolicLines": [
+        "나 이제 가노라",
+        "서강을 위하여"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "(박수! 박수!)",
+          "",
+          "긴 밤 지새우고 풀잎마다 맺힌 (위 위 아래!)",
+          "진주보다 더 고운 아침이슬처럼 (위 위 아래!)",
+          "내 맘에 설움이 알알이 맺힐 때 (청! 년! 서! 강!)",
+          "아침동산에 올라 작은 미소를 배운다 (청! 년! 서! 강!)",
+          "",
+          "태양은 묘지 위에 붉게 떠오르고 (오른쪽! 왼쪽!)",
+          "한낮에 찌는 더위는 나의 시련일지라 (오른쪽! 왼쪽!)",
+          "나 이제 가노라 서강을 위하여 (청! 년! 서! 강! 후!)",
+          "서러움 모두 버리고 나 이제 가노라 (청! 년! 서! 강! 후!)",
+          "",
+          "(박수! 박수!)",
+          "",
+          "태양은 묘지 위에 붉게 떠오르고 (오른쪽! 왼쪽!)",
+          "한낮에 찌는 더위는 나의 시련일지라 (오른쪽! 왼쪽!)",
+          "나 이제 가노라 서강을 위하여 (청! 년! 서! 강! 후!)",
+          "서러움 모두 버리고 나 이제 가노라 (청! 년! 서! 강! 후!)",
+          "",
+          "(기타 솔로 · 어깨동무! 오른쪽! 왼쪽!)",
+          "",
+          "나 이제 가노라 서강을 위하여",
+          "서러움 모두 버리고 나 이제 가노라",
+          "나 이제 가노라"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "원곡",
+          "value": "김민기 작사·작곡 · 1971"
+        },
+        {
+          "label": "서강에서 쓴 때",
+          "value": "2014 OT ~ 2019 TROS"
+        },
+        {
+          "label": "종류",
+          "value": "리딩곡"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=MJfNGwjglmo",
+          "videoId": "MJfNGwjglmo",
+          "title": "[2019 서강대학교 응원단] 응원제전 TROS 04. 아침이슬 (4K)",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=aoaXJzPcMl0",
+          "videoId": "aoaXJzPcMl0",
+          "title": "[2018 서강대학교 응원단 트라이파시] 새내기맞이 응원교육영상 - 01. 아침이슬",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 3,
+          "role": "additional",
+          "sourceUrl": "https://www.youtube.com/watch?v=V0bpHBDpn5Y",
+          "videoId": "V0bpHBDpn5Y",
+          "title": "2015 OR 서강대학교 응원단 리딩곡 아침이슬",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "kim-min-gi-achim-iseul"
+        }
+      ],
+      "sourceRevision": 3,
+      "contentHash": "74551f8cf48aca5b789f074a9fe247b636678befa70754daa7f665c89951df46"
+    },
+    {
+      "id": "sogang-university-geudaeege",
+      "organizationId": "sogang-university",
+      "title": "그대에게",
+      "aliases": [],
+      "symbolicLines": [
+        "그대를 (서강을!)",
+        "포기할 순 없어요"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "(사랑과! 정열을!) (그대에게!)",
+          "",
+          "숨 가쁘게 살아가는 순간 속에도",
+          "우린 서로 이렇게 아쉬워하는 걸",
+          "아직 내게 남아있는 많은 날들을",
+          "그대와 둘이서 나누고 싶어요",
+          "",
+          "내가 사랑한 그 모든 것을 다 잃는다 해도",
+          "그대를 (서강을!) 포기할 순 없어요",
+          "",
+          "이 세상 어느 곳에서도 (청! 년! 서! 강!)",
+          "나는 그대 숨결을 느낄 수 있어요 (청! 년! 서! 강!)",
+          "내 삶이 끝나는 날까지 (청! 년! 서! 강!)",
+          "나는 언제나 그대 곁에 있겠어요 (청! 년! 서! 강!)",
+          "",
+          "(기타 간주)",
+          "",
+          "내가 사랑한 그 모든 것을 다 잃는다 해도",
+          "그대를 (서강을!) 포기할 순 없어요",
+          "",
+          "이 세상 어느 곳에서도 (청! 년! 서! 강!)",
+          "나는 그대 숨결을 느낄 수 있어요 (청! 년! 서! 강!)",
+          "내 삶이 끝나는 날까지 (청! 년! 서! 강!)",
+          "나는 언제나 그대 곁에 있겠어요 (청! 년! 서! 강!)",
+          "(X2)",
+          "",
+          "라라라 (어깨동무! 오른쪽! 왼쪽!)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "원곡",
+          "value": "무한궤도 〈그대에게〉 (1988)"
+        },
+        {
+          "label": "서강과의 인연",
+          "value": "신해철 · 서강대 재학 중 대학가요제 대상"
+        },
+        {
+          "label": "부르는 때",
+          "value": "OR·TROS·축제 마지막 떼창"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=hXjmQmXYe98",
+          "videoId": "hXjmQmXYe98",
+          "title": "[서강대학교 응원단 트라이파시] 2026 CARDINAL 9월 축제 본판 무대 | 그대에게",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=ogoWFvtOXsg",
+          "videoId": "ogoWFvtOXsg",
+          "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 11. 그대에게",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "muhan-gwedo-geudaeege"
+        }
+      ],
+      "sourceRevision": 3,
+      "contentHash": "f93a1b7c68cf78d746db24dcfdeddbde2fea1a4ab58740bc2a26f0273de7c5d9"
+    },
+    {
+      "id": "sogang-university-igot-seogange",
+      "organizationId": "sogang-university",
+      "title": "이곳 서강에",
+      "aliases": [
+        "이 곳 서강에"
+      ],
+      "symbolicLines": [
+        "자 보아라 그대",
+        "오 모두 하나되어"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "들리는가 그대 우리의 소리",
+          "서강의 이름에 하나된 숨결이",
+          "차오르는 긍지 솟구치는 전율",
+          "서강에 붉게 새기리",
+          "",
+          "자 보아라 그대 오 모두 하나되어",
+          "너 청년의 패기를 이곳 서강을",
+          "자 외쳐라 그대 오 모두 하나되어",
+          "우리들의 함성을 이곳 서강에",
+          "",
+          "(박수! 박수!)",
+          "",
+          "차오르는 긍지 솟구치는 전율",
+          "서강에 붉게 새기리",
+          "",
+          "자 보아라 그대 오 모두 하나되어 (FM! 어이! FM! 어이!)",
+          "너 청년의 패기를 이곳 서강을 (청년 서강!)",
+          "자 외쳐라 그대 오 모두 하나되어 (단과대 구호)",
+          "우리들의 함성을 이곳 서강에 (단과대 구호)",
+          "",
+          "자 보아라 그대 오 모두 하나되어",
+          "너 청년의 패기를 이곳 서강을",
+          "자 외쳐라 그대 오 모두 하나되어",
+          "우리들의 함성을 이곳 서강에"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "늦어도 2016 · 공식 영상 기록"
+        },
+        {
+          "label": "원곡",
+          "value": "〈레 미제라블〉 Do You Hear the People Sing? (선율)"
+        },
+        {
+          "label": "종류",
+          "value": "리딩곡"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=HkKk0ETy7Ns",
+          "videoId": "HkKk0ETy7Ns",
+          "title": "[서강대학교 응원단 트라이파시] 2026 서강대학교 교외 OR 대동제 - 02. 이곳 서강에",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=OY43t9b16iA",
+          "videoId": "OY43t9b16iA",
+          "title": "[서강대학교 응원단 트라이파시] 2026 CARDINAL 9월 축제 본판 무대 | 이곳 서강에",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 3,
+          "role": "additional",
+          "sourceUrl": "https://www.youtube.com/watch?v=rw3ZBYnVqA0",
+          "videoId": "rw3ZBYnVqA0",
+          "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 09. 이곳 서강에",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "les-miserables-do-you-hear-the-people-sing"
+        }
+      ],
+      "sourceRevision": 5,
+      "contentHash": "a44689778858c32bfa290924d1023cc3be136700345d83ec15bb27bc1c7a2a35"
+    },
+    {
+      "id": "sogang-university-seogangeul-wihayeo",
+      "organizationId": "sogang-university",
+      "title": "서강을 위하여",
+      "aliases": [
+        "For Sogang"
+      ],
+      "symbolicLines": [
+        "서강을 위하여",
+        "그대와 함께 가리라"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "오오오오오 오오오오오",
+          "그대와 함께 가리라",
+          "",
+          "오오오오오 오오오오오",
+          "서강을 위하여",
+          "오오오오오 오오오오오",
+          "그대와 함께 가리라",
+          "",
+          "우리 모두 손에 손을 잡고",
+          "승리의 노랠 부르자",
+          "우리는 넘어져도 한 번 더 일어서서",
+          "끝까지 싸워 가리라 오오",
+          "",
+          "오오오오오 오오오오오",
+          "서강을 위하여",
+          "오오오오오 오오오오오",
+          "그대와 함께 가리라",
+          "",
+          "그대들의 함성이 울려",
+          "승리의 깃발을 꽂자",
+          "우리는 넘어져도 한 번 더 일어서서",
+          "끝까지 싸워 가리라 오오",
+          "",
+          "오오오오오 오오오오오",
+          "그대와 함께 가리라",
+          "",
+          "(오레 오레) (X4)",
+          "(청년 서강!) (X4)",
+          "",
+          "오오오오오 오오오오오",
+          "서강을 위하여",
+          "오오오오오 오오오오오",
+          "그대와 함께 가리라",
+          "",
+          "오오오오오 오오오오오",
+          "그대와 함께 가리라"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2021 · 창단 10주년 신곡"
+        },
+        {
+          "label": "원곡",
+          "value": "트랜스픽션 〈승리를 위하여〉 (2006) 개사"
+        },
+        {
+          "label": "제작 참여",
+          "value": "벤치위레오 이준행 · 동문 이지호"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=KSJMQD9eLag",
+          "videoId": "KSJMQD9eLag",
+          "title": "[서강대학교 응원단 트라이파시] 2025 CARDINAL 9월 축제 본판 무대 | 서강을 위하여",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=WRzGLwq19Po",
+          "videoId": "WRzGLwq19Po",
+          "title": "[서강대학교 온라인 응원제전] 2021 TROS : 서강을 위하여",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 3,
+          "role": "additional",
+          "sourceUrl": "https://www.youtube.com/watch?v=FI7imDiwyCM",
+          "videoId": "FI7imDiwyCM",
+          "title": "[2023 서강대학교 응원단] TROS | 01. 서강을 위하여",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "transfixion-seungnireul-wihayeo"
+        }
+      ],
+      "sourceRevision": 5,
+      "contentHash": "1ea3a711c7c838bf8b822c7cc7eda3f337b62093654ed6e4f407a55688868b62"
+    },
+    {
+      "id": "sogang-university-seogangui-bam",
+      "organizationId": "sogang-university",
+      "title": "서강의 밤",
+      "aliases": [
+        "서밤"
+      ],
+      "symbolicLines": [
+        "그대 자랑 서강",
+        "청년 서강이 나는 좋아"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "(자 모두 뛰어!)",
+          "나 나나나 나나나 나나나나나나 나 나나나 나나나",
+          "",
+          "오늘 밤 그대 모습에 반해버렸네",
+          "가뭄 끝 단비를 맞은 것처럼",
+          "빛나는 그대 청춘에 반해버려서",
+          "난 그대의 자랑이 되고 싶어요",
+          "",
+          "그래요 오늘 밤만큼은 그대와",
+          "저 멀리 떠날 수 있을 것 같아요",
+          "(다 같이 크게!) (알바트로스! YEAH!)",
+          "",
+          "그대 자랑 서강 (서강!)",
+          "뜨거운 그대가 있는",
+          "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+          "그대 자랑 서강 (서강!)",
+          "화끈한 우리가 있는",
+          "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+          "",
+          "나 나나나 나나나 나나나나나나 나 나나나 나나나",
+          "",
+          "거친 파도 험난한 길이 우릴 막아도",
+          "우린 함께 이겨낼 수 있을 거야",
+          "",
+          "그래요 오늘 밤만큼은 그대와",
+          "더 높이 오를 수 있을 것 같아요",
+          "(다 같이 크게!) (알바트로스! YEAH!)",
+          "",
+          "그대 자랑 서강 (서강!)",
+          "뜨거운 그대가 있는",
+          "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+          "그대 자랑 서강 (서강!)",
+          "화끈한 우리가 있는",
+          "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+          "",
+          "(박수! 박수!)",
+          "",
+          "그대 자랑 서강 (서강!)",
+          "뜨거운 그대가 있는",
+          "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+          "그대 자랑 서강 (서강!)",
+          "화끈한 우리가 있는",
+          "청년 서강이 나는 좋아 (청! 년! 서! 강!)",
+          "",
+          "청년 서강이 난 너무 좋아",
+          "",
+          "나 나나나 나나나 나나나나나나 나 나나나 나나나"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "늦어도 2019 · 공식 영상 기록"
+        },
+        {
+          "label": "종류",
+          "value": "리딩곡"
+        },
+        {
+          "label": "제작진",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=ZIt9zRr3eSY",
+          "videoId": "ZIt9zRr3eSY",
+          "title": "[서강대학교 응원단 트라이파시] 2026 Odyssey 5월 축제 본판 무대 | 서강의 밤",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=vlQs2dmyS-0",
+          "videoId": "vlQs2dmyS-0",
+          "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 06. 서강의 밤",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 3,
+      "contentHash": "6cb41addd7bd7a1aa33b236f5f74bb290ad7316c007126b7bd3abcbf0dc66a26"
+    },
+    {
+      "id": "sogang-university-seogangui-hamseong",
+      "organizationId": "sogang-university",
+      "title": "서강의 함성",
+      "aliases": [],
+      "symbolicLines": [
+        "들리는가 이 소리",
+        "크나큰 우리 함성"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "들리는가 이 소리 (어이!)",
+          "크나큰 우리 함성 (어이!)",
+          "보이는가 이 모습 (어이!)",
+          "이것이 서강의 정열 (어이! 어이! 어이!)",
+          "들리는가 환호성 (어이!)",
+          "하나 되어 뛰어서 (어이!)",
+          "소리쳐라 그대 서강의 자랑 (어이! 어이! 어이!)",
+          "",
+          "포효하는 우리 자랑스런 청년이거늘 (청! 년! 서! 강!)",
+          "그 어떤 장벽도 우리를 막지 못하리 (청! 년! 서! 강!)",
+          "외쳐라 뛰어라 서강의 자랑이여",
+          "",
+          "들리는가 이 소리 (어이!)",
+          "크나큰 우리 함성 (어이!)",
+          "보이는가 이 모습 (어이!)",
+          "이것이 서강의 정열 (어이! 어이! 어이!)",
+          "들리는가 환호성 (어이!)",
+          "하나 되어 뛰어서 (어이!)",
+          "소리쳐라 그대 서강의 자랑 (어이! 어이! 어이!)",
+          "",
+          "포효하는 우리 자랑스런 청년이거늘 (청! 년! 서! 강!)",
+          "그 어떤 장벽도 우리를 막지 못하리 (청! 년! 서! 강!)",
+          "외쳐라 뛰어라 서강의 자랑이여",
+          "",
+          "(어깨동무! 오른쪽! 왼쪽!)",
+          "들리는가 이 소리",
+          "크나큰 우리 함성",
+          "보이는가 이 모습",
+          "이것이 서강의 정열",
+          "들리는가 환호성",
+          "하나 되어 뛰어서",
+          "소리쳐라 그대 서강의 자랑",
+          "",
+          "(뛰어!)",
+          "들리는가 이 소리",
+          "크나큰 우리 함성",
+          "보이는가 이 모습",
+          "이것이 서강의 정열",
+          "들리는가 환호성",
+          "하나 되어 뛰어서",
+          "소리쳐라 그대 서강의 자랑"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2015 · 공식 SoundCloud ‘2015 신곡’"
+        },
+        {
+          "label": "종류",
+          "value": "리딩곡"
+        },
+        {
+          "label": "제작진",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=y9w_rqZEYMA",
+          "videoId": "y9w_rqZEYMA",
+          "title": "[서강대학교 응원단 트라이파시] 2026 서강대학교 교외 OR 대동제 - 04. 서강의 함성&서강의 밤",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=__qqs5iaYYU",
+          "videoId": "__qqs5iaYYU",
+          "title": "[서강대학교 응원단 트라이파시] 2026 CARDINAL 9월 축제 본판 무대 | 서강의 함성",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 3,
+          "role": "additional",
+          "sourceUrl": "https://www.youtube.com/watch?v=zyuGVm0Irow",
+          "videoId": "zyuGVm0Irow",
+          "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 03. 서강의 함성",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 4,
+      "contentHash": "a294da3963d02ac5587730c574a753e4ae1f16cc44795129e1bd35f273738c52"
+    },
+    {
+      "id": "sogang-university-seogangui-yaksok",
+      "organizationId": "sogang-university",
+      "title": "서강의 약속",
+      "aliases": [],
+      "symbolicLines": [
+        "피하지 않아 나는",
+        "내게 펼쳐질 미래를"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+          "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+          "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+          "그래 약속해 그댈 위해",
+          "",
+          "언제나 함께 외친 뜨거운 청년 서강",
+          "지금을 빛나게 한 힘이야",
+          "서강의 열정으로 세상을 향해 나아가",
+          "서강과 함께 (서강과 함께)",
+          "",
+          "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+          "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+          "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+          "그래 약속해 그댈 위해",
+          "",
+          "(기타 간주)",
+          "",
+          "그대 서강의 자랑",
+          "언제나 밝게 빛나리",
+          "서강과 함께 (서강과 함께)",
+          "",
+          "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+          "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+          "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+          "그래 약속해 그댈 위해",
+          "",
+          "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+          "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+          "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+          "그래 약속해 그댈 위해"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2024 · 10월 신곡 공개"
+        },
+        {
+          "label": "원곡",
+          "value": "유정석 〈승리의 약속〉 (2004)"
+        },
+        {
+          "label": "제작",
+          "value": "트라이파시 제14대 기획단"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=K614z64mkas",
+          "videoId": "K614z64mkas",
+          "title": "서강의 약속 | 2024 서강대학교 응원단 트라이파시 신곡",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=m-GlKZKvFvY",
+          "videoId": "m-GlKZKvFvY",
+          "title": "[서강대학교 응원단 트라이파시] 2026 CARDINAL 9월 축제 본판 무대 | 서강의 약속",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 3,
+          "role": "additional",
+          "sourceUrl": "https://www.youtube.com/watch?v=VfmmLwI6JSQ",
+          "videoId": "VfmmLwI6JSQ",
+          "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 07. 서강의 약속",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 4,
+      "contentHash": "6eb64d36460cf3168e7a9f5e6b1a235dcac4547794e51b137a7507d472c78611"
+    },
+    {
+      "id": "sogang-university-sukmyeong",
+      "organizationId": "sogang-university",
+      "title": "숙명",
+      "aliases": [],
+      "symbolicLines": [
+        "걸어야 하는 이 길이",
+        "깊은 시련을 준대도"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "뜨겁게 삼킨 눈물로",
+          "너를 떠나보낼 그 날을 향해",
+          "마지막 남은 한 걸음",
+          "이젠 가야만 하는 나",
+          "",
+          "(간주)",
+          "",
+          "가슴 속에 지난 기억과",
+          "기다림을 간직해 봐도",
+          "돌아올 수 없는 시간을",
+          "건너야 하네",
+          "",
+          "세상의 뜻대로",
+          "스치는 바람이 되어 가라면",
+          "내 과거와 사랑마저",
+          "잃어가면서",
+          "",
+          "하늘이 정한 운명에",
+          "다가서야만 하는 슬픈 아픔",
+          "걸어야 하는 이 길이",
+          "깊은 시련을 준대도",
+          "이 세상 끝까지",
+          "",
+          "(간주)",
+          "",
+          "소중한 모든 게",
+          "산산이 부서져 가는 날까지",
+          "기약 없는 현실 앞에",
+          "무릎 꿇은 채",
+          "",
+          "뜨겁게 삼킨 눈물로",
+          "너를 떠나보낼 그 날을 향해",
+          "마지막 남은 한 걸음",
+          "이젠 가야만 하는 나",
+          "",
+          "하늘이 정한 운명에",
+          "다가서야만 하는 슬픈 아픔",
+          "걸어야 하는 이 길이",
+          "깊은 시련을 준대도",
+          "이 세상 끝까지",
+          "",
+          "(간주)",
+          "",
+          "이 세상 끝까지"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "원곡(유력)",
+          "value": "김상민 〈숙명〉 · 다모 OST 2003"
+        },
+        {
+          "label": "서강에서 쓴 때",
+          "value": "2015 OR ~ 2024 OR"
+        },
+        {
+          "label": "종류",
+          "value": "액션곡"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=4mJop7zwY70",
+          "videoId": "4mJop7zwY70",
+          "title": "[서강대학교 응원단 트라이파시] 2024 서강대학교 교외 OR 대동제 - 02. 숙명",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=9W_8E6bFoR8",
+          "videoId": "9W_8E6bFoR8",
+          "title": "[서강대학교 온라인 응원제전] 2021 TROS - 숙명",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 3,
+          "role": "additional",
+          "sourceUrl": "https://www.youtube.com/watch?v=_RLI9xexcJ8",
+          "videoId": "_RLI9xexcJ8",
+          "title": "2015 OR 서강대학교 응원단 액션곡 숙명",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 3,
+      "contentHash": "085ba615c1013fb0e4d88e72d7183b3daaaab695514a5d4f55562ac66bbfcf7d"
+    },
+    {
+      "id": "sogang-university-tros",
+      "organizationId": "sogang-university",
+      "title": "TROS",
+      "aliases": [
+        "T.R.O.S.",
+        "트로스",
+        "The Revolution Of Sogang"
+      ],
+      "symbolicLines": [
+        "울려라 서강을",
+        "퍼져라 서강에"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "기억해요 그날을 생각해요 시간을",
+          "변화의 바람 모든 게 뒤바뀌어질 이름 서강을",
+          "",
+          "이젠 나의 곁으로 (예~ 예~ 예~ 예~)",
+          "다가오는 새로운 (예~ 예~ 예~ 예~)",
+          "상상할 수 없는 변화의 바람 그날은 지금",
+          "",
+          "울려라 서강을 서강을 서강을",
+          "Revolution 세상을 뒤엎어버릴",
+          "퍼져라 서강에 서강에 서강에",
+          "Revolution 이 세상에",
+          "",
+          "이젠 그대 곁으로 (예~ 예~ 예~ 예~)",
+          "밀려오는 새로운 (예~ 예~ 예~ 예~)",
+          "그대 눈을 감고 함께 느껴요 기적의 소릴",
+          "",
+          "울려라 서강을 서강을 서강을",
+          "Revolution 세상을 뒤엎어버릴",
+          "퍼져라 서강에 서강에 서강에",
+          "Revolution 이 세상에",
+          "",
+          "이제 우리 함께 느껴요 (어깨동무!)",
+          "어제와 다른 나를 바라요",
+          "(청년 서강!) (X2)",
+          "(함성 발사!)",
+          "",
+          "울려라 서강을 서강을 서강을",
+          "Revolution 세상을 뒤엎어버릴",
+          "퍼져라 서강에 서강에 서강에",
+          "Revolution 이 서강에",
+          "",
+          "Someday For Love"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2015 · 공식 SoundCloud ‘2015 신곡’"
+        },
+        {
+          "label": "원곡",
+          "value": "트랜스픽션 〈Radio〉 (2008) 개사"
+        },
+        {
+          "label": "종류",
+          "value": "리딩곡"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=SYiAgHzXNhs",
+          "videoId": "SYiAgHzXNhs",
+          "title": "[서강대학교 응원단 트라이파시] 2026 서강대학교 교외 OR 대동제 - 03. TROS",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=3LCwXweAWTE",
+          "videoId": "3LCwXweAWTE",
+          "title": "[서강대학교 응원단 트라이파시] 2026 Odyssey 5월 축제 본판 무대 | TROS",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        },
+        {
+          "rank": 3,
+          "role": "additional",
+          "sourceUrl": "https://www.youtube.com/watch?v=iB4Ek_9-gNI",
+          "videoId": "iB4Ek_9-gNI",
+          "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 02. TROS",
+          "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "transfixion-radio"
+        }
+      ],
+      "sourceRevision": 5,
+      "contentHash": "569945a3945d182fa24447947129d6ed719b00d7ff5f4046e0ed5606b12f0455"
+    },
+    {
+      "id": "sungkyunkwan-university-chanran",
+      "organizationId": "sungkyunkwan-university",
+      "title": "찬란",
+      "aliases": [
+        "찬란 (2026)"
+      ],
+      "symbolicLines": [
+        "우리의 소중한 바로 지금 이 순간",
+        "너와 나의 청춘은 밝게 빛난다"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "우리의 소중한 바로 지금 이 순간",
+          "너와 나의 청춘은 밝게 빛난다",
+          "우리의 소중한 바로 지금 이 순간",
+          "너와 나의 젊은 날 빛나라",
+          "(X2)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2026 · 공식 영상 표기"
+        },
+        {
+          "label": "공식 소개",
+          "value": "성균인의 청춘을 노래하는 신곡"
+        },
+        {
+          "label": "제작진",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=S-3S378LhBE",
+          "videoId": "S-3S378LhBE",
+          "title": "[2026 ESKARA] '찬란' (2026) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=FGSLLhPxB30&t=16",
+          "videoId": "FGSLLhPxB30",
+          "title": "[2026 문행대동제] '찬란' (2026) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 5,
+      "contentHash": "f2dc585796cac9daea1b238d973cb4201143a39ce4b3afb8c854ccde5c0c0da6"
+    },
+    {
+      "id": "sungkyunkwan-university-chuljeong",
+      "organizationId": "sungkyunkwan-university",
+      "title": "출정",
+      "aliases": [
+        "출정 (2025)"
+      ],
+      "symbolicLines": [
+        "울려라 민족의 함성을",
+        "외쳐라 조국의 미래를"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "오오오 오오오 오오오 (X4)",
+          "(어깨동무!)",
+          "",
+          "울려라 민족의 함성을",
+          "외쳐라 조국의 미래를",
+          "태워라 성균의 열정을",
+          "세상을 흔들어 보리라",
+          "",
+          "(성대 연호)",
+          "",
+          "외쳐라! (외쳐라!) 그대여! (그대여!)",
+          "울려라! (울려라!) 성대여! (성대여!)",
+          "",
+          "울려라 민족의 함성을",
+          "외쳐라 조국의 미래를",
+          "태워라 성균의 열정을",
+          "세상을 흔들어 보리라",
+          "(X2)",
+          "",
+          "오오오 오오오 오오오 (X4)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2025 · 공식 영상 표기"
+        },
+        {
+          "label": "원곡",
+          "value": "Bellini · Samba de Janeiro"
+        },
+        {
+          "label": "기획·작사",
+          "value": "조준범"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=XOtIkXXKNKE",
+          "videoId": "XOtIkXXKNKE",
+          "title": "[2026 ESKARA] '출정' (2025) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=-NJDbftqcIc",
+          "videoId": "-NJDbftqcIc",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '출정' (2025) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "bellini-samba-de-janeiro"
+        }
+      ],
+      "sourceRevision": 6,
+      "contentHash": "ec39b962bffe473326d44eddf573532aad81910f0d70236dcb50e6fb2132f59f"
+    },
+    {
+      "id": "sungkyunkwan-university-geudae-naui-seonggyun",
+      "organizationId": "sungkyunkwan-university",
+      "title": "그대 나의 성균",
+      "aliases": [
+        "그대 나의 성균 (2025)"
+      ],
+      "symbolicLines": [
+        "그대 나의 성균 불타오른다면",
+        "우리 함께 성균 날아오르리라"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "그대 나의 성균",
+          "불타오른다면",
+          "우리 함께 성균",
+          "날아오르리라",
+          "",
+          "(킹고 구호)",
+          "",
+          "그대 나의 성균",
+          "불타오른다면",
+          "우리 함께 성균",
+          "날아오르리라",
+          "(X2)",
+          "",
+          "오오오 성균",
+          "함께 꿈꾼다면",
+          "오오오 성균",
+          "결국 이루리라"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2025 · 공식 영상 표기"
+        },
+        {
+          "label": "제작 성격",
+          "value": "공식 영상이 자작곡으로 표기"
+        },
+        {
+          "label": "제작팀",
+          "value": "공식 크레딧 추가 확인 필요"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=0SRKMyV9f-E",
+          "videoId": "0SRKMyV9f-E",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '그대 나의 성균' (2025) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=9GIw9bpc2XI&t=10",
+          "videoId": "9GIw9bpc2XI",
+          "title": "[2025 ESKARA] ‘그대 나의 성균’🐉 4K | 관객 교차편집 – 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 5,
+      "contentHash": "7b341993826ced3b2c3ad66fc2c7211c7a56163573aa9bcc44c5fd194fde7439"
+    },
+    {
+      "id": "sungkyunkwan-university-gyeolui",
+      "organizationId": "sungkyunkwan-university",
+      "title": "결의",
+      "aliases": [
+        "결의 (2024)"
+      ],
+      "symbolicLines": [
+        "그대여 지금 크게 외쳐라",
+        "우리의 열정이 다할 때까지"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "그대여 지금 크게 외쳐라",
+          "우리의 열정이 다할 때까지",
+          "오오오 오오오 오오오오",
+          "오오오 오오오 오오오오오",
+          "하나된 외침 나아가라",
+          "앞으로도 성대하게 오오오",
+          "",
+          "그대여 지금 크게 외쳐라",
+          "우리의 열정이 다할 때까지",
+          "오오오 오오오 오오오오",
+          "오오오 오오오 오오오오오"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "공식 표기 2024 · 의미 추가 확인 필요"
+        },
+        {
+          "label": "공식 가이드",
+          "value": "2024 Chapter 1"
+        },
+        {
+          "label": "원곡·제작",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=CH_zRglbRMM",
+          "videoId": "CH_zRglbRMM",
+          "title": "결의",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=a1sV98sCe3o",
+          "videoId": "a1sV98sCe3o",
+          "title": "[RE-PLAY 킹고] 2024 성균관대학교 명륜 대동제: 결의",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 4,
+      "contentHash": "7c73b91efcaa557afbf3ffd0a07361f5085583039993708e2f51bc0fd74a1a27"
+    },
+    {
+      "id": "sungkyunkwan-university-hamseong",
+      "organizationId": "sungkyunkwan-university",
+      "title": "함성",
+      "aliases": [
+        "함성 (2022)"
+      ],
+      "symbolicLines": [
+        "다 같이 외쳐라 하나 된 우리를",
+        "성균의 함성 역사가 되리"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "오오오 오오오",
+          "오오오 오오오",
+          "성균의 함성 역사가 되리",
+          "오오오 오오오",
+          "",
+          "다 같이 외쳐라",
+          "하나 된 우리를",
+          "성균의 함성 역사가 되리",
+          "오오오 오오오",
+          "(X2)",
+          "",
+          "오오오 오오오",
+          "오오오 오오오",
+          "성균의 함성 역사가 되리",
+          "오오오 오오오"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2022 · 공식 영상 표기"
+        },
+        {
+          "label": "무대 구성",
+          "value": "단장 독무 후 단원 합류"
+        },
+        {
+          "label": "원곡·제작",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=oSwnhBLFrBI",
+          "videoId": "oSwnhBLFrBI",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '함성' (2022)🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=atjZuJPL1n0&t=11",
+          "videoId": "atjZuJPL1n0",
+          "title": "[2025 ESKARA] ‘함성’🐉 4K | 관객 교차편집 – 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "hong-dae-sung-choehu-ui-gyeoltu"
+        }
+      ],
+      "sourceRevision": 6,
+      "contentHash": "69b161512a6e6bb766fd0dbc530cdf7228988bafba2134db5f857cbf36957ee5"
+    },
+    {
+      "id": "sungkyunkwan-university-kinggoin-ui-hamseong",
+      "organizationId": "sungkyunkwan-university",
+      "title": "킹고인의 함성",
+      "aliases": [
+        "킹고인의 함성 (응원가)"
+      ],
+      "symbolicLines": [
+        "킹고 킹고 에스카라 킹고",
+        "홀라홀라 SKK"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "(성!) 세계의 중심 속에 (균!)",
+          "성균관대학 (관!)",
+          "(성!) 가슴 속 간직해 온 (균!)",
+          "자부심으로 (관!)",
+          "이 순간 그대와 나 하나가 되어",
+          "우리의 함성 소리 함께 외치리",
+          "",
+          "킹고 킹고 에스카라 킹고",
+          "홀라홀라 SKK",
+          "킹고 킹고 에스카라 킹고",
+          "홀라홀라 SKK",
+          "",
+          "[X2]",
+          "",
+          "킹고인의 함성 발사!",
+          "킹! 고!"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2006 · 공식 영상 표기"
+        },
+        {
+          "label": "응원 포인트",
+          "value": "성균관악·킹고 구호"
+        },
+        {
+          "label": "동명 행사",
+          "value": "응원 대제전은 1987년 시작"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=rzK2Mk9gVqM",
+          "videoId": "rzK2Mk9gVqM",
+          "title": "[2026 ESKARA] '킹고인의 함성' (2006) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=hwx__jPZ7NM",
+          "videoId": "hwx__jPZ7NM",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '킹고인의 함성' (2006) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 7,
+      "contentHash": "5dc3968f868ba7734b71240535899bcf6f08e860f100ecf004cfbb2ed9e9f824"
+    },
+    {
+      "id": "sungkyunkwan-university-minjogui-oechim",
+      "organizationId": "sungkyunkwan-university",
+      "title": "민족의 외침",
+      "aliases": [
+        "민족의 외침 (2024)"
+      ],
+      "symbolicLines": [
+        "민족 성대 외쳐라",
+        "민족 성대 함성을"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "600년 민족의 정신이 깃든 곳",
+          "바로 여기 역사의 시작이 되는 곳",
+          "누구보다 힘차게 누구보다 강하게",
+          "우리 하나가 되어 성균을 외친다",
+          "",
+          "민족 성대 외쳐라 민족 성대 함성을",
+          "성균의 역사를 만들어 나가자",
+          "민족 성대 외쳐라 민족 성대 함성을",
+          "바로 지금 여기서 시작되리라",
+          "",
+          "킹고 킹고 에스카라 킹고",
+          "홀라홀라 SKK",
+          "킹고 킹고 에스카라 킹고",
+          "홀라홀라 SKK",
+          "",
+          "민족 성대 외쳐라 민족 성대 함성을",
+          "성균의 역사를 만들어 나가자",
+          "민족 성대 외쳐라 민족 성대 함성을",
+          "바로 지금 여기서 시작되리라 (X2)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "공식 표기 2024"
+        },
+        {
+          "label": "계보",
+          "value": "삼성 라이온즈 허가 2차 창작"
+        },
+        {
+          "label": "상위 곡",
+          "value": "정확한 곡명 추가 확인 필요"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=mBLcPDR2rOY",
+          "videoId": "mBLcPDR2rOY",
+          "title": "민족의 외침",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=2NLAbd2Y6Bo",
+          "videoId": "2NLAbd2Y6Bo",
+          "title": "[성균관대학교 킹고응원단] RE-PLAY 킹고 : 2024 ESKARA 2부 민족의 외침",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "samsung-lions-honyeon-ilche-original"
+        },
+        {
+          "type": "source-cheer-song",
+          "targetId": "samsung-lions-honyeon-ilche"
+        }
+      ],
+      "sourceRevision": 6,
+      "contentHash": "4686ba49dd1af707b48a69f65adb51e9e5891493607a7124847491393cb675c2"
+    },
+    {
+      "id": "sungkyunkwan-university-seongdaereul-joahae",
+      "organizationId": "sungkyunkwan-university",
+      "title": "성대를 좋아해",
+      "aliases": [
+        "성대를 좋아해 (2005)"
+      ],
+      "symbolicLines": [
+        "성대 없이는 못살아",
+        "나 혼자서는 못살아"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "성대 없이는 못 살아",
+          "성대 없이는 못 살아",
+          "나 혼자서는 못 살아",
+          "성대 없인 못 살아",
+          "(X3)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2005 · 공식 영상 표기"
+        },
+        {
+          "label": "현재 사용",
+          "value": "2026 응원 OT·문행대동제"
+        },
+        {
+          "label": "원곡·제작",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=KkeAPdEdF0I",
+          "videoId": "KkeAPdEdF0I",
+          "title": "[2026 ESKARA] '성대를 좋아해' (2005) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=CqETueNW-7w",
+          "videoId": "CqETueNW-7w",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '성대를 좋아해' (2005) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "patti-kim-geudae-eopsineun-motsara"
+        }
+      ],
+      "sourceRevision": 6,
+      "contentHash": "f4fadb9896df3154ea8e100504d42f89afa4b43589bce14b63f0cdde24e40aa5"
+    },
+    {
+      "id": "sungkyunkwan-university-seongdaereul-saranghae",
+      "organizationId": "sungkyunkwan-university",
+      "title": "성대를 사랑해",
+      "aliases": [
+        "성대를 사랑해 (2014)"
+      ],
+      "symbolicLines": [
+        "그대와 나 하나 되어",
+        "사랑한다 성균관대"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "민족 성균관 사랑합니다",
+          "오오오 오오오",
+          "(X2)",
+          "",
+          "그대와 나 하나 되어",
+          "사랑한다 성균관대",
+          "(X2)",
+          "",
+          "민족 성균관 사랑합니다",
+          "오오오 오오오",
+          "(X2)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2014 · 공식 영상 표기"
+        },
+        {
+          "label": "현재 사용",
+          "value": "2026 문행대동제"
+        },
+        {
+          "label": "원곡·제작",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=If-yTJrfrxo",
+          "videoId": "If-yTJrfrxo",
+          "title": "[2026 ESKARA] '성대를 사랑해' (2014) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=U5tLx_cZXA8",
+          "videoId": "U5tLx_cZXA8",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '성대를 사랑해' (2014) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 5,
+      "contentHash": "05b11638b2bcba6666e3fc9a785b639ba4e4fce4c6e01f65792ef9c802222860"
+    },
+    {
+      "id": "sungkyunkwan-university-seonggyuneul-goharira",
+      "organizationId": "sungkyunkwan-university",
+      "title": "성균을 고하리라",
+      "aliases": [
+        "성균을 고하리라 (2021)",
+        "Sing for Sungkyun"
+      ],
+      "symbolicLines": [
+        "성균관 오 성균관",
+        "민족을 빛내리라"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "성대! 우! 성대! (X2)",
+          "",
+          "성균관 오 성균관 (성대!)",
+          "민족을 빛내리라 (성대!)",
+          "외쳐라 온 세상이",
+          "우릴 부를 때까지",
+          "",
+          "성균관 오 성균관",
+          "민족을 빛내리라",
+          "외쳐라 온 세상이",
+          "우릴 부른다",
+          "",
+          "[X2]"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2021 · 공식 영상 표기"
+        },
+        {
+          "label": "작사 참여",
+          "value": "장준서 동문"
+        },
+        {
+          "label": "현장 특징",
+          "value": "무반주 떼창 후 본곡"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=cI4ZC71GI5Q",
+          "videoId": "cI4ZC71GI5Q",
+          "title": "[2026 ESKARA] '성균을 고하리라' (2021) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=ceuS-k5_yo0",
+          "videoId": "ceuS-k5_yo0",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '성균을 고하리라' (2021) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "the-crack-korea-oh-korea"
+        }
+      ],
+      "sourceRevision": 8,
+      "contentHash": "dc86e2ba40ceb34dc192797fa8f2ff1d3486d6b1bbccf3caa9116393101fd858"
+    },
+    {
+      "id": "sungkyunkwan-university-seonggyunga",
+      "organizationId": "sungkyunkwan-university",
+      "title": "성균가",
+      "aliases": [
+        "성균가 (2024)"
+      ],
+      "symbolicLines": [
+        "저 은행나무 아래",
+        "굳건히 지킨 성균관"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "오 오오오오 오오 (X4)",
+          "",
+          "저 은행나무 아래",
+          "굳건히 지킨 성균관",
+          "600년 역사 위에",
+          "한평생을 고하노라",
+          "",
+          "[X2]",
+          "",
+          "오 오오오오 오오 (X8)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2024 · 공모전 당선곡"
+        },
+        {
+          "label": "작사",
+          "value": "서우석·이태인·유시현"
+        },
+        {
+          "label": "작곡",
+          "value": "서우석"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=s-ANfw8H5sE",
+          "videoId": "s-ANfw8H5sE",
+          "title": "성균가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=IeHHPafRV3Q",
+          "videoId": "IeHHPafRV3Q",
+          "title": "[성균관대학교 킹고응원단] RE-PLAY 킹고 : 2024 ESKARA 1부 성균가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 7,
+      "contentHash": "07d2028e4e3d6719715145a2c60df16993ea1858519b7aa8380b84dbf4dd8926"
+    },
+    {
       "id": "sungkyunkwan-university-seungnireul-wihayeo",
       "organizationId": "sungkyunkwan-university",
       "title": "승리를 위하여",
@@ -2656,13 +4716,13 @@
           "외쳐라 그대여 우리의 승리를",
           "빛나라 그대여 영원히",
           "",
-          "(성대 연호)",
+          "[성대 연호]",
           "",
           "오오오 오오오 오오오오",
           "오오 오오오 오오오오 (어깨동무!)",
           "외쳐라 그대여 우리의 승리를",
           "빛나라 그대여 영원히",
-          "(X2)"
+          "×2"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -2710,8 +4770,150 @@
           "targetId": "doosan-bears-seungnireul-wihayeo"
         }
       ],
-      "sourceRevision": 9,
-      "contentHash": "f39a5dae8dab169306869c72fa239b300b1cf9b696d0ee2dba9c30a0b156ffef"
+      "sourceRevision": 10,
+      "contentHash": "9523552f892c8b39e58d774eebdddb2aa50b93466c5e029bf87911e364632d6d"
+    },
+    {
+      "id": "sungkyunkwan-university-uriga-nugu",
+      "organizationId": "sungkyunkwan-university",
+      "title": "우리가 누구",
+      "aliases": [
+        "우리가 누구 (2024)"
+      ],
+      "symbolicLines": [
+        "우리가 누구 민족 성대",
+        "우리의 목소리 전국에"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "가슴속에 영원히 남을 그 이름",
+          "새 역사를 다시 쓸 여기 우리들",
+          "열정으로 하나 되어 외칠 그 이름",
+          "언제나 변함없이 달려갈 우리들",
+          "",
+          "우리가 누구 민족 성대",
+          "우리의 목소리 전국에",
+          "우리가 누구 민족 성대",
+          "더 크게 소리쳐",
+          "",
+          "랄랄라랄라 랄랄라랄라 (X2)",
+          "",
+          "우리가 누구! (민족 성대!) (X3)",
+          "",
+          "우리가 누구 민족 성대",
+          "우리의 목소리 전국에",
+          "우리가 누구 민족 성대",
+          "더 크게 소리쳐",
+          "",
+          "랄랄라랄라 랄랄라랄라 (X2)",
+          "랄랄라랄라 (민족 성대!) 랄랄라랄라 (민족 성대!) (X2)"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2024 · 공식 음원 표기"
+        },
+        {
+          "label": "작사·작곡",
+          "value": "조지훈·윤소영"
+        },
+        {
+          "label": "응원 방식",
+          "value": "숙이고 들고·선창후창"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=46e6FOGvIGo&t=18",
+          "videoId": "46e6FOGvIGo",
+          "title": "[2026 문행대동제] '우리가 누구' (2024) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=RF6lacWQ8XU",
+          "videoId": "RF6lacWQ8XU",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '우리가 누구' (2024) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 5,
+      "contentHash": "310fcebc12ebbdf6364e92c3e74697f291239e245112d1011dee95da7fa3c7ae"
+    },
+    {
+      "id": "sungkyunkwan-university-yeomyeong",
+      "organizationId": "sungkyunkwan-university",
+      "title": "여명",
+      "aliases": [
+        "여명 (2011)"
+      ],
+      "symbolicLines": [
+        "우리의 함성 가슴에 안고",
+        "민족의 횃불을 밝히자"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "오오오 오오오 (X2)",
+          "",
+          "불타는 열정을 가슴속에 안고서",
+          "앞으로 힘차게 나가자",
+          "우리의 함성 가슴에 안고",
+          "민족의 횃불을 밝히자",
+          "",
+          "[X2]",
+          "",
+          "우리의 함성 가슴에 안고",
+          "민족의 횃불을 밝히자"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2011 · 공식 영상 표기"
+        },
+        {
+          "label": "응원 포인트",
+          "value": "민!족!성!대! 구호"
+        },
+        {
+          "label": "원곡·제작",
+          "value": "공개 자료 미확인"
+        }
+      ],
+      "videos": [
+        {
+          "rank": 1,
+          "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=QnGjktGdX3k",
+          "videoId": "QnGjktGdX3k",
+          "title": "[2026 ESKARA] '여명' (2011) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=_WXaVWEQTlY",
+          "videoId": "_WXaVWEQTlY",
+          "title": "[2026 상반기 응원 OT: '킹고인의 함성'] '여명' (2011) 🐉 4K | 교차편집 - 성균관대학교 응원가",
+          "channelName": "성균관대학교 킹고응원단",
+          "attributionText": ""
+        }
+      ],
+      "relationships": [],
+      "sourceRevision": 7,
+      "contentHash": "c5b8e1a154b8713f624431323234c76cf10d0b942713e28b61ba0ae268a11f56"
     },
     {
       "id": "yonsei-university-badasae",
@@ -2738,7 +4940,7 @@
           "새야 달마저 기우는데",
           "새야 아픈맘 어이하나",
           "",
-          "우우우우 새야 x4",
+          "우우우우 새야 ×4",
           "",
           "모두가 가고없는데",
           "바다도 잠이드는데",
@@ -2746,8 +4948,7 @@
           "새야 해지고 어두운데",
           "새야 어디로 떠나갈까",
           "새야 달마저 기우는데",
-          "새야 아픈맘 어이하나",
-          ""
+          "새야 아픈맘 어이하나"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -2782,8 +4983,8 @@
           "targetId": "badasae-badasae"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "a2104a6ab6307f7e92cf78363163dac7d0cc875d7ff36c8233a7fdf27ed0c606"
+      "sourceRevision": 4,
+      "contentHash": "c77feb1499ce2a9cbbe4adff8de1b03fcaaa36adab9f25ab2542f7801c114c23"
     },
     {
       "id": "yonsei-university-cheongchun-mulgyeol",
@@ -2800,24 +5001,20 @@
       "lyrics": {
         "lines": [
           "오오오오 우리들의 청춘",
-          "오오오오 우리들의 지금(어깨동무)",
+          "오오오오 우리들의 지금",
           "오오오오 우리들의 물결",
-          "청춘을 모으리라",
-          "(연 세 대 학)",
+          "청춘을 모으리라 (연 세 대 학)",
           "",
-          "모두의 (모두의)",
-          "연세여 (연세여)",
-          "찬란한 (찬란한)",
-          "연세여 (연세여)",
+          "모두의 (모두의) 연세여 (연세여)",
+          "찬란한 (찬란한) 연세여 (연세여)",
           "",
           "오오오오 오오오오 오오",
           "오오오 오오오오오",
           "",
           "오오오오 우리들의 청춘",
-          "오오오오 우리들의 지금(어깨동무)",
+          "오오오오 우리들의 지금",
           "오오오오 우리들의 물결",
-          "청춘을 모으리라",
-          "(연 세 대 학)",
+          "청춘을 모으리라 (연 세 대 학)",
           "",
           "청춘을 모으리라"
         ],
@@ -2854,8 +5051,8 @@
           "targetId": "westlife-you-raise-me-up"
         }
       ],
-      "sourceRevision": 6,
-      "contentHash": "e7f668048c6a8be6d5b1ae30cf873d2911d6fb71005eb2daf8e8a2634a2ec854"
+      "sourceRevision": 8,
+      "contentHash": "c6875a9cd03204ca228b1b5fda1823e794352aaab9ab8c1689d8332f3b4b2d73"
     },
     {
       "id": "yonsei-university-go-balp-kkum",
@@ -2872,19 +5069,15 @@
       "descriptionText": "“고대도 밟으면 꿈틀거린다.” 이 문장을 그대로 줄인 제목부터 정체성이 분명한 연세대학교의 대표적인 라이벌 응원가다. 1998년 등장한 뒤 30년 가까이 정기 연고전과 합동응원전에서 고려대학교를 직접 겨냥하는 안티콜로 살아남았다. “꽉꽉 밟아라”에서 시작해 결국 “고대가 꿈틀거리네”로 이어지는 가사 전체가 제목의 말장난 하나를 끝까지 밀어붙이는 구조다. [* 참고: 연세대학교/응원가/2000년 이전 - 고.밟.꿈: https://namu.moe/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%20%EC%9D%B4%EC%A0%84] [* 참고: 2026 신입생 응원 OT 「고밟꿈」 현장 영상: https://www.youtube.com/watch?v=SGM8pWJsocs]\n\n동작 역시 제목의 말장난을 따라간다. 특히 후반의 “고대가 꿈틀거리네”에 들어서면 관중들이 몸을 좌우로 비트는 트위스트 동작으로 바뀌는데, 밟힌 고대가 정말 ‘꿈틀거린다’는 가사를 몸으로 표현하는 셈이다. 짧은 언어유희를 가사뿐 아니라 응원 동작까지 이어간 것이 이 곡의 가장 기억에 남는 부분이다. [* 참고: 연세대학교/응원가/2000년 이전 - 고.밟.꿈 응원법: https://namu.moe/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%20%EC%9D%B4%EC%A0%84]\n\n「고밟꿈」은 양교가 주고받는 수많은 라이벌 응원가 가운데서도 오래된 축에 속한다. 고려대에는 「꿇어라 연세」, 「연세치킨」처럼 연세대를 직접 겨냥하는 곡들이 있고, 연세대 역시 「K.O.대」를 비롯해 고려대를 놀리는 여러 응원가를 가지고 있다. 합동응원전에서는 이런 곡들이 한 구간에 몰려 등장하며 양쪽 관중석이 서로의 학교를 향해 야유와 도발을 주고받는다. 가사만 떼어놓으면 상당히 공격적으로 들리지만, 상대 학교가 바로 앞에 있는 공식 합동응원에서도 거리낌 없이 공연된다는 점에서 고연전 특유의 라이벌 놀이에 더 가깝다. 「고밟꿈」은 그 문화가 적어도 1990년대부터 이어져 왔음을 보여주는 대표적인 곡이다. [* 참고: 고대신문 「호랑이와 독수리, 사활 건 응원 전쟁」: https://www.kunews.ac.kr/news/articleView.html?idxno=40685] [* 참고: 2026 상반기 고려대·연세대 합동응원전 라이벌 응원 구간: https://www.youtube.com/watch?v=Gkr3IrQTbxo]\n\n- 연세대학교 응원단은 원곡을 「Jesus Is the Rock」으로 소개한다. 다만 공식 자료에서도 제목을 ‘Gesus’로 잘못 표기하는 경우가 있고 작곡자를 별도로 밝히지 않는다. 더구나 「Jesus Is the Rock」이라는 제목의 복음곡이 여러 작곡가·가수의 작품으로 존재해, 현재 공개된 자료만으로는 연세대판이 어느 특정 녹음이나 작곡을 직접 가져온 것인지 확정하기 어렵다. 따라서 원곡 계보는 ‘Jesus Is the Rock이라는 복음곡을 바탕으로 했다’ 정도로만 정리하는 편이 안전하다. [* 참고: 연세대학교 응원단 공식 「고밟꿈」 원곡 표기: https://www.youtube.com/watch?v=OUcWoN6-gUo]\n- 제목은 「고밟꿈」, 「고.밟.꿈」 두 표기가 모두 쓰인다. 풀어 쓰면 ‘고대도 밟으면 꿈틀거린다’라는 뜻으로, 짧은 세 글자 자체가 가사 전체의 내용을 압축한다. 문서에서는 점을 찍은 표기를 볼 수 있지만 실제 현장과 영상 제목에서는 붙여 쓴 「고밟꿈」이 더 흔하다. [* 참고: 연세대학교/응원가/2000년 이전 - 고.밟.꿈: https://namu.moe/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%20%EC%9D%B4%EC%A0%84]",
       "lyrics": {
         "lines": [
+          "|:",
           "저기 고대 겁도 없구나 빱 뚜밥 뚜밥 후~~~ ×2",
-          "꽉꽉 밟아라 꽉꽉 밟아라 꽉꽉 밟아라 밟아버리자~~",
-          "",
-          "저기 고대 겁도 없구나 빱 뚜밥 뚜밥 후~~~ ×2",
-          "꽉꽉 밟아라 꽉꽉 밟아라 꽉꽉 밟아라 밟아버리자~~",
-          "",
-          "고대가 꿈틀거리네 고대가 꿈틀거리네 고대가 꿈틀거리네",
-          "꽉 밟아라~~~",
-          "",
-          "고대가 꿈틀거리네 고대가 꿈틀거리네 고대가 꿈틀거리네",
-          "꽉 밟아라~~~",
-          "",
-          "×2"
+          "꽉꽉 밟아라 꽉꽉 밟아라 꽉꽉 밟아라 꽉 밟아버리자~~",
+          ":|",
+          "|:",
+          "고대가 꿈틀거리네 (유후!) 고대가 꿈틀거리네(유후!)",
+          "고대가 꿈틀거리네 꽉 밟아라~~~",
+          ":|",
+          ":|"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -2919,8 +5112,8 @@
           "targetId": "yonsei-go-balp-kkum-jesus-is-the-rock-unidentified"
         }
       ],
-      "sourceRevision": 4,
-      "contentHash": "bfd977af54882c88eb6d0b504a306eeba56499957a2fdd3d3c8a85b3226cbe77"
+      "sourceRevision": 6,
+      "contentHash": "8be4f9df3e51035c6dab42fb973a65bdc88c2d60c737cbe053a4f4709f9b24b1"
     },
     {
       "id": "yonsei-university-haeya",
@@ -3047,16 +5240,25 @@
       "descriptionText": "2024년에 새로 등장한 연세대학교 응원가다. 그해 미래캠퍼스 대동제에서 처음 공개됐다고 알려져 있고, 같은 봄 신촌 아카라카를 거쳐 곧바로 주요 행사의 레퍼토리가 됐다. 이듬해 합동응원전에서는 양교 대표곡들로 꾸려지는 3부 무대에 바로 올랐다. 특유의 낭만적인 분위기 덕분에 한 해 만에 양교 학우들에게 두루 사랑받는 곡이 된 것이다.[* 참고: 나무위키 「연세대학교/응원가/2020년대」: https://namu.wiki/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2020%EB%85%84%EB%8C%80] [* 참고: 2025 합동응원 3부 고려대·연세대 응원곡 모음: https://www.youtube.com/watch?v=EY_OjeeKpeg&t=264s]\n\n첫 소절 “새파란 하늘 아래 노천극장에서”의 노천극장은 아카라카가 열리는 바로 그 신촌캠퍼스 노천극장이다. 그래서 아카라카에서 이 노래가 나오면, 노천극장을 가득 채운 학생들이 가사 그대로를 부르게 된다.\n\n원곡은 이탈리아 듀오 리게이라(Righeira)가 1985년 5월에 발표한 「L'estate sta finendo」다. 제목은 우리말로 ‘여름이 끝나간다’라는 뜻이며, 발표 당시 이탈리아 차트 1위에 오른 디스코 곡이다.[* 참고: Wikipedia 「L'estate sta finendo」: https://en.wikipedia.org/wiki/L%27estate_sta_finendo]\n\n이 선율은 곧 축구장으로 건너갔다. 이탈리아에서는 나폴리, 제노아 팬들이 첫 소절을 딴 “Un giorno all'improvviso”라는 이름으로 부르기 시작했고, 이후 아틀레티코 마드리드와 포르투 같은 유럽 클럽으로 퍼졌다. 2016년 포르투 원정 팬들의 응원을 본 리버풀 팬들이 이를 자신들의 버전으로 바꿔 부른 것이 지금 널리 알려진 “Allez Allez Allez”다.[* 참고: Wikipedia 「L'estate sta finendo」: https://en.wikipedia.org/wiki/L%27estate_sta_finendo] [* 참고: The Irish Times 「How Italian disco hit became Liverpool’s ‘Allez Allez Allez’」: https://www.irishtimes.com/sport/soccer/champions-league/how-italian-disco-hit-became-liverpool-s-allez-allez-allez-1.3506869]\n\n대구FC도 이 선율에 자신들의 이야기를 입혔다. 2018년 창단 후 처음으로 FA컵을 들어 올리고 AFC 챔피언스리그 진출권을 따낸 기억을 담은 「그 겨울」이다. 결승전이 12월에 열렸기 때문에 제목이 ‘그 겨울’이 됐다. 가사는 대구FC 지지자연대 그라지예가 붙였고, 2020년 5월 대구 출신 싱어송라이터 채보훈이 부른 버전이 음원으로 정식 발매됐다.[* 참고: 대구일보 「대구FC, 대표 응원가 ‘그 겨울’ 리메이크 버전 공개」: https://www.idaegu.com/news/articleView.html?idxno=397780] [* 참고: 나무위키 「대구 FC/응원가」: https://namu.wiki/w/%EB%8C%80%EA%B5%AC%20FC/%EC%9D%91%EC%9B%90%EA%B0%80]\n\n그리고 2024년, 이 선율이 연세대학교의 「하늘 아래」가 됐다. 가사의 짜임은 「그 겨울」을 거의 그대로 따르고, 후렴의 “알레 알레 알레”에는 유럽 축구장의 “Allez”가 고스란히 남아 있다. 이탈리아의 늦여름 노래가 유럽의 축구장과 대구의 겨울을 거쳐, 신촌의 봄 하늘 아래에서 다시 불리고 있는 셈이다.\n\n현장에서는 비슷하게 감성을 자극하는 「Oh My Friend」와 짝을 이루는 경우가 많다. 2024 아카라카 1부에서 두 곡을 이어 불렀고, 2026년 신입생 응원 오리엔테이션에서도 「야생마」 뒤로 「하늘 아래」와 「Oh My Friend」가 차례로 이어졌다. 감성적인 연세대 응원가의 특징을 잘 보여 주는 곡 중 하나다.[* 참고: 연세대학교 응원단 「2024 아카라카를 온누리에 1부 ‘하늘아래+Oh my friend’」: https://www.youtube.com/watch?v=pdKxpPUEeG4] [* 참고: 2026 연세대학교 신입생 응원 오리엔테이션: https://www.youtube.com/watch?v=J48MoBf-rAw&t=157s]\n\n- 이 곡을 처음 신촌에서 선보인 2024년 5월 25일 아카라카 날에는 새파란 하늘 대신 비가 내렸다. 그래도 당시 영상에는 “비가 와도 행복한 기억”이었다는 댓글이 남아 있다.[* 참고: 연세대학교 응원단 「2024 아카라카를 온누리에 1부 ‘하늘아래+Oh my friend’」: https://www.youtube.com/watch?v=pdKxpPUEeG4]\n- 가사의 뼈대도 「그 겨울」과 닮았다. 대구가 “우리가 만들어 낸 그 겨울 꿈꾸며”라고 부르는 자리에서 연세대는 “우리가 만들어낸 우리 꿈 싣고서”라고 부른다. 12월 결승전의 기억을 붙잡던 문장이 봄 축제의 노천극장을 노래하는 문장으로 옮겨 온 것이다. 그래서 신곡 영상에는 “나폴리랑 리버풀도 이 곡 쓰지만 적어도 가사는 다른데”라며 선율의 계보까지 짚은 아쉬움과 함께, “대구FC 경기 보러 오시면 직접 들을 수 있습니다”라며 홍보에 나선 대구 팬의 댓글이 나란히 달려 있다.[* 참고: 「AKARAKA (현역 응원단) 2024 ver. ‘신곡 하늘아래’」 영상 댓글: https://www.youtube.com/watch?v=0xj3CB4ut1k] [* 참고: 대구FC 「그 겨울」 가사 영상: https://www.youtube.com/watch?v=FnS8N8wuWFk]",
       "lyrics": {
         "lines": [
+          "[구절마다 따라 하기]",
+          "",
           "새파란 하늘 아래 노천극장에서",
           "하늘에 더 가까이 우리 꿈 싣고서",
           "세월이 흘러가도 언제나 여기에",
           "우리가 만들어낸 우리 꿈 싣고서",
           "",
-          "알레 알레 알레",
-          "알레 알레 알레",
-          "알레 알레 알레",
-          "알레 알레 알레",
-          "X2"
+          "알레 알레 알레 ×4",
+          "",
+          "새파란 하늘 아래 노천극장에서",
+          "하늘에 더 가까이 우리 꿈 싣고서",
+          "세월이 흘러가도 언제나 여기에",
+          "우리가 만들어낸 우리 꿈 싣고서",
+          "",
+          "[무반주]",
+          "세월이 흘러가도 언제나 여기에",
+          "우리가 만들어낸 우리 꿈 싣고서",
+          "",
+          "알레 알레 알레 ×8"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -3095,8 +5297,8 @@
           "targetId": "daegu-fc-geu-gyeoul"
         }
       ],
-      "sourceRevision": 8,
-      "contentHash": "f26fa8cc7e59418f931d0129f905a6b4092421d7db7c88f250c39c8fc40c977c"
+      "sourceRevision": 9,
+      "contentHash": "288cc11670fc2423b43f445b3c8edefa85a11ce82fbbdb91119749c631fca51e"
     },
     {
       "id": "yonsei-university-haneul-kkeutkkaji",
@@ -3124,9 +5326,10 @@
           "피어나라 그대여",
           "피어나라 연세여",
           "승리를 향해 외쳐라",
-          "하늘 끝까지 (X2)",
+          "하늘 끝까지",
+          "×2",
           "",
-          "아카라카 (아카라카)",
+          "아카라카! (아카라카!)",
           "아라칭 아라쵸 아라칭칭 쵸쵸쵸",
           "랄랄라 시스붐바 연세선수 라플라",
           "헤이 연세야",
@@ -3139,7 +5342,8 @@
           "피어나라 그대여",
           "피어나라 연세여",
           "승리를 향해 외쳐라",
-          "하늘 끝까지 (x2)",
+          "하늘 끝까지",
+          "×2",
           "",
           "하늘 끝까지"
         ],
@@ -3206,8 +5410,8 @@
         "description": "선창과 대규모 후렴 응답이 두드러지는 현대 대표곡으로 학교 구성원 전체가 함께 외치는 곡이다.",
         "usageContext": "아카라카, 합동응원, 신입생·동문 행사에서 사용되며 훈련 과정도 공식 콘텐츠로 소개됐다."
       },
-      "sourceRevision": 3,
-      "contentHash": "1d7acad530ad70b9566db5ff0f584c3caba93f65497fed456f462a40ce2b3266"
+      "sourceRevision": 5,
+      "contentHash": "df67567669ff941c6cc30b9af371baeb5bb7afcfaa65237107d2b7df5d741423"
     },
     {
       "id": "yonsei-university-j-ege",
@@ -3226,12 +5430,12 @@
           "J (J J J) 스치는 바람에 (으쌰라으쌰)",
           "J (J J J) 그대모습 보이면 (으쌰라으쌰)",
           "난 (난 난 난) 오늘도 조용히 (으쌰라으쌰)",
-          "그대 (그대 그대 그대) 그리워하네",
-          "X2",
+          "그대 그리워하네",
+          "×2",
           "",
           "J 난 너를 못잊어 (좋아! 가는 거야!)",
           "J 난 너를 사랑해",
-          "X2"
+          "×2"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -3275,8 +5479,86 @@
           "targetId": "samaksajang-j-ege"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "1b3b543c1e70c490dbb07af21dd508ac56226dffddec4cb1dfdfa363c09f0133"
+      "sourceRevision": 4,
+      "contentHash": "72fb92743c45a5006fe9506556236e3d7a56ad643ec7efc9222b3b04305af6d8"
+    },
+    {
+      "id": "yonsei-university-luxembourg",
+      "organizationId": "yonsei-university",
+      "title": "룩셈부르크",
+      "aliases": [
+        "Luxembourg"
+      ],
+      "symbolicLines": [
+        "룩 룩 룩셈부르크",
+        "아 아 아리헨티나"
+      ],
+      "descriptionText": "",
+      "lyrics": {
+        "lines": [
+          "룩 룩 룩셈부르크",
+          "아 아 아리헨티나",
+          "(X4)",
+          "",
+          "Let's go victory together",
+          "Let's go victory together",
+          "세상의 중심 위에 서는 그 날까지",
+          "",
+          "룩 룩 룩셈부르크",
+          "아 아 아리헨티나",
+          "(X4)",
+          "",
+          "Let's go victory together",
+          "Let's go victory together",
+          "세상의 중심 위에 서는 그 날까지",
+          "",
+          "오오 오오오오 오오오오",
+          "오오 승리를 위하여",
+          "오오 오오오오 오오오오",
+          "오오 그대와 함께 하리라",
+          "",
+          "오레 오레",
+          "오레 오레",
+          "(X2)",
+          "",
+          "오오 오오오오 오오오오",
+          "오오 승리를 위하여",
+          "오오 오오오오 오오오오",
+          "오오 그대와 함께 하리",
+          "",
+          "오오 오오오오 오오오오",
+          "오오 승리를 위하여",
+          "그대와 함께 하리라"
+        ],
+        "collapsedPreviewLineCount": 2
+      },
+      "quickFacts": [
+        {
+          "label": "사용 시작",
+          "value": "since 2018 확인 · 아카라카 공연 기록"
+        },
+        {
+          "label": "원곡",
+          "value": "트랜스픽션 〈승리를 위하여〉 + 크라잉넛 〈룩셈부르크〉 메들리"
+        },
+        {
+          "label": "부르는 때",
+          "value": "아카라카 · 신입생 응원 OT 어깨동무곡"
+        }
+      ],
+      "videos": [],
+      "relationships": [
+        {
+          "type": "original-song",
+          "targetId": "transfixion-seungnireul-wihayeo"
+        },
+        {
+          "type": "secondary-original-song",
+          "targetId": "crying-nut-luxembourg"
+        }
+      ],
+      "sourceRevision": 1,
+      "contentHash": "7c92dff6a420e4f52a0a787b5ecaf8a2ece337f2290bdad356bbf38b772f9327"
     },
     {
       "id": "yonsei-university-oh-my-friend",
@@ -3373,19 +5655,16 @@
       "descriptionText": "PSY의 2010년 곡 ‘오늘밤새’를 원곡으로 한 2013년 응원가다. 공식 응원단 음원이 원곡을 PSY로 명시하고 음원 카탈로그가 앨범 ‘Psyfive’의 수록곡과 발매일을 확인한다. 단순한 반복 구호와 춤 중심 동작 때문에 응원 OT·아카라카에서 빠르게 따라 하기 쉬운 곡으로 쓰이며, 2018~2026의 직접 표본에서 사용이 확인된다. 데이터 표제는 인벤토리의 ‘오늘 밤새’를 유지하되 공식 영상의 붙여쓰기와 현장 영상의 ‘오늘 밤 새’를 별칭으로 보존한다.\n\n### 현장에서\n\n- 신입생 응원 OT에서 짧고 반복적인 구호와 춤 동작을 익히는 참여형 곡으로 사용한다.\n- 아카라카 1부와 연속 메들리에서 빠르게 분위기를 전환하고 관중 전체의 점프·박수·응답을 유도한다.\n- 연세대 스포츠 경기 응원을 먼저 접한 시청자가 축제 응원가로 다시 발견하는 교차 맥락도 댓글에서 확인된다.\n\n### 더 알아보기\n\n과거 편집형 자료는 2013년에 발표된 신곡들 가운데 오늘 밤새만 후대 정규 응원에서 살아남았다고 설명한다. 당시 전체 신곡 목록과 퇴출 시점을 확인할 공식 문서는 아직 없다.[* 참고: https://tcatmon.com/wiki/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80 / https://namu.wiki/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2010%EB%85%84%EB%8C%80]\n\n2022 현장 영상 댓글에서는 동작이 단순해 처음 보는 관중도 쉽게 따라가는 점이 장점으로 언급된다. 영상 자체도 반복되는 박수·몸동작 중심의 구성을 보여준다.[* 참고: https://www.youtube.com/watch?v=LaXCouypn8w]\n\n2018·2022·2024 영상 댓글에서는 드라마 ‘치얼업’을 통해 곡과 실제 대학 응원문화를 찾아왔다는 반응이 반복된다.[* 참고: https://www.youtube.com/watch?v=HOzGsNblDLU / https://www.youtube.com/watch?v=LaXCouypn8w]\n\n2024 합동응원 OT 영상은 제목·게시 맥락은 2024년인데 설명 본문에는 2023-03-15라고 적혀 있다. 행사 연도 판정에는 제목과 게시일을 사용하고 설명의 날짜 불일치를 별도 보존한다.[* 참고: https://www.youtube.com/watch?v=bITbfVZDY7A]\n\n### 추가 확인\n\n연세교육방송국 YBS의 2026 응원 OT 모음집에 오늘밤새가 명시된 교내 매체 표본을 추가했다.[* 추가 조사 자료: https://www.youtube.com/watch?v=zTjYgUVsRc8]",
       "lyrics": {
         "lines": [
-          "어머나 세상에 내가 이상해",
-          "(오늘밤 밤밤밤 바바밤새~)",
-          "너 혹시 나와 같은 상상을 해",
-          "(오늘밤 밤밤밤 바바밤새~)",
-          "BABE BABE 가지마 집에",
-          "(오늘밤 밤밤밤 바바밤새~)",
+          "어머나 세상에 내가 이상해 (오늘밤 밤밤밤 바바밤새~)",
+          "너 혹시 나와 같은 상상을 해 (오늘밤 밤밤밤 바바밤새~)",
+          "Babe Babe 가지마 집에 (오늘밤 밤밤밤 바바밤새~)",
           "이 밤은 짧다고 젊음도 짧다고",
           "내일은 진짜로 철 들겠다구",
           "",
-          "오늘밤새 놀다가 밤새 (x3)",
+          "오늘밤새 놀다가 밤새×3",
           "오늘밤 밤밤밤 바바밤새~",
           "",
-          "(X2)"
+          ":|"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -3420,8 +5699,8 @@
           "targetId": "psy-oneul-bamsae"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "9032f8e99c70e1ff63941503cdae0eadb90b8cb41875ef8451261412cd06c5cd"
+      "sourceRevision": 5,
+      "contentHash": "1a73ccc9b15653f6458cb60e46f1c24807ff03555660a4e16d8578fb558d2fc8"
     },
     {
       "id": "yonsei-university-onnurie",
@@ -3439,7 +5718,7 @@
           "오오오 연세여",
           "온누리에 외치리라",
           "연!(연!) 세!(세!) 대!(대!) 학!(학!)",
-          "x2",
+          "×2",
           "",
           "외쳐라! (외쳐라!) 그대여! (그대여!)",
           "울려라! (울려라!) 연세여! (연세여!)",
@@ -3448,7 +5727,7 @@
           "오오오 연세여",
           "온누리에 외치리라",
           "연!(연!) 세!(세!) 대!(대!) 학!(학!)",
-          "x2",
+          "×2",
           "",
           "온누리에 외치리라",
           "연!(연!) 세!(세!) 대!(대!) 학!(학!)"
@@ -3486,8 +5765,8 @@
           "targetId": "alan-walker-on-my-way"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "6c133a66f29d92fa94a8b1cf8f8cbad944330bf7fac96b557723d4389670f70f"
+      "sourceRevision": 5,
+      "contentHash": "c7b0d4c8b7ebbe59a7abe86da0624bf742e306f96fa32d6d628dc1e8f46b5a65"
     },
     {
       "id": "yonsei-university-paran",
@@ -3503,26 +5782,26 @@
       "descriptionText": "제목부터 연세대학교의 \"파란\" 상징색을 그대로 품은 응원가다. “파란 수평선 너머 울리는 함성”을 반복하는 가사와 함께 관중석 전체가 뛰고 흔들리면서, 말 그대로 파란 물결을 만들어내는 곡이다. 2004년 등장한 뒤 20년 넘게 아카라카와 신입생 응원 OT에서 꾸준히 사용되고 있으며, 서정적인 대표곡들과 달리 처음부터 끝까지 밝고 빠르게 분위기를 끌어올리는 쪽에 가깝다. [* 참고: 연세대학교 응원단 공식 「파란」 영상: https://www.youtube.com/watch?v=aHJmo_SZzRU] [* 참고: 2026 신입생 응원 OT 「파란」 포함 공연 기록: https://www.youtube.com/watch?v=gpQW33QJ90M]\n\n원곡은 영화 《오즈의 마법사》에서 Judy Garland가 부른 「Over the Rainbow」다. 무지개 너머의 세상을 꿈꾸는 느리고 서정적인 원곡과 달리, 「파란」에서는 익숙한 선율을 빠르게 몰아붙이며 “We can! We do!” 같은 구호와 점프를 붙였다. 원곡의 흔적은 분명히 들리지만 분위기와 사용법은 거의 정반대라, 원곡을 알고 처음 접하면 같은 노래가 맞나 싶을 정도다. 정확히는 Harold Arlen이 작곡하고 E. Y. Harburg가 작사했으며, Judy Garland는 1939년 영화와 음반에서 이 곡을 부른 가창자다. [* 참고: 미국 의회도서관 National Recording Registry 「Over the Rainbow」: https://www.loc.gov/item/prn-17-029/] [* 참고: 연세대학교 응원단 공식 「파란」 원곡 표기: https://www.youtube.com/watch?v=aHJmo_SZzRU]\n\n현장에서는 점프와 어깨동무, 짧은 구호가 빠르게 이어진다. ‘파란 수평선’ 구간에서는 연속해서 뛰고, “We can! We do!”가 나오면 옆 사람과 어깨를 걸어 함께 몸을 움직인다. 한 동작을 오래 반복하기보다 구간마다 움직임이 계속 바뀌기 때문에 곡의 흐름을 알고 주변 사람들과 박자를 맞추는 것이 중요하다. 노래 자체보다 관중석 전체가 쉬지 않고 움직이는 모습이 눈에 먼저 들어오는 응원가이기도 하다. [* 참고: 연세대학교 「파란」 응원법 정리: https://seore.org/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80] [* 참고: 「파란」 현장 영상: https://www.youtube.com/watch?v=RAoGrQLcSbE]\n\n곡의 인상은 고려대 학생들에게도 꽤 강했던 모양이다. 2007년 연세춘추가 당시 고려대학교 응원단장 조현범 동문에게 가장 좋아하는 연세대 응원곡을 묻자 그는 「파란」을 꼽았다. 자신이 1학년이던 해 처음 나온 곡이었고, 연세대 학생들이 서로 어깨동무를 하며 응원하는 모습이 타학교 학생인 자신에게도 큰 감동을 줬다고 회고했다. 2004년 등장한 신곡이 불과 몇 년 만에 상대 학교 응원단장에게까지 강한 인상을 남겼던 셈이다. [* 참고: 연세춘추 「‘파란’을 좋아하는 붉은 그대」: https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=11264]\n\n- 연세대학교 응원단 자료에서는 원곡과 함께 Judy Garland의 이름이 표시되기도 하지만, 그가 「Over the Rainbow」를 작곡한 것은 아니다. 곡은 Harold Arlen이 작곡하고 E. Y. Harburg가 작사했으며, Judy Garland는 《오즈의 마법사》에서 노래를 불러 가장 유명한 녹음을 남긴 가창자다. 미국 의회도서관도 1939년 Judy Garland 녹음을 국가 녹음자료로 보존하면서 이 관계를 명확히 설명하고 있다. [* 참고: 미국 의회도서관 National Recording Registry 「Over the Rainbow」: https://www.loc.gov/item/prn-17-029/]",
       "lyrics": {
         "lines": [
-          "오오~ 오오오오오 오오오~",
+          "|:",
+          "오오 오오오오오 오오오",
           "파란 수평선 너머 울리는 함성을",
-          "오오~ 오오오오오 오오오~",
+          "오오 오오오오오 오오오",
           "파란 수평선 너머 울리는 메아리",
           "",
-          "We can! We do!",
-          "We can! We do!",
-          "We can! we go!",
-          "오오 오레오레",
-          "",
-          "(X2)",
+          "We Can! We Do!",
+          "We Can! We Do!",
+          "We Can! We Go!",
+          "오오 {오레오레|어이! 어이! 어이어이어이!}",
+          ":|",
           "",
           "나 나나나",
           "나나나 나나나 나나나",
-          "나나나 나나나 나나나",
+          "나나나 나나나 나나",
           "나나나 나나나 나나나",
           "",
-          "오오~ 오오오오오 오오오~",
+          "오오 오오오오오 오오오",
           "파란 수평선 너머 울리는 함성을",
-          "오오~ 오오오오오 오오오~",
+          "오오 오오오오오 오오오",
           "파란 수평선 너머 울리는 메아리",
           "",
           "파란 수평선 넘어 힘차게 나가자"
@@ -3560,8 +5839,8 @@
           "targetId": "judy-garland-over-the-rainbow"
         }
       ],
-      "sourceRevision": 4,
-      "contentHash": "ba61369474957845e3ad78e59478e9a58f6d7ba7e490ddf2c689bec7f471211d"
+      "sourceRevision": 6,
+      "contentHash": "f162145d7c9a1cdbf7f49abd4b2f5e1dc9ab0faf4212331fbbb91583f99fa515"
     },
     {
       "id": "yonsei-university-seogok",
@@ -3578,7 +5857,9 @@
       "descriptionText": "응원의 시작을 알리는 역할 때문에 ‘서곡’이라 불리는 1994년 연세대 응원가다. 공식 응원단 영상은 Village People의 1979년 ‘Go West’를 원곡으로 적고, 나무위키는 1993년 Pet Shop Boys 커버를 직접적인 편곡 모델로 설명한다. 따라서 원작과 즉시 참조한 편곡 층위를 분리해 보존했다. 2023년 대학 공식 어쿠스틱 MV, 2025 신입생 OT, 2026 YBS 응원 OT 기록에서도 현행 사용과 상징적 개막 기능이 확인된다.\n\n### 현장에서\n\n- 신입생 응원 OT와 아카라카 3부의 문을 여는 개막곡으로 자주 배치한다.\n- 짧은 선창·후창 뒤 어깨동무하고 함께 뛰는 동작으로 관중을 한 대열로 묶는다.\n- 경기·축제 현장뿐 아니라 대학 공식 어쿠스틱 MV처럼 학교 정체성을 소개하는 재해석에도 사용된다.\n\n### 더 알아보기\n\n공식 응원단은 원작자인 Village People을, 나무위키는 1993년 Pet Shop Boys 판본을 원곡으로 든다. 서로 배타적인 오류라기보다 1979년 작품과 1993년 편곡 영향이라는 서로 다른 계보 층위를 가리킨다.[* 참고: https://www.youtube.com/watch?v=ps0jHnpqZcc / https://namu.wiki/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%91%EC%9B%90%EA%B0%80/2000%EB%85%84%20%EC%9D%B4%EC%A0%84]\n\n연세대학교 공식 채널은 2023년에 미디어센터 SNS기자단이 제작한 어쿠스틱 버전 MV를 공개해, 대형 응원장의 빠른 군중곡을 차분한 학교 홍보 콘텐츠로 다시 해석했다.[* 참고: https://www.youtube.com/watch?v=xhsdz4rLl7k]\n\n공식·대학 채널 댓글에서는 ‘응원의 시작을 알리는 곡’이라는 기억, 입학을 목표로 삼는 수험생의 반응, 동문의 오랜 선호가 반복된다.[* 참고: https://www.youtube.com/watch?v=ps0jHnpqZcc / https://www.youtube.com/watch?v=xhsdz4rLl7k]\n\n### 추가 확인\n\n2026 신입생 응원 OT에서 서곡·해야·파란·원시림을 잇는 별도 촬영 표본을 추가했다.[* 추가 조사 자료: https://www.youtube.com/watch?v=gpQW33QJ90M]",
       "lyrics": {
         "lines": [
-          "필승! 연세! 가자!",
+          "*필승! 연세! 가자!*",
+          "",
+          "|:",
           "",
           "헤이 야!(아카라카!) 거친 파도와",
           "헤이 야!(아카라카!) 폭풍 속에도",
@@ -3590,7 +5871,7 @@
           "연세!(연세!) 우리는 하나",
           "연세!(연세!) 소리 높여 부르자",
           "",
-          "X2"
+          ":|"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -3625,8 +5906,8 @@
           "targetId": "village-people-go-west"
         }
       ],
-      "sourceRevision": 3,
-      "contentHash": "ff19ea98a34995ed5ffcd46f30b8134b3f14857d80d134967be1d4721d5e9324"
+      "sourceRevision": 5,
+      "contentHash": "54b6a7a1fae5e89b45a9834f918097eebafd41061dd3a976f0bf43240921f83f"
     },
     {
       "id": "yonsei-university-seosi",
@@ -3643,9 +5924,10 @@
       "lyrics": {
         "lines": [
           "죽어도 하늘을 우러러 한 점 부끄럼 없길",
-          "잎새에 이는 바람에도 나는 괴로워했다",
+          "잎새에 이는 바람에도 나는 {괴로워했다|어이! 어이! 어이 어이 어이!}",
           "별을 노래하는 마음으로 모든 죽어가는 것을",
-          "사랑해야지 그리고 내 길을 걸어가겠다 (X2)",
+          "사랑해야지 그리고 내 길을 {걸어가겠다|어이! 어이! 어이 어이 어이!}",
+          "×2",
           "",
           "오늘 밤에도 별이 바람에 스치운다"
         ],
@@ -3717,8 +5999,8 @@
         "description": "윤동주 시인을 기리는 헌정 성격의 대표 응원가다. 차분한 도입과 집단 합창으로 학교 정체성과 연대감을 강조한다.",
         "usageContext": "응원 OT, 아카라카, 연고전과 학교 공식 다국어 콘텐츠에서 사용된다."
       },
-      "sourceRevision": 4,
-      "contentHash": "f6a60ebff4e68e5783e5829fcafde70de48efcb8c3cd5b24a27030a4dc992d35"
+      "sourceRevision": 6,
+      "contentHash": "0be175bf30807c4e1391e3c43d59d57400af18a8266ee446e31d90bea4124d70"
     },
     {
       "id": "yonsei-university-wonsirim",
@@ -3745,13 +6027,14 @@
           "일어나 (빰빰빠밤) 이제는 (빰빰빠밤)",
           "응원을 (빰빰빠밤) 해야지~~~",
           "",
-          "앉고 (안고!) 서고 (서고!) STOP!",
-          "뛰고 뛰고 뛰고 뛰고 (X2)",
+          "앉고 (앉고!) 서고 (서고!) STOP!",
+          "뛰고 뛰고 뛰고 뛰고",
+          "×2",
           "",
           "소리 치며",
           "다시 한번 힘을 내서 뛰어라~~~",
           "",
-          "(×2)"
+          ":|"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -3816,8 +6099,8 @@
         "description": "빠른 템포와 앉기·서기·멈추기·뛰기 동작이 결합된 대표 고강도 응원가다.",
         "usageContext": "연고전 득점 직후 승리 분위기를 끌어올리고 아카라카·합동응원·동문 행사에서도 핵심곡으로 쓰인다."
       },
-      "sourceRevision": 4,
-      "contentHash": "e9aaf4ea243fefb0f5ff4b5fcbdfa9fa33f32367a42bfe40d5856e1b205b467a"
+      "sourceRevision": 6,
+      "contentHash": "2d1ea08424a7eb0240fbc938a23c15188c7168545f9ee567c8a08ecec455b512"
     },
     {
       "id": "yonsei-university-yonseiyeo-saranghanda",
@@ -3842,7 +6125,8 @@
           "사랑한다 연세",
           "내 가슴 속에 영원히 남을",
           "사랑이어라",
-          "(X2)",
+          "",
+          ":|",
           "",
           "내 가슴 속에 영원히 남을 사랑이어라"
         ],
@@ -3913,8 +6197,8 @@
         "description": "장중한 분위기와 학교에 대한 애정을 전면에 둔 곡으로 경기·행사 후반부에 단결과 소속감을 표현한다.",
         "usageContext": "아카라카, 합동응원, 미래캠퍼스와 동문 행사, 행사 마무리 구간에서 널리 사용된다."
       },
-      "sourceRevision": 2,
-      "contentHash": "64804c5c5da6d33c12eb95d677ba2c3d10c039891683a111b6a88e78c7356aa3"
+      "sourceRevision": 4,
+      "contentHash": "8e6e02e271a1c748a6ad104338d8c02e491cf44f2d3f0101eec176c9832dd754"
     }
   ]
 }

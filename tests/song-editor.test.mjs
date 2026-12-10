@@ -44,8 +44,10 @@ test("붙여 넣은 HTML은 실행하지 않고 주석과 문단·가사 줄바�
   assert.match(html, /&lt;img/u);
   assert.match(html, /aria-label="주석 1"/u);
   assert.match(html, /href="https:\/\/example.com\/\?a=1&amp;b=2"/u);
-  assert.match(lyricsPreview("첫째\n둘째\n\n넷째"), /첫째<br>둘째/u);
-  assert.match(lyricsPreview("첫째\n둘째\n\n넷째"), /가사 더 보기/u);
+  assert.match(lyricsPreview("첫째\n둘째\n\n넷째"), /<span class="lv-line">첫째<\/span><span class="lv-line">둘째<\/span>/u);
+  assert.equal(lyricsPreview("첫째\n둘째\n\n넷째").match(/class="lv-stanza"/gu).length, 2);
+  assert.ok(!lyricsPreview("<b>굵게</b> (야!)").includes("<b>"));
+  assert.match(lyricsPreview("가사\n\n(X2)"), /class="lv-warning"/u);
 });
 
 test("손상된 임시본을 무시하고 오래된 revision은 자동 복원하지 않는다", () => {

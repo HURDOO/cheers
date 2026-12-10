@@ -18,19 +18,21 @@ export function songStyle(song: CheerSong, lines: string[] = [song.symbolicLine1
   } as CSSProperties;
 }
 
-export function LyricCard({ song, navigate, showOrigin = true, matchedLines }: {
+export function LyricCard({ song, navigate, showOrigin = true, matchedLines, tone }: {
   song: CheerSong;
   navigate: Navigate;
   showOrigin?: boolean;
   /** 검색어가 걸린 가사 줄. 있으면 대표 가사 대신 밝게 보여 줍니다. */
   matchedLines?: string[] | null;
+  /** 팀 페이지의 계보 줄에서 그 팀 곡을 부각합니다. */
+  tone?: "focus";
 }) {
   const origin = showOrigin ? originLine(song) : null;
   const lines = matchedLines ?? [song.symbolicLine1, song.symbolicLine2];
 
   return (
     <a
-      className="lcard"
+      className={tone ? `lcard lcard--${tone}` : "lcard"}
       href={songHref(song.id)}
       onClick={(event) => openSongLink(event, song.id, navigate)}
       style={songStyle(song, lines)}

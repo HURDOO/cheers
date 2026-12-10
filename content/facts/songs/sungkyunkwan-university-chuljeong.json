@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-chuljeong",
+  "checkedAt": "2026-08-09",
+  "basis": "research/deep/batches/2026-08-08-sungkyunkwan-university-c.json",
+  "year": 2025,
+  "tags": [
+    "오프닝",
+    "피날레"
+  ],
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "행사 첫 곡 (2026 문행대동제 공식 플레이리스트 1번)",
+      "verdict": "verified",
+      "sources": [
+        "playlist2026",
+        "mix2025"
+      ]
+    },
+    {
+      "label": "부르는 법",
+      "value": "어깨동무로 시작해 학교 연호, 선창·후창으로 고조",
+      "verdict": "reported",
+      "sources": [
+        "ot2025"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2025년 (2025 하반기 응원 OT에서 공개)",
+      "verdict": "verified",
+      "sources": [
+        "ot2025",
+        "ot2026"
+      ]
+    },
+    {
+      "label": "만든 사람",
+      "value": "기획·작사 조준범 · 제작·편곡 김민기 (공식 음원 크레딧)",
+      "verdict": "verified",
+      "sources": [
+        "ot2025"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "원곡은 1997년 독일 차트 2위에 오른 유로댄스 곡",
+      "verdict": "verified",
+      "sources": [
+        "chart"
+      ]
+    },
+    {
+      "text": "응원단 공식 모음 ‘웅장 1티어 응원가’의 첫 곡",
+      "verdict": "verified",
+      "sources": [
+        "mix2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ot2025",
+      "kind": "cheer-squad",
+      "label": "2025 하반기 응원 OT 공식 음원",
+      "url": "https://www.youtube.com/watch?v=QvwLGKrqVxA"
+    },
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=-NJDbftqcIc"
+    },
+    {
+      "id": "playlist2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 응원가 플레이리스트",
+      "url": "https://www.youtube.com/watch?v=5TuN6DY8fdQ"
+    },
+    {
+      "id": "mix2025",
+      "kind": "cheer-squad",
+      "label": "웅장 1티어 응원가 모음 (2025)",
+      "url": "https://www.youtube.com/watch?v=5Lqj3yIkiHg"
+    },
+    {
+      "id": "chart",
+      "kind": "chart",
+      "label": "독일 공식 차트 — Samba de Janeiro",
+      "url": "https://www.offiziellecharts.de/charts/titel-details-3468"
+    }
+  ]
+}

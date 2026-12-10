@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-seogangui-yaksok",
+    "organizationId": "sogang-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "서강의 약속",
+    "aliases": [],
+    "symbolicLines": [
+      "피하지 않아 나는",
+      "내게 펼쳐질 미래를"
+    ],
+    "descriptionText": "유정석의 〈승리의 약속〉을 개사·편곡한 응원가다. 트라이파시 제14대 기획단이 2024년 10월 16일 신곡으로 공개했고, 공식 영상 설명에 원곡과 서강대판 크레딧(보컬 이주혁, 음원 총괄 박희민 등)을 함께 적었다.[* 서강의 약속 공식 신곡 영상: https://www.youtube.com/watch?v=K614z64mkas]\n\n원곡은 2004년 〈파워레인저 다이노썬더〉 한국판 여는 노래로 방송됐고 2005년 음반에 실렸다. 작사 신동식, 작·편곡 박정식이다.[* Bugs 승리의 약속: https://music.bugs.co.kr/track/80109220] 서강대판은 2024 CARDINAL에서 처음 무대에 오른 뒤 2026 OR과 CARDINAL까지 쓰이고 있다.",
+    "lyrics": {
+      "lines": [
+        "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+        "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+        "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+        "그래 약속해 그댈 위해",
+        "",
+        "언제나 함께 외친 뜨거운 청년 서강",
+        "지금을 빛나게 한 힘이야",
+        "서강의 열정으로 세상을 향해 나아가",
+        "서강과 함께 (서강과 함께)",
+        "",
+        "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+        "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+        "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+        "그래 약속해 그댈 위해",
+        "",
+        "(기타 간주)",
+        "",
+        "그대 서강의 자랑",
+        "언제나 밝게 빛나리",
+        "서강과 함께 (서강과 함께)",
+        "",
+        "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+        "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+        "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+        "그래 약속해 그댈 위해",
+        "",
+        "피하지 않아 나는 내게 펼쳐질 미래를 (청년서강)",
+        "그대와 함께라면 뭐든 해낼 수 있는 걸 (청년서강)",
+        "힘겨운 날이 와도 나의 내일을 걷겠어 (청년서강)",
+        "그래 약속해 그댈 위해"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "since 2024 · 10월 신곡 공개"
+      },
+      {
+        "label": "원곡",
+        "value": "유정석 〈승리의 약속〉 (2004)"
+      },
+      {
+        "label": "제작",
+        "value": "트라이파시 제14대 기획단"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=K614z64mkas",
+        "videoId": "K614z64mkas",
+        "title": "서강의 약속 | 2024 서강대학교 응원단 트라이파시 신곡",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=m-GlKZKvFvY",
+        "videoId": "m-GlKZKvFvY",
+        "title": "[서강대학교 응원단 트라이파시] 2026 CARDINAL 9월 축제 본판 무대 | 서강의 약속",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=VfmmLwI6JSQ",
+        "videoId": "VfmmLwI6JSQ",
+        "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 07. 서강의 약속",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 4,
+    "createdAt": "2026-12-07T02:37:26.000Z",
+    "updatedAt": "2026-12-09T04:07:40.000Z",
+    "descriptionStatus": "draft"
+  }
+}

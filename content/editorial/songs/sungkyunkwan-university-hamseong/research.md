@@ -12,3 +12,13 @@
 ## 핵심 출처
 - 2026 상반기 응원 OT 공식 영상: https://www.youtube.com/watch?v=oSwnhBLFrBI
 - 2025 ESKARA 공식 영상: https://www.youtube.com/watch?v=atjZuJPL1n0
+
+## 가사 출처 확인
+
+2025 ESKARA 공식 영상의 1절은 0:11, 2절은 2:03에 시작한다. 2023 총학생회 영상은 성대판 편곡을 확인할 수 있는 별도 버전이다. 같은 OST를 바탕으로 만든 LG판은 LG의 개별 응원가 기록에서 확인한다.
+
+[2025 ESKARA 1절 0:11](https://www.youtube.com/watch?v=atjZuJPL1n0&t=11s) · [2절 2:03](https://www.youtube.com/watch?v=atjZuJPL1n0&t=123s) · [2023 성대 총학생회 영상](https://www.youtube.com/watch?v=EGEsW84ZT5c)
+
+## 가사 입력 기준
+
+성균관대학교 총학생회 S'PEAK 공식 음원 영상(EGEsW84ZT5c)을 대조해 전체 가사를 등록했다.

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "kia-tigers-kia-eopsineun-motsara",
+    "organizationId": "kia-tigers",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "KIA 없이는 못 살아",
+    "aliases": [
+      "기아 없이는 못 살아",
+      "KIA 없이는 못살아"
+    ],
+    "symbolicLines": [
+      "KIA 없이는 못 살아",
+      "정말 정말 못 살아"
+    ],
+    "descriptionText": "",
+    "descriptionStatus": "draft",
+    "lyrics": {
+      "lines": [
+        "KIA 없이는 못 살아~",
+        "정말 정말 못 살아~"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "늦어도 2008년부터"
+      },
+      {
+        "label": "",
+        "value": ""
+      },
+      {
+        "label": "",
+        "value": ""
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=2KH16aQ56DM",
+        "videoId": "2KH16aQ56DM",
+        "title": "부산 사직 | KIA vs 롯데 | KIA 팀응원가 - 기아 없이는 못살아",
+        "channelName": "응하컬 - 응원가로 하나되는 컬렉션",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=6RiMyqT3_t0",
+        "videoId": "6RiMyqT3_t0",
+        "title": "기아없이는 못살아 (원곡 그대없이는못살아_패티김)",
+        "channelName": "dsHaha_",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "patti-kim-geudae-eopsineun-motsara"
+      }
+    ],
+    "revision": 4,
+    "createdAt": "2026-12-04T17:57:20.793Z",
+    "updatedAt": "2026-12-05T16:33:55.076Z"
+  }
+}

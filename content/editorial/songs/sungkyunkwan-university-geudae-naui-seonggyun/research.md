@@ -15,3 +15,13 @@
 - 2025 ESKARA 공식 영상: https://www.youtube.com/watch?v=9GIw9bpc2XI
 - 2026 상반기 응원 OT 공식 영상: https://www.youtube.com/watch?v=0SRKMyV9f-E
 - 성균관대 총동창회 킹고응원단 인터뷰: https://alumni.skku.edu/alumni/circular/interview.do?article.offset=30&articleLimit=10&articleNo=59367&mode=view
+
+## 가사 출처 확인
+
+2025 ESKARA 공식 영상에 1절 0:10, 2절 1:20이 표시된다. 0:00은 하이라이트이며, 두 절은 2026 상반기 응원 OT 공연과 대조할 수 있다. 확인한 ESKARA 설명란에는 절 구간과 자작곡 표기가 있다.
+
+[1절 0:10](https://www.youtube.com/watch?v=9GIw9bpc2XI&t=10s) · [2절 1:20](https://www.youtube.com/watch?v=9GIw9bpc2XI&t=80s) · [2026 OT 공식 공연](https://www.youtube.com/watch?v=0SRKMyV9f-E)
+
+## 가사 입력 기준
+
+2026 상반기 응원 OT 킹고응원단 공식 영상(0SRKMyV9f-E)을 대조해 전체 가사를 등록했다.

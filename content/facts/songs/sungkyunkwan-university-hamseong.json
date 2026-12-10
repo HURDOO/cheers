@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-hamseong",
+  "checkedAt": "2026-08-09",
+  "basis": "research/deep/batches/2026-08-08-sungkyunkwan-university-a.json",
+  "year": 2022,
+  "tags": [
+    "구호",
+    "점프"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "최후의 결투",
+    "artist": "홍대성",
+    "meta": "2014 · 영화 《군도: 민란의 시대》 OST",
+    "sources": [
+      "council2023",
+      "apple"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "행사 피날레 퍼포먼스 — 단장 독무 뒤 단원 등장",
+      "verdict": "verified",
+      "sources": [
+        "ot2026"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2022년 (제1회 응원제 1398에서 첫 공개)",
+      "verdict": "verified",
+      "sources": [
+        "first2022",
+        "council2023"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2023 건학 625주년 응원제의 메인 응원곡",
+      "verdict": "verified",
+      "sources": [
+        "council2023"
+      ]
+    },
+    {
+      "text": "2023 총학생회 영상에 보컬·기타·베이스·드럼·신시사이저 연주진이 모두 공개됨",
+      "verdict": "verified",
+      "sources": [
+        "council2023"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=oSwnhBLFrBI"
+    },
+    {
+      "id": "eskara2025",
+      "kind": "cheer-squad",
+      "label": "2025 ESKARA 공식 영상",
+      "url": "https://www.youtube.com/watch?v=atjZuJPL1n0"
+    },
+    {
+      "id": "first2022",
+      "kind": "fan",
+      "label": "2022 신곡 첫 공개 현장 영상",
+      "url": "https://www.youtube.com/watch?v=yemtV-BLGDE"
+    },
+    {
+      "id": "council2023",
+      "kind": "student-council",
+      "label": "2023 ESKARA 메인 응원곡 소개 (총학생회)",
+      "url": "https://www.youtube.com/watch?v=EGEsW84ZT5c"
+    },
+    {
+      "id": "apple",
+      "kind": "music",
+      "label": "Apple Music — 최후의 결투",
+      "url": "https://music.apple.com/us/song/904515872"
+    }
+  ]
+}

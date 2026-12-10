@@ -69,6 +69,7 @@ npm run reels:render -- <reel-id>
 
 - `segments`: 원본 URL과 원본 기준 초. 여러 구간은 순서대로 이어 붙인다(구절 사이 숨 쉬는 틈에서 자르면 자연스럽다). `punches[].t`는 구간 시작 기준 초.
 - `stacks`, `statusLines`, `lyrics`, `bands`, `flashes`, `dims`의 시간은 완성 영상 기준 초.
+- `lyrics[].color`(`red`/`blue`)는 선택이다. 양교 곡을 한 영상에 담을 때 가사 점·선 색을 곡별로 바꾼다. 없으면 `spec.color`를 쓴다.
 - stack 항목 스타일: `kicker`, `big`(줄바꿈 가능), `sub`, `tag`, `label`, `line`(가사 카드), `bar`.
 
 ## 렌더 규칙

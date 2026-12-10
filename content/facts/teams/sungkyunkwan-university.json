@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "teamId": "sungkyunkwan-university",
+  "title": "성균관대 응원가",
+  "lead": "킹고응원단이 응원 OT·대동제·ESKARA에서 부르는 응원가",
+  "checkedAt": "2026-08-09",
+  "slogan": {
+    "lines": [
+      "예로부터 나라의 인재는",
+      "성균에 모여 왔으니,",
+      "그대 머묾이 우연이겠는가"
+    ],
+    "label": "성균관대학교 한글 슬로건",
+    "note": "2023년 총학생회 공모 당선작",
+    "verdict": "reported",
+    "sources": [
+      "slogan2023",
+      "namuSkku"
+    ]
+  },
+  "rows": [
+    {
+      "label": "응원단",
+      "value": "킹고응원단 · 1977년부터 활동",
+      "verdict": "verified",
+      "sources": [
+        "school"
+      ]
+    },
+    {
+      "label": "부르는 자리",
+      "value": "상·하반기 응원 OT · 봄 대동제 · 가을 ESKARA 응원제",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "playlist2026",
+        "eskara2025"
+      ]
+    },
+    {
+      "label": "공식 채널",
+      "value": "유튜브 ‘성균관대학교 킹고응원단’ · 인스타그램 @skku_cheerleaders",
+      "verdict": "verified",
+      "sources": [
+        "instagram"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "‘킹고’는 학교 상징 은행나무(Ginkgo)에서 온 구호",
+      "verdict": "verified",
+      "sources": [
+        "school"
+      ]
+    },
+    {
+      "text": "2026 ESKARA 응원 OT에서 응원가가 21곡으로 늘었음 — 여기엔 아직 14곡만 정리됨",
+      "verdict": "reported",
+      "sources": [
+        "update2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "school",
+      "kind": "school",
+      "label": "성균관대학교 응원단 소개",
+      "url": "https://www.skku.edu/skku_bak/campus/activities/cheering_party.do"
+    },
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 라이브",
+      "url": "https://www.youtube.com/watch?v=LZPuqk93SqQ"
+    },
+    {
+      "id": "playlist2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 응원가 플레이리스트",
+      "url": "https://www.youtube.com/watch?v=5TuN6DY8fdQ"
+    },
+    {
+      "id": "eskara2025",
+      "kind": "cheer-squad",
+      "label": "2025 ESKARA 응원가 14곡 모음",
+      "url": "https://www.youtube.com/watch?v=fTeHh_EvuVw"
+    },
+    {
+      "id": "instagram",
+      "kind": "sns",
+      "label": "킹고응원단 인스타그램",
+      "url": "https://www.instagram.com/skku_cheerleaders/"
+    },
+    {
+      "id": "update2026",
+      "kind": "sns",
+      "label": "킹고응원단 2026 ESKARA 응원 OT 공지",
+      "url": "https://www.instagram.com/p/DcvWt6EtbgA/"
+    },
+    {
+      "id": "slogan2023",
+      "kind": "news",
+      "label": "위키트리 (2023-02-08) — 성균관대 새 학생증 디자인과 한글 슬로건 발표",
+      "url": "https://www.wikitree.co.kr/articles/829085"
+    },
+    {
+      "id": "namuSkku",
+      "kind": "wiki",
+      "label": "나무위키 — 성균관대학교 (상징 · 슬로건)",
+      "url": "https://namu.wiki/w/%EC%84%B1%EA%B7%A0%EA%B4%80%EB%8C%80%ED%95%99%EA%B5%90"
+    }
+  ],
+  "order": {
+    "label": "새내기 추천 순서",
+    "basis": "2026 ESKARA 응원 OT 예습 페이지의 곡 순서",
+    "songIds": [
+      "sungkyunkwan-university-kinggoin-ui-hamseong",
+      "sungkyunkwan-university-seonggyuneul-goharira",
+      "sungkyunkwan-university-yeomyeong",
+      "sungkyunkwan-university-seongdaereul-joahae",
+      "sungkyunkwan-university-seungnireul-wihayeo",
+      "sungkyunkwan-university-uriga-nugu",
+      "sungkyunkwan-university-chuljeong",
+      "sungkyunkwan-university-seongdaereul-saranghae",
+      "sungkyunkwan-university-hamseong",
+      "sungkyunkwan-university-seonggyunga",
+      "sungkyunkwan-university-geudae-naui-seonggyun",
+      "sungkyunkwan-university-chanran",
+      "sungkyunkwan-university-gyeolui",
+      "sungkyunkwan-university-minjogui-oechim"
+    ]
+  }
+}

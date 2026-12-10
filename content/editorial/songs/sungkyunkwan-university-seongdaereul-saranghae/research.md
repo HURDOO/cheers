@@ -15,3 +15,13 @@
 - 2021 공식 음원: https://www.youtube.com/watch?v=g_gQaRuMA6Y
 - 2024 응원법 가이드 Chapter 5: https://www.youtube.com/watch?v=bfia6tm0yu0
 - 2026 문행대동제 플레이리스트: https://www.youtube.com/watch?v=5TuN6DY8fdQ
+
+## 가사 출처 확인
+
+2021 곡별 공식 음원과 응원법 가이드 5장을 확인했다. 가이드에서는 관중이 되받는 구간을, 최신 ESKARA 공연에서는 현장 반복을 확인할 수 있다. 곡의 명칭이 비슷한 〈성대를 좋아해〉는 6장에 따로 실려 있다.
+
+[2021 공식 음원](https://www.youtube.com/watch?v=g_gQaRuMA6Y) · [응원법 가이드 5장](https://www.youtube.com/watch?v=bfia6tm0yu0) · [2026 ESKARA 공식 공연](https://www.youtube.com/watch?v=If-yTJrfrxo)
+
+## 가사 입력 기준
+
+2026 문행대동제 킹고응원단 공식 플레이리스트 음원(5TuN6DY8fdQ, Track 04)을 대조해 전체 가사를 등록했다.

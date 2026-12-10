@@ -15,3 +15,13 @@
 - 2024 응원법 가이드 Chapter 9: https://www.youtube.com/watch?v=Ye4fgabsJ5s
 - 2026 응원법 가이드: https://www.youtube.com/watch?v=HQaa_PUz6eQ
 - 2026 문행대동제 공식 영상: https://www.youtube.com/watch?v=46e6FOGvIGo
+
+## 가사 출처 확인
+
+2024년 공식 음원은 조지훈·윤소영을 공동 작사·작곡자로 적고 있다. 2025 ESKARA 공식 영상에는 1절 0:10, 2절 1:30이 표시되며, 응원법 가이드에서 선창과 관중 응답을 구분해 들을 수 있다.
+
+[2024 공식 음원](https://www.youtube.com/watch?v=GkQMfq4qsLE) · [1절 0:10](https://www.youtube.com/watch?v=phbfSRFQ8mk&t=10s) · [2절 1:30](https://www.youtube.com/watch?v=phbfSRFQ8mk&t=90s) · [응원법 가이드 9장](https://www.youtube.com/watch?v=Ye4fgabsJ5s)
+
+## 가사 입력 기준
+
+2026 문행대동제 킹고응원단 공식 플레이리스트 음원(5TuN6DY8fdQ, Track 09)을 대조해 전체 가사를 등록했다.

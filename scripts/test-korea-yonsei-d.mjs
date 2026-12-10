@@ -95,8 +95,11 @@ try {
       assert.ok(html.includes(excerpt), `Preserve excerpt ${excerpt}`);
     }
 
-    const hero = renderToStaticMarkup(createElement(RivalryHero, { side }));
-    assert.ok(!hero.includes("<button"), "The hero reserves space for the single traveling control, not another picker");
+    const hero = renderToStaticMarkup(createElement(RivalryHero, { side, onChange: () => {} }));
+    // 2026-12-10: 히어로의 두 학교 로고도 응원석을 고르는 버튼이다(따라다니는 전환 스위치와 함께 쓴다).
+    const crestPicks = [...hero.matchAll(/<button[^>]*class="rivalry-hero__pick"[^>]*aria-label="([^"]+)"[^>]*aria-pressed="([^"]+)"/g)];
+    assert.equal(crestPicks.length, 2, "Both school crests in the hero pick a cheering side");
+    assert.deepEqual(crestPicks.filter(([, , pressed]) => pressed === "true").map(([, label]) => label), [`${side === "korea" ? "고려대학교" : "연세대학교"} 응원석 선택`], "Only the selected side's crest is pressed");
     assert.equal((hero.match(/class="rivalry-hero__crest"/g) ?? []).length, 2, "Both rival school crests remain visible");
     assert.ok(!hero.includes("rivalry-hero__core"), "No enclosing spheres around the school logos");
     assert.equal((hero.match(/data-active="true"/g) ?? []).length, 1, "One camp moves into the foreground");

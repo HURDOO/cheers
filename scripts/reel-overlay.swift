@@ -126,8 +126,8 @@ let stacks: [Stack] = (spec["stacks"] as? [[String: Any]] ?? []).map { s in
   Stack(t0: s["t0"] as! Double, t1: s["t1"] as! Double, y: CGFloat(s["y"] as? Double ?? 860), dim: s["dim"] as? Bool ?? true,
         items: (s["items"] as! [[String: Any]]).map { Item(style: $0["style"] as! String, text: $0["text"] as? String ?? "", color: $0["color"] != nil ? color($0["color"]) : ACCENT) })
 }
-struct Lyric { let t0: Double; let t1: Double; let text: String; let label: String? }
-let lyrics: [Lyric] = (spec["lyrics"] as? [[String: Any]] ?? []).map { Lyric(t0: $0["t0"] as! Double, t1: $0["t1"] as! Double, text: $0["text"] as! String, label: $0["label"] as? String) }
+struct Lyric { let t0: Double; let t1: Double; let text: String; let label: String?; let color: NSColor }
+let lyrics: [Lyric] = (spec["lyrics"] as? [[String: Any]] ?? []).map { Lyric(t0: $0["t0"] as! Double, t1: $0["t1"] as! Double, text: $0["text"] as! String, label: $0["label"] as? String, color: $0["color"] != nil ? color($0["color"]) : ACCENT) }
 struct Status { let t0: Double; let t1: Double; let text: String; let pulse: Bool }
 let statuses: [Status] = (spec["statusLines"] as? [[String: Any]] ?? []).map { Status(t0: $0["t0"] as! Double, t1: $0["t1"] as! Double, text: $0["text"] as! String, pulse: $0["pulse"] as? Bool ?? false) }
 let flashes: [(Double, Double)] = (spec["flashes"] as? [[String: Any]] ?? []).map { ($0["t"] as! Double, $0["a"] as? Double ?? 0.35) }
@@ -189,9 +189,9 @@ DispatchQueue.concurrentPerform(iterations: frames) { i in
     if let lab = l.label {
       let ls = text(lab, font("Pretendard-Bold", 32), NSColor(white: 1, alpha: 0.92), kern: 2, shadow: soft(16, 0.8))
       center(ctx, ls, cy: LYRIC_Y - 82 + v.rise, alpha: v.alpha)
-      dot(ctx, cx: W / 2 - ls.size().width / 2 - 20, cy: LYRIC_Y - 82 + v.rise, r: 7, ACCENT, alpha: v.alpha)
+      dot(ctx, cx: W / 2 - ls.size().width / 2 - 20, cy: LYRIC_Y - 82 + v.rise, r: 7, l.color, alpha: v.alpha)
     } else {
-      ctx.setFillColor(ACCENT.withAlphaComponent(v.alpha).cgColor)
+      ctx.setFillColor(l.color.withAlphaComponent(v.alpha).cgColor)
       ctx.fill(CGRect(x: W / 2 - 18, y: H - (LYRIC_Y - 72 + v.rise) - 2, width: 36, height: 4))
     }
   }

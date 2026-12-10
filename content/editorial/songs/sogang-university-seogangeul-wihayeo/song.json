@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-seogangeul-wihayeo",
+    "organizationId": "sogang-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "서강을 위하여",
+    "aliases": [
+      "For Sogang"
+    ],
+    "symbolicLines": [
+      "서강을 위하여",
+      "그대와 함께 가리라"
+    ],
+    "descriptionText": "트라이파시가 창단 10주년 기념 신곡으로 만들어 2021년 6월 4일 온라인 응원대제전 TROS에서 처음 공개한 액션곡이다. 동문 밴드 벤치위레오의 보컬 이준행과 동문 이지호가 제작에 참여했다.[* 2021 TROS 서강을 위하여: https://www.youtube.com/watch?v=WRzGLwq19Po]\n\n대학 홍보 기사는 ‘벤치위레오와 함께 개사하여 만든’ 곡이라고만 적었다.[* 서강대 홍보 기사: https://pr.sogang.ac.kr/front/boardview.do?bbsConfigFK=262&pkid=871037] 바탕 곡은 트랜스픽션이 2006 독일 월드컵 응원가로 낸 〈승리를 위하여〉다. 가사와 음원을 맞춰 보면 선율과 구성이 같고, ‘승리를 위하여’를 ‘서강을 위하여’로, ‘칠천만의 함성이 울려’를 ‘그대들의 함성이 울려’로, ‘대한민국’ 연호를 ‘청년 서강’으로 바꿨다.[* 트랜스픽션 〈승리를 위하여〉 공식 뮤직비디오: https://www.youtube.com/watch?v=7fsLYW8uUd8] 같은 후렴은 연세대 응원단의 〈룩셈부르크〉 메들리에도 들어가며, 연세대 응원단 공식 영상은 원곡을 ‘승리를 위하여, 룩셈부르크(트랜스픽션, 크라잉넛)’로 적는다.[* 연세대 응원단 아카라카TV 룩셈부르크: https://www.youtube.com/watch?v=GixNp0r9PU4] 2023 응원대제전에서는 첫 곡을 맡았고, 공식 영상으로 확인되는 마지막 무대는 2025 CARDINAL이다.",
+    "lyrics": {
+      "lines": [
+        "오오오오오 오오오오오",
+        "그대와 함께 가리라",
+        "",
+        "오오오오오 오오오오오",
+        "서강을 위하여",
+        "오오오오오 오오오오오",
+        "그대와 함께 가리라",
+        "",
+        "우리 모두 손에 손을 잡고",
+        "승리의 노랠 부르자",
+        "우리는 넘어져도 한 번 더 일어서서",
+        "끝까지 싸워 가리라 오오",
+        "",
+        "오오오오오 오오오오오",
+        "서강을 위하여",
+        "오오오오오 오오오오오",
+        "그대와 함께 가리라",
+        "",
+        "그대들의 함성이 울려",
+        "승리의 깃발을 꽂자",
+        "우리는 넘어져도 한 번 더 일어서서",
+        "끝까지 싸워 가리라 오오",
+        "",
+        "오오오오오 오오오오오",
+        "그대와 함께 가리라",
+        "",
+        "(오레 오레) (X4)",
+        "(청년 서강!) (X4)",
+        "",
+        "오오오오오 오오오오오",
+        "서강을 위하여",
+        "오오오오오 오오오오오",
+        "그대와 함께 가리라",
+        "",
+        "오오오오오 오오오오오",
+        "그대와 함께 가리라"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "since 2021 · 창단 10주년 신곡"
+      },
+      {
+        "label": "원곡",
+        "value": "트랜스픽션 〈승리를 위하여〉 (2006) 개사"
+      },
+      {
+        "label": "제작 참여",
+        "value": "벤치위레오 이준행 · 동문 이지호"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=KSJMQD9eLag",
+        "videoId": "KSJMQD9eLag",
+        "title": "[서강대학교 응원단 트라이파시] 2025 CARDINAL 9월 축제 본판 무대 | 서강을 위하여",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=WRzGLwq19Po",
+        "videoId": "WRzGLwq19Po",
+        "title": "[서강대학교 온라인 응원제전] 2021 TROS : 서강을 위하여",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=FI7imDiwyCM",
+        "videoId": "FI7imDiwyCM",
+        "title": "[2023 서강대학교 응원단] TROS | 01. 서강을 위하여",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "transfixion-seungnireul-wihayeo"
+      }
+    ],
+    "revision": 5,
+    "createdAt": "2026-12-07T02:37:26.000Z",
+    "updatedAt": "2026-12-09T04:13:19.000Z",
+    "descriptionStatus": "draft"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-tros",
+    "organizationId": "sogang-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "TROS",
+    "aliases": [
+      "T.R.O.S.",
+      "트로스",
+      "The Revolution Of Sogang"
+    ],
+    "symbolicLines": [
+      "울려라 서강을",
+      "퍼져라 서강에"
+    ],
+    "descriptionText": "‘The Revolution Of Sogang’의 머리글자를 딴 트라이파시의 대표 리딩곡이다. 2015년 2월 신입생 OR 대동제에서 리딩곡과 앵콜로 처음 공연됐고, 응원단 공식 SoundCloud가 같은 해 3월 〈서강의 함성〉과 함께 ‘2015 신곡’으로 음원을 올렸다.[* 트라이파시 SoundCloud T.R.O.S.: https://soundcloud.com/sgu-tripathy/t-r-o-s]\n\n봄에 열리는 응원대제전의 이름도 TROS다. 곡은 지금도 OR·응원대제전·5월과 9월 축제에서 빠지지 않고, 단독공연 앵콜로도 쓰인다.[* 2026 Odyssey 5월 축제 TROS: https://www.youtube.com/watch?v=3LCwXweAWTE]\n\n응원단이 원곡을 밝힌 적은 없지만, 가사를 맞춰 보면 트랜스픽션이 2008년 앨범 《Revolution》에 실은 〈Radio〉를 개사한 곡이다. 후렴의 ‘울려라 Radio Radio Radio’를 ‘울려라 서강을 서강을 서강을’로 바꾸고, ‘Revolution 세상을 뒤엎어버릴’, ‘이젠 나의 곁으로 다가오는 새로운’, ‘어제와 다른 날을 바래요’ 같은 원곡 가사 줄은 거의 그대로 따른다.[* 트랜스픽션 〈Radio (Original Ver.)〉 가사 영상: https://www.youtube.com/watch?v=uP12eRXd5EE]",
+    "lyrics": {
+      "lines": [
+        "기억해요 그날을 생각해요 시간을",
+        "변화의 바람 모든 게 뒤바뀌어질 이름 서강을",
+        "",
+        "이젠 나의 곁으로 (예~ 예~ 예~ 예~)",
+        "다가오는 새로운 (예~ 예~ 예~ 예~)",
+        "상상할 수 없는 변화의 바람 그날은 지금",
+        "",
+        "울려라 서강을 서강을 서강을",
+        "Revolution 세상을 뒤엎어버릴",
+        "퍼져라 서강에 서강에 서강에",
+        "Revolution 이 세상에",
+        "",
+        "이젠 그대 곁으로 (예~ 예~ 예~ 예~)",
+        "밀려오는 새로운 (예~ 예~ 예~ 예~)",
+        "그대 눈을 감고 함께 느껴요 기적의 소릴",
+        "",
+        "울려라 서강을 서강을 서강을",
+        "Revolution 세상을 뒤엎어버릴",
+        "퍼져라 서강에 서강에 서강에",
+        "Revolution 이 세상에",
+        "",
+        "이제 우리 함께 느껴요 (어깨동무!)",
+        "어제와 다른 나를 바라요",
+        "(청년 서강!) (X2)",
+        "(함성 발사!)",
+        "",
+        "울려라 서강을 서강을 서강을",
+        "Revolution 세상을 뒤엎어버릴",
+        "퍼져라 서강에 서강에 서강에",
+        "Revolution 이 서강에",
+        "",
+        "Someday For Love"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "since 2015 · 공식 SoundCloud ‘2015 신곡’"
+      },
+      {
+        "label": "원곡",
+        "value": "트랜스픽션 〈Radio〉 (2008) 개사"
+      },
+      {
+        "label": "종류",
+        "value": "리딩곡"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=SYiAgHzXNhs",
+        "videoId": "SYiAgHzXNhs",
+        "title": "[서강대학교 응원단 트라이파시] 2026 서강대학교 교외 OR 대동제 - 03. TROS",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=3LCwXweAWTE",
+        "videoId": "3LCwXweAWTE",
+        "title": "[서강대학교 응원단 트라이파시] 2026 Odyssey 5월 축제 본판 무대 | TROS",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=iB4Ek_9-gNI",
+        "videoId": "iB4Ek_9-gNI",
+        "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 02. TROS",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "transfixion-radio"
+      }
+    ],
+    "revision": 5,
+    "createdAt": "2026-12-07T02:37:26.000Z",
+    "updatedAt": "2026-12-09T14:00:35.000Z",
+    "descriptionStatus": "draft"
+  }
+}

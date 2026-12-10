@@ -47,12 +47,16 @@
 .rivalry-hero__camp { --camp-color: #ef1459; --camp-deep: #500019; position: absolute; top: 22%; right: 0; width: 44%; text-align: center; }
 .rivalry-hero__camp.is-yonsei { --camp-color: #1889ef; --camp-deep: #001d48; left: 0; right: auto; }
 .rivalry-hero__camp[data-active="true"] { z-index: 2; }
-.rivalry-hero__crest { --crest-rim: #ffffff99; position: relative; width: 100%; aspect-ratio: 1; transform: rotateX(var(--tilt-x)) rotateY(var(--tilt-y)); transition: transform .35s ease-out; }
+.rivalry-hero__pick { display: block; width: 100%; padding: 0; border: 0; border-radius: 24px; color: inherit; background: none; font: inherit; cursor: pointer; }
+.rivalry-hero__pick[aria-pressed="true"] { cursor: default; }
+.rivalry-hero__pick:focus-visible { outline: 2px solid #fff; outline-offset: 6px; }
+.rivalry-hero__camp[data-active="false"] .rivalry-hero__pick:hover .rivalry-hero__crest > img { opacity: .9; transform: scale(1.04); }
+.rivalry-hero__crest { display: block; --crest-rim: #ffffff99; position: relative; width: 100%; aspect-ratio: 1; transform: rotateX(var(--tilt-x)) rotateY(var(--tilt-y)); transition: transform .35s ease-out; }
 /* Shadows follow the PNG's alpha contour: no enclosing disc or frame. */
-.rivalry-hero__crest > img { position: absolute; inset: 0; display: block; width: 92%; height: 92%; margin: auto; object-fit: contain; filter: drop-shadow(1px 0 0 var(--crest-rim)) drop-shadow(-1px 0 0 var(--crest-rim)) drop-shadow(0 1px 0 var(--crest-rim)) drop-shadow(0 -1px 0 var(--crest-rim)) drop-shadow(0 0 12px var(--camp-color)) drop-shadow(0 0 32px color-mix(in srgb, var(--camp-color) 55%, transparent)) drop-shadow(0 15px 12px #0009); }
+.rivalry-hero__crest > img { position: absolute; inset: 0; display: block; width: 92%; height: 92%; margin: auto; object-fit: contain; transition: transform .25s ease, opacity .25s ease; filter: drop-shadow(1px 0 0 var(--crest-rim)) drop-shadow(-1px 0 0 var(--crest-rim)) drop-shadow(0 1px 0 var(--crest-rim)) drop-shadow(0 -1px 0 var(--crest-rim)) drop-shadow(0 0 12px var(--camp-color)) drop-shadow(0 0 32px color-mix(in srgb, var(--camp-color) 55%, transparent)) drop-shadow(0 15px 12px #0009); }
 .rivalry-hero__camp.is-korea .rivalry-hero__crest > img { width: 100%; height: 100%; }
 /* School-colored filters stay fixed while only the camp's position/scale changes. */
-.rivalry-hero__camp > p { margin-top: 24px; color: #f4f7fb; font-size: 19px; font-weight: 750; letter-spacing: -.035em; }
+.rivalry-hero__name { display: block; margin-top: 24px; color: #f4f7fb; font-size: 19px; font-weight: 750; letter-spacing: -.035em; }
 .rivalry-hero__versus { position: absolute; z-index: 3; top: 43%; left: 50%; color: #f4f7fb; font-size: 27px; font-weight: 850; font-style: italic; letter-spacing: -.07em; transform: translate(-50%, -50%); text-shadow: 0 2px 20px #000; }
 .rivalry-hero__closing { display: flex; align-items: center; justify-content: center; gap: 18px; min-height: 64px; color: #9ba8bc; font-size: 13px; font-weight: 550; }
 .rivalry-hero__closing a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #d7dfeb; }
@@ -78,7 +82,7 @@
   .rivalry-hero__primary svg { width: 20px; height: 20px; }
   .rivalry-hero__stage { aspect-ratio: 1.25; }
   .rivalry-hero__camp { top: 16%; }
-  .rivalry-hero__camp > p { margin-top: 28px; font-size: clamp(20px, calc(var(--hero-scene-width) * .014), 28px); }
+  .rivalry-hero__name { margin-top: 28px; font-size: clamp(20px, calc(var(--hero-scene-width) * .014), 28px); }
   .rivalry-hero__versus { font-size: clamp(28px, calc(var(--hero-scene-width) * .023), 48px); }
   .rivalry-hero__closing { grid-row: 5; font-size: 15px; }
 }
@@ -90,7 +94,7 @@
   .rivalry-hero__statement { font-size: 25px; }
   .rivalry-hero__stage { height: 370px; }
   .rivalry-hero__camp { top: 19%; }
-  .rivalry-hero__camp > p { font-size: 16px; }
+  .rivalry-hero__name { font-size: 16px; }
   .rivalry-hero__versus { font-size: 24px; }
 }
 @media (max-width: 760px) {
@@ -105,7 +109,7 @@
   .rivalry-hero__actions > a:not(.rivalry-hero__primary) { font-size: 13px; }
   .rivalry-hero__stage { width: min(100%, 370px); height: 245px; margin: 10px auto 0; }
   .rivalry-hero__camp { top: 8%; }
-  .rivalry-hero__camp > p { margin-top: 15px; font-size: 16px; }
+  .rivalry-hero__name { margin-top: 15px; font-size: 16px; }
   .rivalry-hero__versus { top: 40%; font-size: 23px; }
   .rivalry-hero__closing { min-height: 56px; font-size: 13px; gap: 12px; }
 }
@@ -116,7 +120,7 @@
   .rivalry-hero__statement { font-size: 23px; }
   .rivalry-hero__actions { gap: 3px; margin-top: 20px; }
   .rivalry-hero__stage { height: 235px; margin-top: 18px; }
-  .rivalry-hero__camp > p { font-size: 16px; }
+  .rivalry-hero__name { font-size: 16px; }
   .rivalry-hero__versus { font-size: 21px; }
 }
 @media (prefers-reduced-motion: reduce) {

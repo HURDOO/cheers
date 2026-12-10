@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-geudaeege",
+  "checkedAt": "2026-12-10",
+  "basis": "research/deep/sogang-university-inventory-2026-12.md",
+  "year": 2015,
+  "yearLabel": "2015 확인",
+  "tags": [
+    "마지막 떼창",
+    "동문 신해철"
+  ],
+  "rows": [
+    {
+      "label": "서강과의 인연",
+      "value": "신해철이 서강대 재학 중이던 1988년 대학가요제 대상곡",
+      "verdict": "reported",
+      "sources": [
+        "nocut",
+        "imbc"
+      ]
+    },
+    {
+      "label": "처음 확인",
+      "value": "2015 OR 공식 영상의 ‘액션곡’ 표기",
+      "verdict": "verified",
+      "sources": [
+        "yt"
+      ]
+    },
+    {
+      "label": "부르는 때",
+      "value": "OR · 응원대제전 TROS · 축제의 마지막 곡",
+      "verdict": "verified",
+      "sources": [
+        "tros2025",
+        "card2026"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "트라이파시 겨울 단독공연의 이름도 ‘그대에게’ (2016~)",
+      "verdict": "verified",
+      "sources": [
+        "yt"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "imbc",
+      "kind": "news",
+      "label": "iMBC — 1988 대학가요제 대상 무한궤도 ‘그대에게’",
+      "url": "https://enews.imbc.com/News/RetrieveNewsInfo/107983"
+    },
+    {
+      "id": "nocut",
+      "kind": "news",
+      "label": "노컷뉴스 — 신해철 서강대 재학 시절 대학가요제 대상",
+      "url": "https://nocutnews.co.kr/news/4109714"
+    },
+    {
+      "id": "yt",
+      "kind": "cheer-squad",
+      "label": "트라이파시 공식 유튜브",
+      "url": "https://www.youtube.com/@TRIPATHY"
+    },
+    {
+      "id": "tros2025",
+      "kind": "cheer-squad",
+      "label": "2025 응원대제전 TROS 11. 그대에게",
+      "url": "https://www.youtube.com/watch?v=ogoWFvtOXsg"
+    },
+    {
+      "id": "card2026",
+      "kind": "cheer-squad",
+      "label": "2026 CARDINAL 그대에게",
+      "url": "https://www.youtube.com/watch?v=hXjmQmXYe98"
+    }
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "그대에게",
+    "artist": "무한궤도",
+    "meta": "1988 · 록 · 신해철(서강대 동문) 작사·작곡",
+    "note": "신해철이 서강대 재학 중이던 1988년 MBC 대학가요제 대상곡",
+    "verdict": "reported",
+    "sources": [
+      "imbc",
+      "nocut"
+    ]
+  }
+}

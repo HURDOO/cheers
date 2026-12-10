@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "songId": "samsung-lions-honyeon-ilche",
+  "checkedAt": "2026-12-05",
+  "basis": "research/deep/batches/2026-08-08-samsung-b.json",
+  "year": 2022,
+  "tags": [
+    "팀 응원가",
+    "플래시 응원"
+  ],
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "7회말 시작 전 · 통천과 휴대폰 플래시",
+      "verdict": "verified",
+      "sources": [
+        "lionsTv"
+      ]
+    },
+    {
+      "label": "만든 사람",
+      "value": "작사·작곡·보컬 김상헌 (2022 캐치프레이즈로 만든 구단 창작곡)",
+      "verdict": "verified",
+      "sources": [
+        "bugs"
+      ]
+    },
+    {
+      "label": "지금도",
+      "value": "2026 시즌 현장 사용",
+      "verdict": "verified",
+      "sources": [
+        "field2026"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2023년부터 후렴 구호가 ‘혼연일체’에서 ‘최강삼성’으로 바뀜",
+      "verdict": "verified",
+      "sources": [
+        "ver2023"
+      ]
+    },
+    {
+      "text": "성균관대 ‘민족의 외침’이 삼성 허가를 받아 이 곡으로 만든 2차 창작",
+      "verdict": "verified",
+      "sources": [
+        "skku"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lionsTv",
+      "kind": "club",
+      "label": "라이온즈TV — 혼연일체 응원가 배우기",
+      "url": "https://www.youtube.com/watch?v=4Z3U9bQpG8Q"
+    },
+    {
+      "id": "bugs",
+      "kind": "music",
+      "label": "벅스 — 삼성 라이온즈 ‘혼연일체’ 음원",
+      "url": "https://music.bugs.co.kr/album/4074250"
+    },
+    {
+      "id": "ver2023",
+      "kind": "music",
+      "label": "혼연일체 (2023 ver.) 음원",
+      "url": "https://www.youtube.com/watch?v=-7wONUphx74"
+    },
+    {
+      "id": "field2026",
+      "kind": "fan",
+      "label": "2026.03.29 대구 현장 풀영상",
+      "url": "https://www.youtube.com/watch?v=1-sZuKlOC0c"
+    },
+    {
+      "id": "skku",
+      "kind": "cheer-squad",
+      "label": "성균관대 ‘민족의 외침’ 공식 음원 고정 댓글",
+      "url": "https://www.youtube.com/watch?v=mBLcPDR2rOY"
+    }
+  ]
+}
