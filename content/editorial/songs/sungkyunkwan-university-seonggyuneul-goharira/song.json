@@ -29,7 +29,8 @@
         "민족을 빛내리라",
         "외쳐라 온 세상이",
         "우릴 부른다",
-        "×2"
+        "",
+        "[X2]"
       ],
       "collapsedPreviewLineCount": 2
     },
@@ -73,9 +74,9 @@
         "targetId": "the-crack-korea-oh-korea"
       }
     ],
-    "revision": 7,
+    "revision": 8,
     "createdAt": "2026-09-02T10:18:38.120Z",
-    "updatedAt": "2026-12-10T10:02:13.781Z",
+    "updatedAt": "2026-12-10T10:12:11.976Z",
     "descriptionStatus": "draft"
   }
 }

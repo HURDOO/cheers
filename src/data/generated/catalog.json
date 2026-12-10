@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "releaseId": "20261210T100236560Z-ef77b4c558",
-  "generatedAt": "2026-12-10T10:02:36.560Z",
+  "releaseId": "20261210T101212306Z-87b4fa3c87",
+  "generatedAt": "2026-12-10T10:12:12.306Z",
   "organizations": [
     {
       "id": "doosan-bears",
@@ -4297,7 +4297,8 @@
           "홀라홀라 SKK",
           "킹고 킹고 에스카라 킹고",
           "홀라홀라 SKK",
-          "×2",
+          "",
+          "[X2]",
           "",
           "킹고인의 함성 발사!",
           "킹! 고!"
@@ -4339,8 +4340,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 6,
-      "contentHash": "5aefe4bbb7e7c4d91abfc8413b7b196f0c0294b624476d893abdcaf4e3149a10"
+      "sourceRevision": 7,
+      "contentHash": "5dc3968f868ba7734b71240535899bcf6f08e860f100ecf004cfbb2ed9e9f824"
     },
     {
       "id": "sungkyunkwan-university-minjogui-oechim",
@@ -4582,7 +4583,8 @@
           "민족을 빛내리라",
           "외쳐라 온 세상이",
           "우릴 부른다",
-          "×2"
+          "",
+          "[X2]"
         ],
         "collapsedPreviewLineCount": 2
       },
@@ -4626,8 +4628,8 @@
           "targetId": "the-crack-korea-oh-korea"
         }
       ],
-      "sourceRevision": 7,
-      "contentHash": "927bc76f406918378bce5604d1a7a1ca14ede9931cfc9b0498e2a15747f58b0f"
+      "sourceRevision": 8,
+      "contentHash": "dc86e2ba40ceb34dc192797fa8f2ff1d3486d6b1bbccf3caa9116393101fd858"
     },
     {
       "id": "sungkyunkwan-university-seonggyunga",
@@ -4649,7 +4651,8 @@
           "굳건히 지킨 성균관",
           "600년 역사 위에",
           "한평생을 고하노라",
-          "×2",
+          "",
+          "[X2]",
           "",
           "오 오오오오 오오 (X8)"
         ],
@@ -4690,8 +4693,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 6,
-      "contentHash": "19e086a0683675ff3e540052ab8d7c28a857f169274ef1a994efbf2b2f2f6a64"
+      "sourceRevision": 7,
+      "contentHash": "07d2028e4e3d6719715145a2c60df16993ea1858519b7aa8380b84dbf4dd8926"
     },
     {
       "id": "sungkyunkwan-university-seungnireul-wihayeo",
@@ -4866,7 +4869,8 @@
           "앞으로 힘차게 나가자",
           "우리의 함성 가슴에 안고",
           "민족의 횃불을 밝히자",
-          "×2",
+          "",
+          "[X2]",
           "",
           "우리의 함성 가슴에 안고",
           "민족의 횃불을 밝히자"
@@ -4908,8 +4912,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 6,
-      "contentHash": "8e2e80946164d0a9ff3783aecbf8bae8bdcb988e141f6802e47f7cc93ae2fb7c"
+      "sourceRevision": 7,
+      "contentHash": "c5b8e1a154b8713f624431323234c76cf10d0b942713e28b61ba0ae268a11f56"
     },
     {
       "id": "yonsei-university-badasae",
