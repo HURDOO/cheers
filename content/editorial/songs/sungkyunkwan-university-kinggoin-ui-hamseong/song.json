@@ -28,8 +28,7 @@
         "홀라홀라 SKK",
         "킹고 킹고 에스카라 킹고",
         "홀라홀라 SKK",
-        "",
-        "(X2)",
+        "×2",
         "",
         "킹고인의 함성 발사!",
         "킹! 고!"
@@ -71,9 +70,9 @@
       }
     ],
     "relationships": [],
-    "revision": 5,
+    "revision": 6,
     "createdAt": "2026-09-02T10:18:38.081Z",
-    "updatedAt": "2026-12-05T16:17:37.797Z",
+    "updatedAt": "2026-12-10T10:02:13.773Z",
     "descriptionStatus": "draft"
   }
 }

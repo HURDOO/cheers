@@ -52,6 +52,10 @@ export function loadShareSongs(root) {
     else if (original) originText = `원곡 ${original.title} — ${original.artist}`;
 
     const excerpt = plainExcerpt(song.descriptionText, 90);
+    // 원곡 연결도 소개 글도 없는 곡(학교 창작곡 등)은 팀 이름과 대표 가사로 설명을 채웁니다.
+    const fallback = !originText && !excerpt
+      ? [`${team?.name ?? ""} 응원가.`, lines.length ? `“${lines.join(" ")}”` : ""].filter(Boolean).join(" ")
+      : "";
     return {
       id: song.id,
       title: song.title,
@@ -61,7 +65,7 @@ export function loadShareSongs(root) {
       lines,
       originText,
       pageTitle: `${song.title} · ${team?.name ?? ""} 응원가`,
-      description: [originText && `${originText}.`, excerpt].filter(Boolean).join(" "),
+      description: [originText && `${originText}.`, excerpt, fallback].filter(Boolean).join(" "),
     };
   });
 }
