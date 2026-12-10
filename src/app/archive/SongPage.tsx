@@ -1,10 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Check, ExternalLink, Mic, Share2 } from "lucide-react";
+import { Check, ExternalLink, Mic, PersonStanding, Share2 } from "lucide-react";
+import type { SongMode } from "../App";
 import { InlineNotes } from "../components/InlineNotes";
 import { getCheerSong, getOriginalSong } from "../../data/catalog";
 import type { CheerSong, OriginalSong } from "../../data/types";
 import { LyricCard, openSongLink, songStyle, type Navigate } from "./LyricCard";
 import { SingAlong } from "./SingAlong";
+import { getSongMoves } from "./moves";
+import { MovesPractice } from "./moves/MovesPractice";
+import { MovesSection } from "./moves/MovesSection";
 import { VideoPlayer } from "./VideoPlayer";
 import {
   ORDERED_SONGS,
@@ -154,11 +158,11 @@ function Facts({ song }: { song: CheerSong }) {
   );
 }
 
-export function SongPage({ song, navigate, singing, onSing }: {
+export function SongPage({ song, navigate, mode, onMode }: {
   song: CheerSong;
   navigate: Navigate;
-  singing: boolean;
-  onSing: (singing: boolean) => void;
+  mode: SongMode;
+  onMode: (mode: SongMode) => void;
 }) {
   const original = getOriginalSong(song.originalSongId)!;
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -172,8 +176,10 @@ export function SongPage({ song, navigate, singing, onSing }: {
     .slice(0, 3);
   const heroLines = [song.symbolicLine1, song.symbolicLine2].filter(Boolean);
   const hasLyrics = song.lyrics.some((line) => line.trim());
-  const openSing = () => onSing(true);
-  const closeSing = useCallback(() => onSing(false), [onSing]);
+  const moves = getSongMoves(song.id);
+  const openSing = () => onMode("sing");
+  const openMoves = () => onMode("moves");
+  const closeOverlay = useCallback(() => onMode(null), [onMode]);
 
   useEffect(() => {
     titleRef.current?.focus({ preventScroll: true });
@@ -181,7 +187,8 @@ export function SongPage({ song, navigate, singing, onSing }: {
 
   return (
     <article className="song" style={songStyle(song, heroLines)}>
-      {singing && hasLyrics && <SingAlong song={song} onClose={closeSing} />}
+      {mode === "sing" && hasLyrics && <SingAlong song={song} onClose={closeOverlay} />}
+      {mode === "moves" && moves && <MovesPractice song={song} moves={moves} onClose={closeOverlay} />}
       <header className="song__hero">
         <div className="song__heading">
           <p className="song__meta">
@@ -194,6 +201,11 @@ export function SongPage({ song, navigate, singing, onSing }: {
             {hasLyrics && (
               <button type="button" className="sing-button" onClick={openSing}>
                 <Mic size={16} /> 따라 부르기
+              </button>
+            )}
+            {moves && (
+              <button type="button" className="sing-button" onClick={openMoves}>
+                <PersonStanding size={16} /> 동작 배우기
               </button>
             )}
             <ShareButton song={song} />
@@ -214,6 +226,7 @@ export function SongPage({ song, navigate, singing, onSing }: {
 
         <div className="song__main">
           {hasLyrics && <Lyrics song={song} onSing={openSing} />}
+          {moves && <MovesSection song={song} moves={moves} onPractice={openMoves} />}
           <Facts song={song} />
           <section className="story" aria-labelledby="story-title">
             <h2 id="story-title" className="section-label">이야기</h2>

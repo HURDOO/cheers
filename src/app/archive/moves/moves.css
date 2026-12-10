@@ -1,0 +1,645 @@
+/* ── 응원 동작 캐릭터 ──────────────────────────────────────────────────────── */
+
+.figure {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.figure line,
+.figure path {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.figure circle,
+.figure ellipse {
+  fill: currentColor;
+  stroke: none;
+}
+
+.figure__edge {
+  color: rgba(36, 22, 30, 0.5);
+}
+
+.figure__jersey {
+  color: #fff;
+}
+
+.figure__skin {
+  color: #ffdcc4;
+}
+
+.figure__pants {
+  color: #3a3f5c;
+}
+
+.figure__shoe,
+.figure__shine {
+  color: #fff;
+}
+
+.figure__hair {
+  color: #4b332b;
+}
+
+path.figure__hair {
+  fill: currentColor;
+  stroke: none;
+}
+
+.figure__eye {
+  color: #2a2030;
+}
+
+.figure__cheek {
+  color: rgba(255, 112, 138, 0.55);
+}
+
+ellipse.figure__mouth {
+  color: #a8324a;
+}
+
+path.figure__mouth {
+  color: #2a2030;
+}
+
+.figure__shadow {
+  color: rgba(0, 0, 0, 0.24);
+}
+
+/* ── 곡 페이지: 응원 동작 카드 ─────────────────────────────────────────────── */
+
+/* 가로로 넘기는 카드 목록이 본문 그리드를 넓히지 않게 합니다. */
+.moves-intro {
+  min-width: 0;
+}
+
+.moves-intro__lead {
+  margin: -8px 0 20px;
+  color: var(--text-2);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.moves-intro__cards {
+  display: grid;
+  grid-auto-columns: minmax(220px, 78%);
+  grid-auto-flow: column;
+  gap: 12px;
+  margin: 0 calc(var(--gutter) * -1);
+  padding: 0 var(--gutter) 6px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 var(--gutter);
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.moves-intro__cards::-webkit-scrollbar {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .moves-intro__cards {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+}
+
+.move-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+  scroll-snap-align: start;
+}
+
+.move-card__stage {
+  position: relative;
+  aspect-ratio: 1 / 0.92;
+  padding: 14px 8px 6px;
+  background:
+    radial-gradient(120% 70% at 50% 100%, rgba(255, 255, 255, 0.16), transparent 60%),
+    linear-gradient(160deg, var(--c1), var(--c2));
+}
+
+.move-card__text {
+  display: grid;
+  gap: 6px;
+  padding: 14px 16px 18px;
+}
+
+.move-card__text strong {
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.move-card__text q {
+  color: var(--text-2);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.move-card__text p {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.moves-intro__basis {
+  margin: 16px 0 0;
+  color: var(--text-3);
+  font-size: 13px;
+}
+
+/* ── 동작 배우기 ──────────────────────────────────────────────────────────── */
+
+.practice {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(160deg, var(--c1), var(--c2));
+  color: #fff;
+  animation: fade-up 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.practice::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.38));
+  pointer-events: none;
+}
+
+.practice button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.practice button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.practice__bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: max(10px, env(safe-area-inset-top)) var(--gutter) 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.practice__heading {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.practice__heading strong {
+  overflow: hidden;
+  font-size: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.practice__heading span {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.practice__tools {
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+}
+
+.practice__tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff !important;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.practice__tools button[aria-pressed="true"] {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.practice__tools .practice__close {
+  padding: 0;
+}
+
+.practice__body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.practice__media {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.practice__video {
+  position: relative;
+  flex-shrink: 0;
+  aspect-ratio: 16 / 9;
+  max-height: 34dvh;
+  min-height: 200px;
+  background: #000;
+}
+
+.practice__player,
+.practice__player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.practice__loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.practice__video--beat {
+  display: grid;
+  place-items: center;
+  padding: 16px var(--gutter);
+  background: rgba(0, 0, 0, 0.28);
+}
+
+.practice__video--beat p {
+  display: grid;
+  gap: 6px;
+  max-width: 420px;
+  margin: 0;
+  text-align: center;
+}
+
+.practice__video--beat strong {
+  font-size: 16px;
+}
+
+.practice__video--beat span {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.practice__hint {
+  margin: 0;
+  padding: 8px var(--gutter);
+  background: rgba(0, 0, 0, 0.35);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.practice__lines {
+  display: none;
+}
+
+.practice__stage {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  padding: 8px var(--gutter) max(12px, env(safe-area-inset-bottom));
+}
+
+.practice__figure {
+  position: relative;
+  flex: 1;
+  min-height: 150px;
+  border-radius: 20px;
+  background: radial-gradient(110% 70% at 50% 100%, rgba(255, 255, 255, 0.14), transparent 62%);
+}
+
+.practice__figure .figure {
+  position: absolute;
+  inset: 4px 0 0;
+  height: calc(100% - 4px);
+}
+
+.practice__start {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: #151311 !important;
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transform: translate(-50%, -50%);
+}
+
+.practice__cue {
+  display: flex;
+  gap: 8px;
+  min-height: 66px;
+}
+
+.practice__now,
+.practice__next {
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.practice__now {
+  display: grid;
+  flex: 1;
+  align-content: center;
+  gap: 2px;
+  min-width: 0;
+  padding: 8px 12px;
+}
+
+.practice__now span,
+.practice__next span {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.practice__now strong {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.practice__now p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 12px;
+  line-height: 1.45;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.practice__next {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 4px;
+  width: 38%;
+  max-width: 200px;
+  padding: 4px 10px 4px 4px;
+}
+
+.practice__next > div:last-child {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.practice__next strong {
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.practice__next-figure {
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+}
+
+.practice__beats {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.practice__beats span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  transition: transform 0.08s, background-color 0.08s;
+}
+
+.practice__beats .is-past {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.practice__beats .is-on {
+  background: #fff;
+  transform: scale(1.5);
+}
+
+.practice__lyric {
+  display: grid;
+  gap: 2px;
+  text-align: center;
+}
+
+.practice__lyric p {
+  margin: 0;
+  font-size: clamp(20px, 5.6vw, 30px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.practice__lyric span {
+  overflow: hidden;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.practice__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.practice__controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 44px;
+  min-width: 44px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff !important;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.practice__controls .practice__play {
+  width: 54px;
+  height: 54px;
+  background: #fff;
+  color: #151311 !important;
+}
+
+.practice__controls .practice__chip {
+  padding: 0 14px;
+}
+
+.practice__controls .practice__chip[aria-pressed="true"] {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.practice__basis {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-height: 720px) and (max-width: 959px) {
+  .practice__basis,
+  .practice__now p {
+    display: none;
+  }
+}
+
+@media (min-width: 960px) {
+  .practice__body {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(400px, 0.95fr);
+    gap: 28px;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 24px var(--gutter);
+  }
+
+  .practice__media {
+    gap: 16px;
+  }
+
+  .practice__video {
+    max-height: none;
+    overflow: hidden;
+    border-radius: 18px;
+  }
+
+  .practice__hint {
+    border-radius: 12px;
+  }
+
+  .practice__lines {
+    display: grid;
+    flex: 1;
+    align-content: start;
+    gap: 2px;
+    min-height: 0;
+    margin: 0;
+    padding: 0 4px 0 0;
+    overflow-y: auto;
+    list-style: none;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+  }
+
+  .practice__lines button {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.72) !important;
+    text-align: left;
+  }
+
+  .practice__lines button:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .practice__lines button[aria-current="true"] {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff !important;
+  }
+
+  .practice__line-text {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .practice__line-move {
+    flex-shrink: 0;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .practice__stage {
+    gap: 14px;
+    padding: 0;
+  }
+
+  .practice__now p {
+    font-size: 13px;
+  }
+
+  .practice__lyric p {
+    font-size: 30px;
+  }
+}

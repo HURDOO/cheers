@@ -9,7 +9,13 @@ import "./archive/archive.css";
 const SITE_TITLE = "응원가 아카이브";
 const EVENT_URL = "/events/korea-yonsei-games-2026/";
 
-type Route = { songId: string | null; filter: TeamFilter; query: string; sing: boolean };
+export type SongMode = "sing" | "moves" | null;
+
+type Route = { songId: string | null; filter: TeamFilter; query: string; mode: SongMode };
+
+function readMode(value: string | null): SongMode {
+  return value === "sing" || value === "moves" ? value : null;
+}
 
 const SONG_PATH = /^\/songs\/([^/]+)\/?$/u;
 
@@ -25,12 +31,12 @@ function readRoute(): Route {
     songId: songId && getCheerSong(songId) ? songId : null,
     filter: validFilter ? team : "all",
     query: params.get("q") ?? "",
-    sing: params.get("mode") === "sing",
+    mode: readMode(params.get("mode")),
   };
 }
 
-function routeUrl({ songId, filter, query, sing }: Route) {
-  if (songId) return `${songHref(songId)}${sing ? "?mode=sing" : ""}`;
+function routeUrl({ songId, filter, query, mode }: Route) {
+  if (songId) return `${songHref(songId)}${mode ? `?mode=${mode}` : ""}`;
   const params = new URLSearchParams();
   if (filter !== "all") params.set("team", filter);
   if (query) params.set("q", query);
@@ -98,7 +104,7 @@ export default function App() {
         window.history.go(-depth);
         return;
       }
-      const next = { ...current, songId: null, sing: false };
+      const next = { ...current, songId: null, mode: null };
       window.history.pushState(null, "", routeUrl(next));
       setRoute(next);
       window.scrollTo({ top: 0 });
@@ -106,19 +112,20 @@ export default function App() {
     }
 
     if (!current.songId) homeScroll.current = window.scrollY;
-    const next = { ...current, songId, sing: false };
+    const next = { ...current, songId, mode: null };
     window.history.pushState({ songDepth: current.songId ? (depth > 0 ? depth + 1 : 0) : 1 }, "", routeUrl(next));
     setRoute(next);
     window.scrollTo({ top: 0 });
   }, []);
 
-  // 따라 부르기는 기록을 하나 쌓아 두고, 휴대폰 뒤로 가기로도 닫히게 합니다.
-  const setSing = useCallback((sing: boolean) => {
+  // 따라 부르기·동작 배우기는 기록을 하나 쌓아 두고, 휴대폰 뒤로 가기로도 닫히게 합니다.
+  const setMode = useCallback((mode: SongMode) => {
     const current = routeRef.current;
-    if (!current.songId || current.sing === sing) return;
-    const next = { ...current, sing };
-    if (sing) window.history.pushState({ ...window.history.state, sing: true }, "", routeUrl(next));
-    else if (window.history.state?.sing) {
+    if (!current.songId || current.mode === mode) return;
+    const next = { ...current, mode };
+    if (mode && current.mode && window.history.state?.overlay) window.history.replaceState(window.history.state, "", routeUrl(next));
+    else if (mode) window.history.pushState({ ...window.history.state, overlay: true }, "", routeUrl(next));
+    else if (window.history.state?.overlay) {
       window.history.back();
       return;
     } else window.history.replaceState(window.history.state, "", routeUrl(next));
@@ -190,7 +197,7 @@ export default function App() {
 
       <main>
         {song ? (
-          <SongPage song={song} navigate={navigate} singing={route.sing} onSing={setSing} />
+          <SongPage song={song} navigate={navigate} mode={route.mode} onMode={setMode} />
         ) : (
           <HomePage
             filter={route.filter}
