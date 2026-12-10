@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-seogangui-yaksok",
+  "checkedAt": "2026-12-07",
+  "basis": "research/deep/sogang-university-originals-review.md",
+  "year": 2024,
+  "tags": [
+    "2024 신곡",
+    "개사곡"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "승리의 약속",
+    "artist": "유정석",
+    "meta": "2004 · 파워레인저 다이노썬더 한국판 OP",
+    "note": "작사 신동식 · 작·편곡 박정식",
+    "verdict": "verified",
+    "sources": [
+      "new2024",
+      "bugs",
+      "composer"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2024년 10월 16일 신곡 영상",
+      "verdict": "verified",
+      "sources": [
+        "new2024"
+      ]
+    },
+    {
+      "label": "만든 사람",
+      "value": "제작·기획 트라이파시 제14대 기획단 · 보컬 이주혁 · 음원 총괄 박희민",
+      "verdict": "verified",
+      "sources": [
+        "new2024"
+      ]
+    },
+    {
+      "label": "부르는 때",
+      "value": "OR · 응원대제전 · CARDINAL",
+      "verdict": "verified",
+      "sources": [
+        "card2026",
+        "tros2025"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "원곡 작곡가는 이 곡이 SK 와이번스 김성현 등장음악으로도 쓰였다고 밝혔다",
+      "verdict": "reported",
+      "sources": [
+        "composer"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "new2024",
+      "kind": "cheer-squad",
+      "label": "서강의 약속 2024 공식 신곡 영상",
+      "url": "https://www.youtube.com/watch?v=K614z64mkas"
+    },
+    {
+      "id": "bugs",
+      "kind": "music",
+      "label": "Bugs — 유정석 〈승리의 약속〉",
+      "url": "https://music.bugs.co.kr/track/80109220"
+    },
+    {
+      "id": "composer",
+      "kind": "music",
+      "label": "작곡가 채널 질풍천사TV 영상 설명",
+      "url": "https://www.youtube.com/watch?v=C8XwkvqLkEM"
+    },
+    {
+      "id": "card2026",
+      "kind": "cheer-squad",
+      "label": "2026 CARDINAL 서강의 약속",
+      "url": "https://www.youtube.com/watch?v=m-GlKZKvFvY"
+    },
+    {
+      "id": "tros2025",
+      "kind": "cheer-squad",
+      "label": "2025 응원대제전 TROS 07. 서강의 약속",
+      "url": "https://www.youtube.com/watch?v=VfmmLwI6JSQ"
+    }
+  ]
+}

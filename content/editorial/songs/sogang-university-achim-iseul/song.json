@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-achim-iseul",
+    "organizationId": "sogang-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "아침이슬",
+    "aliases": [],
+    "symbolicLines": [
+      "나 이제 가노라",
+      "서강을 위하여"
+    ],
+    "descriptionText": "김민기가 작사·작곡해 1971년 양희은의 첫 독집 음반으로 처음 알려진 노래다.[* 한국민족문화대백과사전 아침이슬: https://encykorea.aks.ac.kr/Article/E0072209] 금지곡 시절을 거쳐 대학가와 광장에서 함께 부르는 노래로 자리 잡았다.\n\n트라이파시는 학교 이름을 내건 응원가가 생기기 전부터 이 곡을 썼고, 2015년 신입생 OR 공식 영상에서는 ‘리딩곡’으로 표기했다.[* 2015 OR 리딩곡 아침이슬: https://www.youtube.com/watch?v=V0bpHBDpn5Y] 2018년 새내기 응원교육 영상의 첫 곡이었으며, 공식 채널에서 마지막으로 확인되는 무대는 2019 응원대제전 TROS다.",
+    "lyrics": {
+      "lines": [
+        "(박수! 박수!)",
+        "",
+        "긴 밤 지새우고 풀잎마다 맺힌 (위 위 아래!)",
+        "진주보다 더 고운 아침이슬처럼 (위 위 아래!)",
+        "내 맘에 설움이 알알이 맺힐 때 (청! 년! 서! 강!)",
+        "아침동산에 올라 작은 미소를 배운다 (청! 년! 서! 강!)",
+        "",
+        "태양은 묘지 위에 붉게 떠오르고 (오른쪽! 왼쪽!)",
+        "한낮에 찌는 더위는 나의 시련일지라 (오른쪽! 왼쪽!)",
+        "나 이제 가노라 서강을 위하여 (청! 년! 서! 강! 후!)",
+        "서러움 모두 버리고 나 이제 가노라 (청! 년! 서! 강! 후!)",
+        "",
+        "(박수! 박수!)",
+        "",
+        "태양은 묘지 위에 붉게 떠오르고 (오른쪽! 왼쪽!)",
+        "한낮에 찌는 더위는 나의 시련일지라 (오른쪽! 왼쪽!)",
+        "나 이제 가노라 서강을 위하여 (청! 년! 서! 강! 후!)",
+        "서러움 모두 버리고 나 이제 가노라 (청! 년! 서! 강! 후!)",
+        "",
+        "(기타 솔로 · 어깨동무! 오른쪽! 왼쪽!)",
+        "",
+        "나 이제 가노라 서강을 위하여",
+        "서러움 모두 버리고 나 이제 가노라",
+        "나 이제 가노라"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "원곡",
+        "value": "김민기 작사·작곡 · 1971"
+      },
+      {
+        "label": "서강에서 쓴 때",
+        "value": "2014 OT ~ 2019 TROS"
+      },
+      {
+        "label": "종류",
+        "value": "리딩곡"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=MJfNGwjglmo",
+        "videoId": "MJfNGwjglmo",
+        "title": "[2019 서강대학교 응원단] 응원제전 TROS 04. 아침이슬 (4K)",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=aoaXJzPcMl0",
+        "videoId": "aoaXJzPcMl0",
+        "title": "[2018 서강대학교 응원단 트라이파시] 새내기맞이 응원교육영상 - 01. 아침이슬",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=V0bpHBDpn5Y",
+        "videoId": "V0bpHBDpn5Y",
+        "title": "2015 OR 서강대학교 응원단 리딩곡 아침이슬",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "kim-min-gi-achim-iseul"
+      }
+    ],
+    "revision": 3,
+    "createdAt": "2026-12-07T02:47:54.000Z",
+    "updatedAt": "2026-12-09T04:07:40.000Z",
+    "descriptionStatus": "draft"
+  }
+}

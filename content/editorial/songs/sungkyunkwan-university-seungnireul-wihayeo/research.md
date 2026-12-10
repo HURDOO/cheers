@@ -17,3 +17,9 @@
 - Rhapsody of Fire 공식 곡 페이지: https://www.rhapsodyoffire.com/emerald-sword/
 - BEARS TV 2015 현장 영상: https://www.youtube.com/watch?v=qveDS_8Cyl0
 - 2024 응원법 가이드 Chapter 7: https://www.youtube.com/watch?v=YqQcu4Zsly8
+
+## 가사 출처 확인
+
+편집본에 성대판 가사가 이미 등록돼 있다. 2025 ESKARA 공식 공연은 1절을 0:10, 2절을 1:33에 표시한다. 해당 절과 현장 반복을 대조할 때는 성대 공식 음원과 응원법 가이드 7장을 사용한다.
+
+[공식 음원](https://www.youtube.com/watch?v=D-oPBXaGvrU) · [1절 0:10](https://www.youtube.com/watch?v=7bNQH9PZmZA&t=10s) · [2절 1:33](https://www.youtube.com/watch?v=7bNQH9PZmZA&t=93s) · [응원법 가이드 7장](https://www.youtube.com/watch?v=YqQcu4Zsly8)

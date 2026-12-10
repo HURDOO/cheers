@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-seongdaereul-joahae",
+  "checkedAt": "2026-08-09",
+  "basis": "research/deep/batches/2026-08-08-sungkyunkwan-university-c.json",
+  "year": 2005,
+  "tags": [
+    "입문 추천",
+    "떼창"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "그대 없이는 못살아",
+    "artist": "패티김",
+    "meta": "길옥윤 작사·작곡",
+    "note": "응원단 공식 설명란의 가사 “성대 없이는 못살아~ 나 혼자서는 못살아~”가 원곡 후렴의 ‘그대’를 ‘성대’로 바꾼 것",
+    "sources": [
+      "ot2014",
+      "ann2015",
+      "bugs"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "입학식·OT 신입생 환영곡 · 축제에서 다 같이 반복하는 후렴",
+      "verdict": "verified",
+      "sources": [
+        "entrance2016",
+        "entrance2021",
+        "festival2026"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2005년 (응원단 공식 영상 표기)",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "eskara2025"
+      ]
+    },
+    {
+      "label": "동작 배우기",
+      "value": "공식 응원법 가이드 6장 (2024)",
+      "verdict": "verified",
+      "sources": [
+        "guide"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2016 현장 입학식과 2021 온라인 입학식에서 모두 부른 환영곡",
+      "verdict": "verified",
+      "sources": [
+        "entrance2016",
+        "entrance2021"
+      ]
+    },
+    {
+      "text": "온라인에 남은 가장 이른 공식 영상은 2014년 OT — 곡은 그보다 9년 앞선 2005년",
+      "verdict": "verified",
+      "sources": [
+        "ot2014",
+        "eskara2025"
+      ]
+    },
+    {
+      "text": "같은 원곡을 KIA·LG도 응원가로 씀 — 야구장 기록은 2008년부터라 성대 공식 표기(2005)보다 늦음",
+      "verdict": "community",
+      "sources": [
+        "cafe2008"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=CqETueNW-7w"
+    },
+    {
+      "id": "ann2015",
+      "kind": "cheer-squad",
+      "label": "2015 건학기념제 공식 영상 (설명란 가사)",
+      "url": "https://www.youtube.com/watch?v=n2X_UYcvIqI"
+    },
+    {
+      "id": "bugs",
+      "kind": "music",
+      "label": "벅스 — 패티김 ‘그대 없이는 못살아’",
+      "url": "https://music.bugs.co.kr/track/11005392"
+    },
+    {
+      "id": "festival2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=tPpLaNLJE78"
+    },
+    {
+      "id": "eskara2025",
+      "kind": "cheer-squad",
+      "label": "2025 ESKARA 공식 영상",
+      "url": "https://www.youtube.com/watch?v=2ujyKh9yosA"
+    },
+    {
+      "id": "guide",
+      "kind": "cheer-squad",
+      "label": "응원법 가이드 6장: 성대를 좋아해",
+      "url": "https://www.youtube.com/watch?v=1c6WNlHev-4"
+    },
+    {
+      "id": "entrance2016",
+      "kind": "cheer-squad",
+      "label": "2016 입학식 공식 영상",
+      "url": "https://www.youtube.com/watch?v=xp3-a--Pxcg"
+    },
+    {
+      "id": "entrance2021",
+      "kind": "cheer-squad",
+      "label": "2021 입학식 공식 영상",
+      "url": "https://www.youtube.com/watch?v=wYbFGJB58DI"
+    },
+    {
+      "id": "ot2014",
+      "kind": "cheer-squad",
+      "label": "2014 수시 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=_zNkQiz7bes"
+    },
+    {
+      "id": "cafe2008",
+      "kind": "comment",
+      "label": "LG 팬 카페 글 (2008-05-24) — ‘올해 KIA·LG가 같이 썼다’",
+      "url": "https://m.cafe.daum.net/lg/3DZ/89479"
+    }
+  ]
+}

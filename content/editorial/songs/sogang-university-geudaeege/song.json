@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-geudaeege",
+    "organizationId": "sogang-university",
+    "discoveredBy": "user",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "그대에게",
+    "aliases": [],
+    "symbolicLines": [
+      "그대를 (서강을!)",
+      "포기할 순 없어요"
+    ],
+    "descriptionText": "서강대 철학과에 다니던 신해철이 무한궤도의 보컬로 1988년 MBC 대학가요제에서 대상을 받은 곡이다.[* iMBC 1988 대학가요제 대상: https://enews.imbc.com/News/RetrieveNewsInfo/107983][* 노컷뉴스: https://nocutnews.co.kr/news/4109714] 여러 대학이 함께 부르는 응원곡이지만, 서강대에서는 동문의 노래라는 의미가 더해진다.\n\n트라이파시는 2015년 OR 영상에서 이 곡을 ‘액션곡’으로 표기했고, 이후 OR·응원대제전 TROS·축제의 마지막 떼창 곡으로 거의 빠짐없이 불러 왔다.[* 2025 응원대제전 TROS 11. 그대에게: https://www.youtube.com/watch?v=ogoWFvtOXsg] 2016년부터 열어 온 겨울 단독공연의 이름도 ‘그대에게’다.",
+    "lyrics": {
+      "lines": [
+        "(사랑과! 정열을!) (그대에게!)",
+        "",
+        "숨 가쁘게 살아가는 순간 속에도",
+        "우린 서로 이렇게 아쉬워하는 걸",
+        "아직 내게 남아있는 많은 날들을",
+        "그대와 둘이서 나누고 싶어요",
+        "",
+        "내가 사랑한 그 모든 것을 다 잃는다 해도",
+        "그대를 (서강을!) 포기할 순 없어요",
+        "",
+        "이 세상 어느 곳에서도 (청! 년! 서! 강!)",
+        "나는 그대 숨결을 느낄 수 있어요 (청! 년! 서! 강!)",
+        "내 삶이 끝나는 날까지 (청! 년! 서! 강!)",
+        "나는 언제나 그대 곁에 있겠어요 (청! 년! 서! 강!)",
+        "",
+        "(기타 간주)",
+        "",
+        "내가 사랑한 그 모든 것을 다 잃는다 해도",
+        "그대를 (서강을!) 포기할 순 없어요",
+        "",
+        "이 세상 어느 곳에서도 (청! 년! 서! 강!)",
+        "나는 그대 숨결을 느낄 수 있어요 (청! 년! 서! 강!)",
+        "내 삶이 끝나는 날까지 (청! 년! 서! 강!)",
+        "나는 언제나 그대 곁에 있겠어요 (청! 년! 서! 강!)",
+        "(X2)",
+        "",
+        "라라라 (어깨동무! 오른쪽! 왼쪽!)"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "원곡",
+        "value": "무한궤도 〈그대에게〉 (1988)"
+      },
+      {
+        "label": "서강과의 인연",
+        "value": "신해철 · 서강대 재학 중 대학가요제 대상"
+      },
+      {
+        "label": "부르는 때",
+        "value": "OR·TROS·축제 마지막 떼창"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=hXjmQmXYe98",
+        "videoId": "hXjmQmXYe98",
+        "title": "[서강대학교 응원단 트라이파시] 2026 CARDINAL 9월 축제 본판 무대 | 그대에게",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=ogoWFvtOXsg",
+        "videoId": "ogoWFvtOXsg",
+        "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 11. 그대에게",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "muhan-gwedo-geudaeege"
+      }
+    ],
+    "revision": 3,
+    "createdAt": "2026-12-07T02:42:27.000Z",
+    "updatedAt": "2026-12-09T04:07:40.000Z",
+    "descriptionStatus": "draft"
+  }
+}

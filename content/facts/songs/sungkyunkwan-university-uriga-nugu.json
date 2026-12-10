@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-uriga-nugu",
+  "checkedAt": "2026-08-09",
+  "basis": "research/deep/batches/2026-08-08-sungkyunkwan-university-c.json",
+  "year": 2024,
+  "tags": [
+    "구호",
+    "피날레"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "commissioned",
+    "title": "자작곡",
+    "artist": "킹고응원단",
+    "note": "외부 원곡 없이 새로 만든 곡 (공식 음원 크레딧)",
+    "sources": [
+      "audio2024",
+      "alumni"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "제목 질문에 다 같이 답하는 구호곡 · 2026 문행대동제 마지막 곡",
+      "verdict": "verified",
+      "sources": [
+        "guide",
+        "playlist2026"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2024년 (응원단 공식 음원)",
+      "verdict": "verified",
+      "sources": [
+        "audio2024",
+        "ot2026"
+      ]
+    },
+    {
+      "label": "만든 사람",
+      "value": "작사·작곡 조지훈·윤소영 (공식 음원 크레딧)",
+      "verdict": "verified",
+      "sources": [
+        "audio2024"
+      ]
+    },
+    {
+      "label": "동작 배우기",
+      "value": "공식 응원법 가이드 9장 (2024)",
+      "verdict": "verified",
+      "sources": [
+        "guide"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2024 ESKARA에서 1부와 2부에 한 번씩, 하루 두 번 공연된 신곡",
+      "verdict": "verified",
+      "sources": [
+        "eskara2024a",
+        "eskara2024b"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "audio2024",
+      "kind": "cheer-squad",
+      "label": "공식 음원 (2024)",
+      "url": "https://www.youtube.com/watch?v=GkQMfq4qsLE"
+    },
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=RF6lacWQ8XU"
+    },
+    {
+      "id": "guide",
+      "kind": "cheer-squad",
+      "label": "응원법 가이드 9장: 우리가 누구",
+      "url": "https://www.youtube.com/watch?v=Ye4fgabsJ5s"
+    },
+    {
+      "id": "playlist2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 응원가 플레이리스트",
+      "url": "https://www.youtube.com/watch?v=5TuN6DY8fdQ"
+    },
+    {
+      "id": "eskara2024a",
+      "kind": "cheer-squad",
+      "label": "2024 ESKARA 1부 공식 영상",
+      "url": "https://www.youtube.com/watch?v=uUXkGxHKmu4"
+    },
+    {
+      "id": "eskara2024b",
+      "kind": "cheer-squad",
+      "label": "2024 ESKARA 2부 공식 영상",
+      "url": "https://www.youtube.com/watch?v=0BF3yC6hu2o"
+    },
+    {
+      "id": "alumni",
+      "kind": "alumni",
+      "label": "총동창회 킹고응원단 인터뷰",
+      "url": "https://alumni.skku.edu/alumni/circular/interview.do?article.offset=30&articleLimit=10&articleNo=59367&mode=view"
+    }
+  ]
+}

@@ -15,3 +15,13 @@
 - 2024 응원법 가이드 Chapter 6: https://www.youtube.com/watch?v=1c6WNlHev-4
 - 성균웹진 2026 응원 OT: https://www.skku.edu/skkuzine/section/coverStory.do?articleNo=135895&mode=list&pager.offset=40&pagerLimit=10
 - 2026 문행대동제 플레이리스트: https://www.youtube.com/watch?v=5TuN6DY8fdQ
+
+## 가사 출처 확인
+
+2025 ESKARA 공식 공연은 1절 0:16, 2절 1:22를 표시한다. 2014 수시 OT 영상 설명에서 성대판 후렴 일부를 확인할 수 있다. 현장 반복과 동작을 확인하려면 응원법 가이드 6장을 함께 본다.
+
+[1절 0:16](https://www.youtube.com/watch?v=2ujyKh9yosA&t=16s) · [2절 1:22](https://www.youtube.com/watch?v=2ujyKh9yosA&t=82s) · [2014 수시 OT 설명](https://www.youtube.com/watch?v=_zNkQiz7bes) · [응원법 가이드 6장](https://www.youtube.com/watch?v=1c6WNlHev-4)
+
+## 가사 입력 기준
+
+2026 문행대동제 킹고응원단 공식 플레이리스트 음원(5TuN6DY8fdQ, Track 06)을 대조해 전체 가사를 등록했다.

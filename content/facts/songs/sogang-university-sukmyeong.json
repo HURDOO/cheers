@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-sukmyeong",
+  "checkedAt": "2026-12-07",
+  "basis": "research/deep/sogang-university-retired-songs.md",
+  "year": 2015,
+  "yearLabel": "2015 확인",
+  "tags": [
+    "예전 응원가",
+    "액션곡"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "숙명(宿命)",
+    "artist": "김상민",
+    "meta": "2003 · MBC 드라마 〈다모〉 OST",
+    "note": "응원단 공식 표기는 없고, 응원 영상 제목과 다른 대학 응원단 표기로 알려짐",
+    "verdict": "community",
+    "sources": [
+      "genie",
+      "fan"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 확인",
+      "value": "2015 OR 실내 응원교육 ‘액션곡’ 표기",
+      "verdict": "verified",
+      "sources": [
+        "or2015"
+      ]
+    },
+    {
+      "label": "마지막 확인",
+      "value": "2024 교외 OR 대동제 (2025·2026 OR에는 없음)",
+      "verdict": "verified",
+      "sources": [
+        "or2024"
+      ]
+    },
+    {
+      "label": "부르던 때",
+      "value": "신입생 OR · 응원대제전 TROS · 축제",
+      "verdict": "verified",
+      "sources": [
+        "tros2021",
+        "or2024"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "숙명여대·동국대·인천대 등 여러 대학 응원단도 액션곡으로 부르는 공통곡",
+      "verdict": "reported",
+      "sources": [
+        "fan"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "or2015",
+      "kind": "cheer-squad",
+      "label": "2015 OR 액션곡 숙명",
+      "url": "https://www.youtube.com/watch?v=_RLI9xexcJ8"
+    },
+    {
+      "id": "tros2021",
+      "kind": "cheer-squad",
+      "label": "2021 온라인 TROS 숙명",
+      "url": "https://www.youtube.com/watch?v=9W_8E6bFoR8"
+    },
+    {
+      "id": "or2024",
+      "kind": "cheer-squad",
+      "label": "2024 교외 OR 02. 숙명",
+      "url": "https://www.youtube.com/watch?v=4mJop7zwY70"
+    },
+    {
+      "id": "genie",
+      "kind": "music",
+      "label": "지니 — 다모 OST (숙명 수록)",
+      "url": "https://www.genie.co.kr/detail/albumInfo?axnm=34711732"
+    },
+    {
+      "id": "fan",
+      "kind": "fan",
+      "label": "‘숙명 - 김상민 ㅣ 다모 ost ㅣ 서강대학교 응원단’ 영상",
+      "url": "https://www.youtube.com/watch?v=zzDhVNnT3xg"
+    }
+  ]
+}

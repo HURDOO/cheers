@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-chanran",
+  "checkedAt": "2026-08-09",
+  "basis": "content/editorial/songs/sungkyunkwan-university-chanran/research.md",
+  "year": 2026,
+  "tags": [
+    "2026 신곡"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "unknown",
+    "title": "원곡 미확인",
+    "note": "2026년 신곡 · 작사·작곡·편곡 크레딧이 아직 공개되지 않음",
+    "sources": [
+      "video2026"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "2026 문행대동제(5월)에서 처음 공연",
+      "verdict": "verified",
+      "sources": [
+        "video2026",
+        "playlist2026"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2026년 신곡 (응원단 공식 영상 표기)",
+      "verdict": "verified",
+      "sources": [
+        "video2026"
+      ]
+    },
+    {
+      "label": "공식 소개",
+      "value": "“성균인의 청춘을 노래하는 새로운 응원가”",
+      "verdict": "verified",
+      "sources": [
+        "playlist2026"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "킹고응원단은 2025년 인터뷰에서 2026년 음악부 신설과 신곡 제작 계획을 밝힘",
+      "verdict": "verified",
+      "sources": [
+        "alumni"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "video2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 ‘찬란’ 공식 영상",
+      "url": "https://www.youtube.com/watch?v=FGSLLhPxB30"
+    },
+    {
+      "id": "playlist2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 응원가 플레이리스트",
+      "url": "https://www.youtube.com/watch?v=5TuN6DY8fdQ"
+    },
+    {
+      "id": "alumni",
+      "kind": "alumni",
+      "label": "총동창회 킹고응원단 인터뷰",
+      "url": "https://alumni.skku.edu/alumni/circular/interview.do?article.offset=30&articleLimit=10&articleNo=59367&mode=view"
+    }
+  ]
+}

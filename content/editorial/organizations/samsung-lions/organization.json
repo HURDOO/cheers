@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "organization": {
+    "id": "samsung-lions",
+    "name": "삼성 라이온즈",
+    "abbreviation": "SSL",
+    "type": "baseball",
+    "region": "대구",
+    "colors": {
+      "primary": "#074CA1",
+      "secondary": "#0A2A5C"
+    },
+    "revision": 1,
+    "createdAt": "2026-12-04T17:57:19.840Z",
+    "updatedAt": "2026-12-04T17:57:19.840Z"
+  }
+}

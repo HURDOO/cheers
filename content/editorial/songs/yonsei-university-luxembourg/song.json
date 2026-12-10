@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "yonsei-university-luxembourg",
+    "organizationId": "yonsei-university",
+    "discoveredBy": "user",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "룩셈부르크",
+    "aliases": [
+      "Luxembourg"
+    ],
+    "symbolicLines": [
+      "룩 룩 룩셈부르크",
+      "아 아 아리헨티나"
+    ],
+    "descriptionText": "연세대 응원단이 크라잉넛 〈룩셈부르크〉(2006)의 도입 구호와 트랜스픽션 〈승리를 위하여〉(2006 독일 월드컵 응원가)의 후렴을 이어 붙인 어깨동무 메들리다. 응원단 공식 영상은 원곡을 ‘승리를 위하여, 룩셈부르크 / 저작자: 트랜스픽션, 크라잉넛’으로 적는다.[* 연세대 응원단 아카라카TV 룩셈부르크: https://www.youtube.com/watch?v=GixNp0r9PU4]\n\n‘룩 룩 룩셈부르크 / 아 아 아리헨티나’ 구호와 ‘Let's go victory together / 세상의 중심 위에 서는 그 날까지’를 두 번 돈 뒤, 〈승리를 위하여〉 후렴과 ‘오레 오레’로 넘어간다. 같은 후렴을 서강대 〈서강을 위하여〉도 쓴다.\n\n2018년 5월 아카라카에서 〈친구야〉·〈GO 연세〉와 이어 불린 기록이 있고, 2024 아카라카 1부와 2026 신입생 응원 OT 어깨동무곡 모음, 2026 아카라카 첫 무대에서도 확인된다.[* 2018 아카라카 친구야·고연세·룩셈부르크 (팬 촬영): https://www.youtube.com/watch?v=RG88whjXy-U][* 2024 아카라카 1부 파란·해야·룩셈부르크·바다새: https://www.youtube.com/watch?v=AvLfWU8RXHk][* 2026 신입생 응원 OT 어깨동무곡 모음 (팬 촬영): https://www.youtube.com/watch?v=BwHi-vUYhWg]",
+    "descriptionStatus": "draft",
+    "lyrics": {
+      "lines": [
+        "룩 룩 룩셈부르크",
+        "아 아 아리헨티나",
+        "(X4)",
+        "",
+        "Let's go victory together",
+        "Let's go victory together",
+        "세상의 중심 위에 서는 그 날까지",
+        "",
+        "룩 룩 룩셈부르크",
+        "아 아 아리헨티나",
+        "(X4)",
+        "",
+        "Let's go victory together",
+        "Let's go victory together",
+        "세상의 중심 위에 서는 그 날까지",
+        "",
+        "오오 오오오오 오오오오",
+        "오오 승리를 위하여",
+        "오오 오오오오 오오오오",
+        "오오 그대와 함께 하리라",
+        "",
+        "오레 오레",
+        "오레 오레",
+        "(X2)",
+        "",
+        "오오 오오오오 오오오오",
+        "오오 승리를 위하여",
+        "오오 오오오오 오오오오",
+        "오오 그대와 함께 하리",
+        "",
+        "오오 오오오오 오오오오",
+        "오오 승리를 위하여",
+        "그대와 함께 하리라"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "since 2018 확인 · 아카라카 공연 기록"
+      },
+      {
+        "label": "원곡",
+        "value": "트랜스픽션 〈승리를 위하여〉 + 크라잉넛 〈룩셈부르크〉 메들리"
+      },
+      {
+        "label": "부르는 때",
+        "value": "아카라카 · 신입생 응원 OT 어깨동무곡"
+      }
+    ],
+    "videos": [],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "transfixion-seungnireul-wihayeo"
+      },
+      {
+        "type": "secondary-original-song",
+        "targetId": "crying-nut-luxembourg"
+      }
+    ],
+    "revision": 1,
+    "createdAt": "2026-12-09T04:16:33.293Z",
+    "updatedAt": "2026-12-09T04:16:33.293Z"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-gyeolui",
+  "checkedAt": "2026-08-09",
+  "basis": "content/editorial/songs/sungkyunkwan-university-gyeolui/research.md",
+  "year": 2024,
+  "tags": [],
+  "origin": {
+    "verdict": "verified",
+    "kind": "unknown",
+    "title": "원곡 미확인",
+    "note": "공식 자료와 팬 영상 댓글에서 원곡 단서를 찾지 못함 (2026년 12월)",
+    "sources": [
+      "audio"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "2024 대동제(명륜·율전)",
+      "verdict": "verified",
+      "sources": [
+        "myeongnyun2024",
+        "yuljeon2024"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2024년 (공식 음원 제목 표기)",
+      "verdict": "reported",
+      "sources": [
+        "audio"
+      ]
+    },
+    {
+      "label": "동작 배우기",
+      "value": "공식 응원법 가이드 1장 (2024)",
+      "verdict": "verified",
+      "sources": [
+        "guide"
+      ]
+    }
+  ],
+  "notes": [],
+  "sources": [
+    {
+      "id": "audio",
+      "kind": "cheer-squad",
+      "label": "공식 음원 ‘결의 (2024)’",
+      "url": "https://www.youtube.com/watch?v=CH_zRglbRMM"
+    },
+    {
+      "id": "guide",
+      "kind": "cheer-squad",
+      "label": "응원법 가이드 1장: 결의",
+      "url": "https://www.youtube.com/watch?v=Q8Zz0QJijNk"
+    },
+    {
+      "id": "myeongnyun2024",
+      "kind": "cheer-squad",
+      "label": "2024 명륜 대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=a1sV98sCe3o"
+    },
+    {
+      "id": "yuljeon2024",
+      "kind": "cheer-squad",
+      "label": "2024 율전 대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=9JtGxmSDc5M"
+    }
+  ]
+}

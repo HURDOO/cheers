@@ -14,3 +14,13 @@
 - 공모전 당선곡 공개: https://www.youtube.com/watch?v=cNdJ-HEz5i8
 - 성균가 공식 음원·크레딧: https://www.youtube.com/watch?v=s-ANfw8H5sE
 - 2024 응원법 가이드 Chapter 3: https://www.youtube.com/watch?v=8wJGhCE2g6I
+
+## 가사 출처 확인
+
+2024년 곡별 공식 음원 설명에 공동 작사가와 작곡자가 나온다. 응원법 가이드 3장과 ESKARA 1부 공연을 가창·현장 비교 자료로 확보했다.
+
+[공식 음원·작사 크레딧](https://www.youtube.com/watch?v=s-ANfw8H5sE) · [응원법 가이드 3장](https://www.youtube.com/watch?v=8wJGhCE2g6I) · [2024 ESKARA 공식 공연](https://www.youtube.com/watch?v=IeHHPafRV3Q)
+
+## 가사 입력 기준
+
+킹고응원단 공식 음원·가사 영상(s-ANfw8H5sE)의 화면 가사와 음원을 대조해 전체 가사를 등록했다.

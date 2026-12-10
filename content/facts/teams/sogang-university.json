@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "teamId": "sogang-university",
+  "title": "서강대 응원가",
+  "lead": "응원단 트라이파시가 OR·응원대제전 TROS·축제에서 부르는 응원가",
+  "checkedAt": "2026-12-07",
+  "slogan": {
+    "lines": [
+      "그대 서강의 자랑이듯,",
+      "서강 그대의 자랑이어라"
+    ],
+    "label": "서강대 슬로건",
+    "note": "Be as Proud of Sogang as Sogang is Proud of You",
+    "verdict": "reported",
+    "sources": [
+      "sgwiki"
+    ]
+  },
+  "rows": [
+    {
+      "label": "응원단",
+      "value": "트라이파시(TRIPATHY) · 2010년 6월 창단",
+      "verdict": "verified",
+      "sources": [
+        "gadget"
+      ]
+    },
+    {
+      "label": "부르는 자리",
+      "value": "신입생 교외 OR · 봄 응원대제전 TROS · 5월 대동제 · 9월 CARDINAL · 겨울 단독공연 ‘그대에게’",
+      "verdict": "verified",
+      "sources": [
+        "or2026",
+        "tros2025",
+        "card2026"
+      ]
+    },
+    {
+      "label": "공식 채널",
+      "value": "유튜브 @TRIPATHY · SoundCloud sgu-tripathy",
+      "verdict": "verified",
+      "sources": [
+        "yt",
+        "sc"
+      ]
+    },
+    {
+      "label": "응원단 서명",
+      "value": "the reason we stand, TRIPATHY (2016 가을축제 무대 제목에도 쓰임)",
+      "verdict": "verified",
+      "sources": [
+        "yt"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "정기 스포츠 교류전이 없어, 응원대제전 TROS는 선수 대신 모든 서강인을 응원하는 무대로 소개된다",
+      "verdict": "reported",
+      "sources": [
+        "gadget"
+      ]
+    },
+    {
+      "text": "마지막 곡은 해마다 〈그대에게〉 떼창 — 서강대 재학생 신해철이 1988 대학가요제 대상을 받은 곡",
+      "verdict": "verified",
+      "sources": [
+        "tros2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gadget",
+      "kind": "school",
+      "label": "서강가젯 2022 트라이파시 인터뷰",
+      "url": "https://pr.sogang.ac.kr/front/boardview.do?bbsConfigFK=263&pkid=887235"
+    },
+    {
+      "id": "yt",
+      "kind": "cheer-squad",
+      "label": "트라이파시 공식 유튜브",
+      "url": "https://www.youtube.com/@TRIPATHY"
+    },
+    {
+      "id": "sc",
+      "kind": "cheer-squad",
+      "label": "트라이파시 공식 SoundCloud",
+      "url": "https://soundcloud.com/sgu-tripathy/sets/q8hibqsteelk"
+    },
+    {
+      "id": "or2026",
+      "kind": "cheer-squad",
+      "label": "2026 교외 OR 대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=HkKk0ETy7Ns"
+    },
+    {
+      "id": "tros2025",
+      "kind": "cheer-squad",
+      "label": "2025 응원대제전 TROS 11. 그대에게",
+      "url": "https://www.youtube.com/watch?v=ogoWFvtOXsg"
+    },
+    {
+      "id": "card2026",
+      "kind": "cheer-squad",
+      "label": "2026 CARDINAL 9월 축제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=OY43t9b16iA"
+    },
+    {
+      "id": "sgwiki",
+      "kind": "wiki",
+      "label": "Wikipedia — Sogang University (슬로건)",
+      "url": "https://en.wikipedia.org/wiki/Sogang_University"
+    }
+  ],
+  "order": {
+    "label": "새내기 추천 순서",
+    "basis": "2026 교외 OR 대동제 공연 순서 (서강을 위하여는 2025 CARDINAL 기준, 그대에게는 마지막 떼창이라 끝에 둠)",
+    "songIds": [
+      "sogang-university-igot-seogange",
+      "sogang-university-tros",
+      "sogang-university-seogangui-hamseong",
+      "sogang-university-seogangui-bam",
+      "sogang-university-seogangui-yaksok",
+      "sogang-university-seogangeul-wihayeo",
+      "sogang-university-geudaeege"
+    ]
+  },
+  "retired": {
+    "label": "예전 응원가",
+    "basis": "공식 채널 기록 · 아침이슬은 2019 TROS, 숙명은 2024 교외 OR이 마지막 확인",
+    "songIds": [
+      "sogang-university-achim-iseul",
+      "sogang-university-sukmyeong"
+    ]
+  }
+}

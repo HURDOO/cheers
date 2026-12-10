@@ -16,3 +16,13 @@
 - 민족의 외침 공식 음원·2차 창작 안내: https://www.youtube.com/watch?v=mBLcPDR2rOY
 - 2024 응원법 가이드 Chapter 2: https://www.youtube.com/watch?v=-2ScQzGg5Zg
 - 2024 ESKARA 공식 영상: https://www.youtube.com/watch?v=2NLAbd2Y6Bo
+
+## 가사 출처 확인
+
+2024년 곡별 공식 음원과 응원법 가이드 2장이 성대판 가사 확인의 기준이다. 공식 음원 설명과 고정 댓글은 삼성판 사용 허가와 원곡명을 밝힌다. 삼성 발매 음원의 가사는 성대판과 비교할 때 참고할 수 있다.
+
+[성대 공식 음원](https://www.youtube.com/watch?v=mBLcPDR2rOY) · [응원법 가이드 2장](https://www.youtube.com/watch?v=-2ScQzGg5Zg) · [2024 ESKARA 2부](https://www.youtube.com/watch?v=2NLAbd2Y6Bo)
+
+## 가사 입력 기준
+
+킹고응원단 공식 음원 영상(mBLcPDR2rOY)을 대조해 전체 가사를 등록했다.

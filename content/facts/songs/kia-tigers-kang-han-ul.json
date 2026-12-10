@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "songId": "kia-tigers-kang-han-ul",
+  "checkedAt": "2026-12-05",
+  "basis": "나무위키 KIA 타이거즈/응원가/선수 (2026-12-05 확인)",
+  "year": 2014,
+  "tags": [
+    "선수 응원가",
+    "지금은 안 부름"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "Korea Oh Korea (코리아 오 코리아)",
+    "artist": "The Crack (더 크랙)",
+    "meta": "2010 월드컵 응원가",
+    "note": "나무위키 선수 응원가 문서와 팬 영상이 원곡으로 표기",
+    "verdict": "reported",
+    "sources": [
+      "namu",
+      "fan2015"
+    ]
+  },
+  "rows": [
+    {
+      "label": "선수",
+      "value": "강한울 · KIA 내야수 시절 (2014~2016)",
+      "verdict": "reported",
+      "sources": [
+        "namu",
+        "fan2014"
+      ]
+    },
+    {
+      "label": "부르는 때",
+      "value": "강한울 타석",
+      "verdict": "reported",
+      "sources": [
+        "fan2015"
+      ]
+    },
+    {
+      "label": "지금은",
+      "value": "2016년 겨울 삼성으로 이적하며 KIA에서는 더 부르지 않음",
+      "verdict": "reported",
+      "sources": [
+        "namu"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "성균관대 ‘성균을 고하리라’ 공식 음원에 “강한울 오~ 강한울~” 댓글이 여러 번 달림 — 같은 선율이라는 반응",
+      "verdict": "community",
+      "sources": [
+        "skku"
+      ]
+    },
+    {
+      "text": "2014년 첫 버전은 원곡에 가까운 가사였다가 바뀌었다는 댓글이 있음",
+      "verdict": "community",
+      "sources": [
+        "fan2014"
+      ]
+    },
+    {
+      "text": "KIA 응원가(2014)가 성균관대 ‘성균을 고하리라’(2021)보다 7년 먼저",
+      "verdict": "reported",
+      "sources": [
+        "fan2014",
+        "skku"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "namu",
+      "kind": "wiki",
+      "label": "나무위키 — KIA 타이거즈/응원가/선수 (이적 선수: 강한울)",
+      "url": "https://namu.wiki/w/KIA%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88/%EC%9D%91%EC%9B%90%EA%B0%80/%EC%84%A0%EC%88%98"
+    },
+    {
+      "id": "fan2015",
+      "kind": "fan",
+      "label": "KIA 강한울 응원가(코리아 오 코리아) — 팬 채널",
+      "url": "https://www.youtube.com/watch?v=ulkPeIaJrdM"
+    },
+    {
+      "id": "fan2014",
+      "kind": "fan",
+      "label": "기아 강한울 응원가(2014) — 팬 채널",
+      "url": "https://www.youtube.com/watch?v=sOaUkOa2YrE"
+    },
+    {
+      "id": "skku",
+      "kind": "cheer-squad",
+      "label": "성균관대 ‘성균을 고하리라’ 공식 음원 · 댓글",
+      "url": "https://www.youtube.com/watch?v=dpiiCwHXOLE"
+    }
+  ]
+}

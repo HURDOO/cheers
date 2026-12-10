@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "songId": "lg-twins-lg-eopsineun-motsara",
+  "checkedAt": "2026-12-05",
+  "basis": "research/deep/batches/2026-08-08-lg-b.json",
+  "tags": [
+    "팀 응원가"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "그대 없이는 못살아",
+    "artist": "패티김",
+    "meta": "길옥윤 작사·작곡",
+    "verdict": "verified",
+    "sources": [
+      "bugs"
+    ]
+  },
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "짧게 팀 이름을 반복하는 구호곡",
+      "verdict": "reported",
+      "sources": [
+        "field2019"
+      ]
+    },
+    {
+      "label": "지금도",
+      "value": "2026 구단 공식 응원가 모음집 수록",
+      "verdict": "verified",
+      "sources": [
+        "official2026"
+      ]
+    },
+    {
+      "label": "처음 기록",
+      "value": "2008년 — 팬 카페에 ‘올해 KIA·LG가 같이 쓰기 시작했다’는 글",
+      "verdict": "community",
+      "sources": [
+        "cafe2008"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "고려대에서 먼저 응원가로 편곡해 쓰던 것을 KIA·LG가 가져왔다는 설명도 있음 — 팬 사이 논쟁이 있는 설",
+      "verdict": "community",
+      "sources": [
+        "namuLg"
+      ]
+    },
+    {
+      "text": "같은 원곡의 성균관대 ‘성대를 좋아해’는 응원단 공식 표기로 2005년",
+      "verdict": "verified",
+      "sources": [
+        "skkuOfficial"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "official2026",
+      "kind": "club",
+      "label": "LGTWINSTV — 26시즌 응원가 모음집",
+      "url": "https://www.youtube.com/watch?v=BhwoJFjkAf8"
+    },
+    {
+      "id": "field2019",
+      "kind": "fan",
+      "label": "LG 트윈스 응원가 — LG 없이는 못살아 (함라산스포츠)",
+      "url": "https://www.youtube.com/watch?v=QQNMYoZNCUk"
+    },
+    {
+      "id": "field2013",
+      "kind": "fan",
+      "label": "2013년 LG 현장 영상",
+      "url": "https://www.youtube.com/watch?v=MCJt3qU4_Lw"
+    },
+    {
+      "id": "bugs",
+      "kind": "music",
+      "label": "벅스 — 패티김 ‘그대 없이는 못살아’",
+      "url": "https://music.bugs.co.kr/track/11005392"
+    },
+    {
+      "id": "cafe2008",
+      "kind": "comment",
+      "label": "LG 팬 카페 글 (2008-05-24) — ‘올해 KIA·LG가 같이 썼다’",
+      "url": "https://m.cafe.daum.net/lg/3DZ/89479"
+    },
+    {
+      "id": "namuLg",
+      "kind": "wiki",
+      "label": "나무위키 — LG 트윈스/응원가 (LG 없이는 못살아)",
+      "url": "https://namu.wiki/w/LG%20%ED%8A%B8%EC%9C%88%EC%8A%A4/%EC%9D%91%EC%9B%90%EA%B0%80"
+    },
+    {
+      "id": "skkuOfficial",
+      "kind": "cheer-squad",
+      "label": "성균관대 ‘성대를 좋아해’ (2005) 공식 영상",
+      "url": "https://www.youtube.com/watch?v=CqETueNW-7w"
+    }
+  ],
+  "year": 2008,
+  "yearLabel": "2008 확인"
+}

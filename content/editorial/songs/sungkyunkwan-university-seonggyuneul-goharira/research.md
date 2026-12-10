@@ -16,3 +16,13 @@
 - 2021 공식 음원: https://www.youtube.com/watch?v=dpiiCwHXOLE
 - 성균관대 President’s List: https://presidentlist.skku.edu/presidentlist/2025_list.do?article.offset=20&articleLimit=10&mode=list
 - 2025 ESKARA 시네마틱 영상: https://www.youtube.com/watch?v=ujMgH2gY5XE
+
+## 가사 출처 확인
+
+2021년 곡별 공식 음원을 성대판 기준으로 삼았다. 2026 ESKARA 플레이리스트에서는 25:30에 시작하며, 학교 President’s List는 장준서의 작사 참여를 밝힌다. 강한울 응원가와 더 크랙 곡의 텍스트는 각각의 판본 확인용이다.
+
+[2021 성대 공식 음원](https://www.youtube.com/watch?v=dpiiCwHXOLE) · [2026 ESKARA 재생 25:30](https://www.youtube.com/watch?v=oKERZQ1KaBQ&t=1530s) · [학교의 작사 참여 기록](https://presidentlist.skku.edu/presidentlist/2025_list.do?article.offset=20&articleLimit=10&mode=list)
+
+## 가사 입력 기준
+
+2026 문행대동제 킹고응원단 공식 플레이리스트 음원(5TuN6DY8fdQ, Track 07)을 대조해 전체 가사를 등록했다.

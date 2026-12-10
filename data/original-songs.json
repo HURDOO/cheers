@@ -23,8 +23,7 @@
       "title": "Por una Cabeza",
       "artist": "Carlos Gardel",
       "kind": "source",
-      "year": null,
-      "yearLabel": "발표 연도 미확인",
+      "year": 1935,
       "genre": null,
       "country": null,
       "status": "verified",
@@ -397,8 +396,7 @@
       "title": "베토벤 바이러스",
       "artist": "BanYa",
       "kind": "source",
-      "year": null,
-      "yearLabel": "발표 연도 미확인",
+      "year": 2000,
       "genre": null,
       "country": null,
       "status": "verified",
@@ -407,6 +405,11 @@
           "label": "연세대학교 응원단 — 서시",
           "url": "https://www.youtube.com/watch?v=sHZY36KlQn8",
           "scope": "origin"
+        },
+        {
+          "label": "나무위키 — Beethoven Virus (2000년 음악, 펌프 잇 업 수록곡)",
+          "url": "https://namu.wiki/w/Beethoven%20Virus",
+          "scope": "chronology"
         }
       ]
     },
@@ -433,8 +436,7 @@
       "title": "Music Time",
       "artist": "Styx",
       "kind": "source",
-      "year": null,
-      "yearLabel": "발표 연도 미확인",
+      "year": 1984,
       "genre": null,
       "country": null,
       "status": "verified",
@@ -724,8 +726,7 @@
       "title": "Samba de Janeiro",
       "artist": "Bellini",
       "kind": "source",
-      "year": null,
-      "yearLabel": "발표 연도 추가 확인",
+      "year": 1997,
       "genre": null,
       "country": null,
       "status": "verified",
@@ -739,6 +740,11 @@
           "label": "응원가·원곡 연결 확인 자료",
           "url": "https://www.youtube.com/watch?v=QvwLGKrqVxA",
           "scope": "origin"
+        },
+        {
+          "label": "독일 공식 차트 — Samba de Janeiro (1997)",
+          "url": "https://www.offiziellecharts.de/charts/titel-details-3468",
+          "scope": "chronology"
         }
       ]
     },
@@ -1116,6 +1122,193 @@
         {
           "label": "응원가·원곡 연결 확인 자료",
           "url": "https://www.youtube.com/watch?v=-0EI8RqrIy4",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "the-crack-korea-oh-korea",
+      "title": "Korea Oh Korea (코리아 오 코리아)",
+      "artist": "The Crack (더 크랙)",
+      "year": 2010,
+      "genre": "월드컵 응원가 · 강호연 작사·작곡",
+      "country": "KR",
+      "status": "draft",
+      "sources": [
+        {
+          "label": "벅스 — 더 크랙 리마스터 앨범 크레딧",
+          "url": "https://music.bugs.co.kr/album/20492038",
+          "scope": "origin"
+        },
+        {
+          "label": "나무위키 — KIA 타이거즈/응원가/선수 (강한울)",
+          "url": "https://namu.wiki/w/KIA%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88/%EC%9D%91%EC%9B%90%EA%B0%80/%EC%84%A0%EC%88%98",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "patti-kim-geudae-eopsineun-motsara",
+      "title": "그대 없이는 못살아",
+      "artist": "패티김",
+      "year": 1974,
+      "genre": "가요",
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "벅스 — 패티김 ‘그대 없이는 못살아’ (길옥윤 작사·작곡)",
+          "url": "https://music.bugs.co.kr/track/11005392",
+          "scope": "origin"
+        },
+        {
+          "label": "나무위키 — 그대 없이는 못살아 (1974년 한국 노래)",
+          "url": "https://namu.wiki/w/%EA%B7%B8%EB%8C%80%20%EC%97%86%EC%9D%B4%EB%8A%94%20%EB%AA%BB%EC%82%B4%EC%95%84",
+          "scope": "chronology"
+        }
+      ]
+    },
+    {
+      "id": "hong-dae-sung-choehu-ui-gyeoltu",
+      "title": "최후의 결투",
+      "artist": "홍대성",
+      "year": 2014,
+      "genre": "영화 OST",
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "Apple Music — 최후의 결투 (영화 《군도: 민란의 시대》 OST)",
+          "url": "https://music.apple.com/us/song/904515872",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "samsung-lions-honyeon-ilche-original",
+      "title": "혼연일체",
+      "artist": "김상헌 (삼성 라이온즈)",
+      "kind": "commissioned",
+      "year": 2022,
+      "genre": null,
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "벅스 — 삼성 라이온즈 ‘혼연일체’ 음원",
+          "url": "https://music.bugs.co.kr/album/4074250",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "muhan-gwedo-geudaeege",
+      "title": "그대에게",
+      "artist": "무한궤도",
+      "kind": "source",
+      "year": 1988,
+      "genre": "록",
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "iMBC — 1988 MBC 대학가요제 대상 무한궤도 ‘그대에게’",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/107983",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "kim-min-gi-achim-iseul",
+      "title": "아침이슬",
+      "artist": "김민기",
+      "kind": "source",
+      "year": 1971,
+      "genre": "포크",
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전 — 아침이슬",
+          "url": "https://encykorea.aks.ac.kr/Article/E0072209",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "transfixion-radio",
+      "title": "Radio",
+      "artist": "트랜스픽션",
+      "kind": "source",
+      "year": 2008,
+      "genre": "록",
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "트랜스픽션 ‘Radio (Original Ver.)’ 가사 영상 — 2008.06.05 《Revolution》, 작사·작곡 해랑·전호진",
+          "url": "https://www.youtube.com/watch?v=uP12eRXd5EE",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "transfixion-seungnireul-wihayeo",
+      "title": "승리를 위하여",
+      "artist": "트랜스픽션",
+      "kind": "source",
+      "year": 2006,
+      "genre": "록",
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "트랜스픽션 공식 채널 — 승리를 위하여 뮤직비디오",
+          "url": "https://www.youtube.com/watch?v=7fsLYW8uUd8",
+          "scope": "origin"
+        },
+        {
+          "label": "텐아시아(2014) — 2006 독일 월드컵 응원가 ‘승리를 위하여’",
+          "url": "https://www.tenasia.co.kr/article/2014052791254",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "crying-nut-luxembourg",
+      "title": "룩셈부르크",
+      "artist": "크라잉넛",
+      "kind": "source",
+      "year": 2006,
+      "genre": "펑크록",
+      "country": "KR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "CRYING NUT - Topic — 룩셈부르크 (5집 《OK 목장의 젖소》, 2006-07-07)",
+          "url": "https://www.youtube.com/watch?v=T3eEZ-_2m9w",
+          "scope": "origin"
+        },
+        {
+          "label": "뉴스토마토 — 크라잉넛 25주년 베스트 앨범 코멘터리 ‘룩셈부르크(2006년 5집 OK 목장의 젖소)’",
+          "url": "https://newstomato.com/ReadNews.aspx?no=998742",
+          "scope": "origin"
+        }
+      ]
+    },
+    {
+      "id": "les-miserables-do-you-hear-the-people-sing",
+      "title": "Do You Hear the People Sing?",
+      "artist": "뮤지컬 〈레 미제라블〉 (Claude-Michel Schönberg)",
+      "kind": "source",
+      "year": 1980,
+      "genre": "뮤지컬",
+      "country": "FR",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "Wikipedia — Do You Hear the People Sing? (1980 프랑스어판 〈À la volonté du peuple〉, 1985 영어판)",
+          "url": "https://en.wikipedia.org/wiki/Do_You_Hear_the_People_Sing%3F",
           "scope": "origin"
         }
       ]

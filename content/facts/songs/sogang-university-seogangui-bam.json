@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-seogangui-bam",
+  "checkedAt": "2026-12-07",
+  "basis": "research/deep/sogang-university-originals-review.md",
+  "year": 2019,
+  "yearLabel": "2019 확인",
+  "tags": [
+    "리딩곡",
+    "서밤"
+  ],
+  "origin": {
+    "kind": "unknown",
+    "title": "원곡 미확인",
+    "note": "신곡 표기·크레딧 모두 비공개",
+    "verdict": "verified",
+    "sources": [
+      "or2019"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 확인",
+      "value": "2019년 2월 교외 OR ‘서밤’ (공식 영상)",
+      "verdict": "verified",
+      "sources": [
+        "or2019"
+      ]
+    },
+    {
+      "label": "부르는 때",
+      "value": "OR · 응원대제전 · 축제 · 단독공연",
+      "verdict": "verified",
+      "sources": [
+        "ody2026",
+        "tros2025"
+      ]
+    },
+    {
+      "label": "공식 분류",
+      "value": "트라이파시 ‘고유 응원곡’",
+      "verdict": "verified",
+      "sources": [
+        "medley"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "응원단 공연곡 〈아름다운 밤〉과는 제목만 비슷하다",
+      "verdict": "reported",
+      "sources": [
+        "or2019"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "or2019",
+      "kind": "cheer-squad",
+      "label": "2019 교외 OR 06. 서밤",
+      "url": "https://www.youtube.com/watch?v=fr01NnzPqf8"
+    },
+    {
+      "id": "ody2026",
+      "kind": "cheer-squad",
+      "label": "2026 Odyssey 서강의 밤",
+      "url": "https://www.youtube.com/watch?v=ZIt9zRr3eSY"
+    },
+    {
+      "id": "tros2025",
+      "kind": "cheer-squad",
+      "label": "2025 응원대제전 TROS 06. 서강의 밤",
+      "url": "https://www.youtube.com/watch?v=vlQs2dmyS-0"
+    },
+    {
+      "id": "medley",
+      "kind": "cheer-squad",
+      "label": "2021 서강 메들리 (고유 응원곡 소개)",
+      "url": "https://www.youtube.com/watch?v=fIqEonBbqNE"
+    }
+  ]
+}

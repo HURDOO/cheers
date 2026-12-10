@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "organization": {
+    "id": "sogang-university",
+    "name": "서강대학교",
+    "abbreviation": "Sogang",
+    "type": "university",
+    "region": "서울",
+    "colors": {
+      "primary": "#9D2235",
+      "secondary": "#4A4A4A"
+    },
+    "revision": 1,
+    "createdAt": "2026-12-07T02:37:26.000Z",
+    "updatedAt": "2026-12-07T02:37:26.000Z"
+  }
+}

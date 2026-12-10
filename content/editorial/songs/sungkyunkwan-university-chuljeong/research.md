@@ -15,3 +15,13 @@
 - Bellini 공식 아티스트 채널: https://www.youtube.com/watch?v=HAiHEQblKeQ
 - 2026 응원법 가이드: https://www.youtube.com/watch?v=HQaa_PUz6eQ
 - 2026 문행대동제 플레이리스트: https://www.youtube.com/watch?v=5TuN6DY8fdQ
+
+## 가사 출처 확인
+
+킹고응원단이 2025 하반기 응원 OT 음원 설명란에 성대판 가사와 제작진을 공개했다. 어깨동무 도입과 선창·후창은 2026 응원법 가이드에서 대조할 수 있다. 설명란은 Bellini 원곡과 성대판 기획·작사도 따로 표기한다.
+
+[2025 공식 음원 설명란](https://www.youtube.com/watch?v=QvwLGKrqVxA) · [2026 공식 응원법](https://www.youtube.com/watch?v=HQaa_PUz6eQ) · [2026 ESKARA 공연](https://www.youtube.com/watch?v=XOtIkXXKNKE)
+
+## 가사 입력 기준
+
+2025 하반기 응원 OT 공식 영상 설명란의 가사를 전주·간주 표기와 반복 순서에 맞춰 편집본에 등록했다.

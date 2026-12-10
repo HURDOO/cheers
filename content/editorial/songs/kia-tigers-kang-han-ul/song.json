@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "kia-tigers-kang-han-ul",
+    "organizationId": "kia-tigers",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "강한울 응원가",
+    "aliases": [
+      "강한울 응원가 (KIA)"
+    ],
+    "symbolicLines": [
+      "강한울 오 강한울",
+      "강한울을 위하여"
+    ],
+    "descriptionText": "",
+    "descriptionStatus": "draft",
+    "lyrics": {
+      "lines": [
+        "강한울 오 강한울",
+        "기아 타이거즈",
+        "외쳐라 타이거즈",
+        "강한울을 위하여",
+        "(X2)"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2014년 · KIA 시절 (2014~2016)"
+      },
+      {
+        "label": "",
+        "value": ""
+      },
+      {
+        "label": "",
+        "value": ""
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=ulkPeIaJrdM",
+        "videoId": "ulkPeIaJrdM",
+        "title": "KIA타이거즈 강한울 응원가(코리아 오 코리아)",
+        "channelName": "뽀찌타이거즈",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=sOaUkOa2YrE",
+        "videoId": "sOaUkOa2YrE",
+        "title": "기아 강한울 응원가(2014)",
+        "channelName": "응원가 아카이브",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "the-crack-korea-oh-korea"
+      }
+    ],
+    "revision": 5,
+    "createdAt": "2026-12-04T17:57:20.784Z",
+    "updatedAt": "2026-12-05T16:33:55.073Z"
+  }
+}

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ArrowLeft, ArrowRight, Search, X } from "lucide-react";
 import { getOriginalSong } from "../../data/catalog";
+import { getTeamPage, teamHref } from "../../data/facts";
 import { LyricCard, openSongLink, songStyle, type Navigate } from "./LyricCard";
 import {
   FILTER_TEAMS,
@@ -178,6 +179,12 @@ export function HomePage({ filter, query, onFilter, onQuery, navigate }: {
             </h2>
             <span className="block__count">{results.length}곡</span>
           </header>
+          {getTeamPage(filter) && !query.trim() && (
+            <a className="team-banner" href={teamHref(filter)}>
+              <span>새내기 추천 순서와 알아 둘 것까지 한 페이지에</span>
+              <b>{FILTER_TEAMS.find((team) => team.id === filter)?.name} 응원가 페이지 <ArrowRight size={15} /></b>
+            </a>
+          )}
           {results.length ? (
             <div className="grid">
               {results.map((song) => (

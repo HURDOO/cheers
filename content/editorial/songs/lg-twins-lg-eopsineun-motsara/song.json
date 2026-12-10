@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "lg-twins-lg-eopsineun-motsara",
+    "organizationId": "lg-twins",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "LG 없이는 못살아",
+    "aliases": [
+      "엘지 없이는 못살아",
+      "LG 없이는 못 살아"
+    ],
+    "symbolicLines": [
+      "LG 없이는 못살아",
+      "정말정말 못살아"
+    ],
+    "descriptionText": "",
+    "descriptionStatus": "draft",
+    "lyrics": {
+      "lines": [
+        "LG 없이는 못살아",
+        "정말정말 못살아"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "늦어도 2008년부터"
+      },
+      {
+        "label": "",
+        "value": ""
+      },
+      {
+        "label": "",
+        "value": ""
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=QQNMYoZNCUk",
+        "videoId": "QQNMYoZNCUk",
+        "title": "LG 트윈스 응원가 - LG 없이는 못살아 [함라산스포츠]",
+        "channelName": "Hamrasan Sports",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=Wm3TMo_2MbQ",
+        "videoId": "Wm3TMo_2MbQ",
+        "title": "[160529] LG 9회말 lg없이는 못살아 응원가",
+        "channelName": ". DK",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "patti-kim-geudae-eopsineun-motsara"
+      }
+    ],
+    "revision": 4,
+    "createdAt": "2026-12-04T17:57:20.800Z",
+    "updatedAt": "2026-12-05T16:33:55.079Z"
+  }
+}

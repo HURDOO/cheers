@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "songId": "sungkyunkwan-university-seungnireul-wihayeo",
+  "checkedAt": "2026-08-09",
+  "basis": "research/deep/batches/2026-08-08-sungkyunkwan-university-a.json",
+  "year": 2016,
+  "tags": [
+    "점프",
+    "구호"
+  ],
+  "rows": [
+    {
+      "label": "부르는 때",
+      "value": "응원 OT 교육곡 · 대동제·ESKARA 후반부",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "festival2026"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2016년 (응원단 공식 영상 표기)",
+      "verdict": "verified",
+      "sources": [
+        "ot2026",
+        "festival2026"
+      ]
+    },
+    {
+      "label": "동작 배우기",
+      "value": "공식 응원법 가이드 7장 (2024)",
+      "verdict": "verified",
+      "sources": [
+        "guide"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2024년 교내 밴드 ‘수선관 그 밴드’와 협업한 라이브 영상이 있음",
+      "verdict": "verified",
+      "sources": [
+        "band2024"
+      ]
+    },
+    {
+      "text": "2022년 율전·명륜 대동제 양쪽에서 공연된 양 캠퍼스 공통곡",
+      "verdict": "verified",
+      "sources": [
+        "yuljeon2022",
+        "myeongnyun2022"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ot2026",
+      "kind": "cheer-squad",
+      "label": "2026 상반기 응원 OT 공식 영상",
+      "url": "https://www.youtube.com/watch?v=TPos2AcyLX4"
+    },
+    {
+      "id": "festival2026",
+      "kind": "cheer-squad",
+      "label": "2026 문행대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=6aOEldaR9XU"
+    },
+    {
+      "id": "guide",
+      "kind": "cheer-squad",
+      "label": "응원법 가이드 7장: 승리를 위하여",
+      "url": "https://www.youtube.com/watch?v=YqQcu4Zsly8"
+    },
+    {
+      "id": "band2024",
+      "kind": "cheer-squad",
+      "label": "킹고잉: 여름 — 수선관 그 밴드 협업",
+      "url": "https://www.youtube.com/watch?v=qAaMv_KrZNE"
+    },
+    {
+      "id": "yuljeon2022",
+      "kind": "cheer-squad",
+      "label": "2022 율전 대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=VXlYVaRTZxU"
+    },
+    {
+      "id": "myeongnyun2022",
+      "kind": "cheer-squad",
+      "label": "2022 명륜 대동제 공식 영상",
+      "url": "https://www.youtube.com/watch?v=7dnbLLgcM7A"
+    }
+  ]
+}

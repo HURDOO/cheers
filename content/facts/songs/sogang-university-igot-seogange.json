@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-igot-seogange",
+  "checkedAt": "2026-12-09",
+  "basis": "research/deep/sogang-university-originals-review.md",
+  "year": 2016,
+  "yearLabel": "2016 확인",
+  "tags": [
+    "리딩곡",
+    "앵콜"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "Do You Hear the People Sing?",
+    "artist": "뮤지컬 〈레 미제라블〉",
+    "meta": "1980 프랑스어판 · 1985 영어판",
+    "note": "응원단 표기는 없음 — 첫 소절 ‘들리는가 그대 우리의 소리’부터 같은 선율(청취 대조)",
+    "verdict": "reported",
+    "sources": [
+      "lesmis"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 확인",
+      "value": "2016년 2월 신입생 OR 대동제 (공식 영상)",
+      "verdict": "verified",
+      "sources": [
+        "or2016"
+      ]
+    },
+    {
+      "label": "부르는 때",
+      "value": "OR 응원교육 · 응원대제전 · 축제 앵콜",
+      "verdict": "verified",
+      "sources": [
+        "or2026",
+        "card2026"
+      ]
+    },
+    {
+      "label": "공식 분류",
+      "value": "트라이파시 ‘고유 응원곡’",
+      "verdict": "verified",
+      "sources": [
+        "medley"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2016~2017년에는 ‘이 곳 서강에’로 띄어 썼다",
+      "verdict": "verified",
+      "sources": [
+        "or2016"
+      ]
+    },
+    {
+      "text": "2026 교외 OR에서 두 번째 곡과 앵콜을 모두 맡았다",
+      "verdict": "verified",
+      "sources": [
+        "or2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "or2016",
+      "kind": "cheer-squad",
+      "label": "2016 OR 대동제 이곳 서강에",
+      "url": "https://www.youtube.com/watch?v=oWcwU9qo6TA"
+    },
+    {
+      "id": "or2026",
+      "kind": "cheer-squad",
+      "label": "2026 교외 OR 02. 이곳 서강에",
+      "url": "https://www.youtube.com/watch?v=HkKk0ETy7Ns"
+    },
+    {
+      "id": "card2026",
+      "kind": "cheer-squad",
+      "label": "2026 CARDINAL 이곳 서강에",
+      "url": "https://www.youtube.com/watch?v=OY43t9b16iA"
+    },
+    {
+      "id": "medley",
+      "kind": "cheer-squad",
+      "label": "2021 서강 메들리 (고유 응원곡 소개)",
+      "url": "https://www.youtube.com/watch?v=fIqEonBbqNE"
+    },
+    {
+      "id": "lesmis",
+      "kind": "wiki",
+      "label": "Wikipedia — Do You Hear the People Sing?",
+      "url": "https://en.wikipedia.org/wiki/Do_You_Hear_the_People_Sing%3F"
+    }
+  ]
+}

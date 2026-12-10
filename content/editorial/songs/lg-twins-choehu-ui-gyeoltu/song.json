@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "lg-twins-choehu-ui-gyeoltu",
+    "organizationId": "lg-twins",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "최후의 결투",
+    "aliases": [
+      "최후의 결투 응원가"
+    ],
+    "symbolicLines": [
+      "비상하라 무적LG",
+      "승리하라 무적LG"
+    ],
+    "descriptionText": "",
+    "descriptionStatus": "draft",
+    "lyrics": {
+      "lines": [
+        "오오 비상하라 (무적 LG!)",
+        "오오 승리하라 (무적 LG!)",
+        "서울의 LG 승리를 위해",
+        "오오오오오오 (무적 LG!)",
+        "",
+        "다 같이 외쳐라",
+        "우리의 함성을",
+        "서울의 LG 승리를 위해",
+        "오오오오오오 (무적 LG!)",
+        "",
+        "오오 비상하라 (무적 LG!)",
+        "오오 승리하라 (무적 LG!)",
+        "서울의 LG 승리를 위해",
+        "오오오오오오 (무적 LG!)"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2015년 · 2021년 부활"
+      },
+      {
+        "label": "",
+        "value": ""
+      },
+      {
+        "label": "",
+        "value": ""
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=p0ZnClEQzSk",
+        "videoId": "p0ZnClEQzSk",
+        "title": "Urban warriors💫 26시즌 응원가 MV [최후의 결투]",
+        "channelName": "LGTWINSTV",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=XnKnVLFbTzY",
+        "videoId": "XnKnVLFbTzY",
+        "title": "[2023 KS 5차전] 한국시리즈에서 떼창하니 가슴이 웅장해지는🔥 역대급 LG트윈스 최후의 결투 응원 모음!! (feat. 통천응원 / 2023.11.13 vs KT)",
+        "channelName": "야직영[야구직관영상]",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "hong-dae-sung-choehu-ui-gyeoltu"
+      }
+    ],
+    "revision": 4,
+    "createdAt": "2026-12-04T17:57:20.807Z",
+    "updatedAt": "2026-12-05T16:09:57.897Z"
+  }
+}

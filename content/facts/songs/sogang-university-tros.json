@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-tros",
+  "checkedAt": "2026-12-09",
+  "basis": "research/deep/sogang-university-originals-review.md",
+  "year": 2015,
+  "tags": [
+    "대표 리딩곡",
+    "앵콜"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "Radio",
+    "artist": "트랜스픽션",
+    "meta": "2008 · 앨범 《Revolution》",
+    "note": "응원단 표기는 없지만 가사·음원 대조로 확인 — 선율·구성이 같고, 후렴 ‘울려라 Radio Radio Radio’를 ‘울려라 서강을 서강을 서강을’로 바꿈",
+    "verdict": "reported",
+    "sources": [
+      "tfRadio",
+      "sc"
+    ]
+  },
+  "rows": [
+    {
+      "label": "곡 이름 뜻",
+      "value": "The Revolution Of Sogang",
+      "verdict": "reported",
+      "sources": [
+        "alumni"
+      ]
+    },
+    {
+      "label": "처음 불린 해",
+      "value": "2015년 2월 신입생 OR 대동제",
+      "verdict": "verified",
+      "sources": [
+        "or2015",
+        "sc"
+      ]
+    },
+    {
+      "label": "부르는 때",
+      "value": "OR · 응원대제전 TROS · 5월·9월 축제 · 앵콜",
+      "verdict": "verified",
+      "sources": [
+        "v2026",
+        "or2026"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "봄 응원대제전의 이름도 TROS다",
+      "verdict": "verified",
+      "sources": [
+        "alumni"
+      ]
+    },
+    {
+      "text": "공식 SoundCloud 트랙 설명에 가사 전문이 실려 있다",
+      "verdict": "verified",
+      "sources": [
+        "sc"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc",
+      "kind": "cheer-squad",
+      "label": "트라이파시 SoundCloud T.R.O.S. (2015 신곡)",
+      "url": "https://soundcloud.com/sgu-tripathy/t-r-o-s"
+    },
+    {
+      "id": "or2015",
+      "kind": "cheer-squad",
+      "label": "2015 OR 리딩곡 T.R.O.S.",
+      "url": "https://www.youtube.com/watch?v=Rtyo5sLeFPc"
+    },
+    {
+      "id": "v2026",
+      "kind": "cheer-squad",
+      "label": "2026 Odyssey 5월 축제 TROS",
+      "url": "https://www.youtube.com/watch?v=3LCwXweAWTE"
+    },
+    {
+      "id": "or2026",
+      "kind": "cheer-squad",
+      "label": "2026 교외 OR 대동제 03. TROS",
+      "url": "https://www.youtube.com/watch?v=SYiAgHzXNhs"
+    },
+    {
+      "id": "alumni",
+      "kind": "alumni",
+      "label": "총동문회 2022 대동제 기사",
+      "url": "https://www.sg-alumni.org/page/bbs/board.php?bo_table=b03&wr_id=1671"
+    },
+    {
+      "id": "tfRadio",
+      "kind": "fan",
+      "label": "트랜스픽션 ‘Radio (Original Ver.)’ 가사 영상 (설명란: 2008.06.05 《Revolution》)",
+      "url": "https://www.youtube.com/watch?v=uP12eRXd5EE"
+    }
+  ]
+}

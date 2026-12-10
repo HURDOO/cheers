@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-sukmyeong",
+    "organizationId": "sogang-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "숙명",
+    "aliases": [],
+    "symbolicLines": [
+      "걸어야 하는 이 길이",
+      "깊은 시련을 준대도"
+    ],
+    "descriptionText": "트라이파시가 ‘액션곡’으로 공연하던 곡이다. 원곡은 2003년 MBC 드라마 〈다모〉 OST에 실린 김상민의 록 넘버 〈숙명(宿命)〉으로 알려져 있지만, 응원단이 직접 원곡을 밝힌 자료는 없다.[* 지니 다모 OST: https://www.genie.co.kr/detail/albumInfo?axnm=34711732] 숙명여대·동국대·인천대 등 여러 대학 응원단도 같은 이름의 액션곡으로 부른다.\n\n공식 채널에서는 2015년 신입생 OR 실내 응원교육 영상에서 처음 확인되고, 2021 온라인 응원대제전 TROS를 거쳐 2024년 교외 OR 대동제까지 이어졌다.[* 2024 교외 OR 02. 숙명: https://www.youtube.com/watch?v=4mJop7zwY70] 2025·2026년 OR에서는 빠졌다.",
+    "lyrics": {
+      "lines": [
+        "뜨겁게 삼킨 눈물로",
+        "너를 떠나보낼 그 날을 향해",
+        "마지막 남은 한 걸음",
+        "이젠 가야만 하는 나",
+        "",
+        "(간주)",
+        "",
+        "가슴 속에 지난 기억과",
+        "기다림을 간직해 봐도",
+        "돌아올 수 없는 시간을",
+        "건너야 하네",
+        "",
+        "세상의 뜻대로",
+        "스치는 바람이 되어 가라면",
+        "내 과거와 사랑마저",
+        "잃어가면서",
+        "",
+        "하늘이 정한 운명에",
+        "다가서야만 하는 슬픈 아픔",
+        "걸어야 하는 이 길이",
+        "깊은 시련을 준대도",
+        "이 세상 끝까지",
+        "",
+        "(간주)",
+        "",
+        "소중한 모든 게",
+        "산산이 부서져 가는 날까지",
+        "기약 없는 현실 앞에",
+        "무릎 꿇은 채",
+        "",
+        "뜨겁게 삼킨 눈물로",
+        "너를 떠나보낼 그 날을 향해",
+        "마지막 남은 한 걸음",
+        "이젠 가야만 하는 나",
+        "",
+        "하늘이 정한 운명에",
+        "다가서야만 하는 슬픈 아픔",
+        "걸어야 하는 이 길이",
+        "깊은 시련을 준대도",
+        "이 세상 끝까지",
+        "",
+        "(간주)",
+        "",
+        "이 세상 끝까지"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "원곡(유력)",
+        "value": "김상민 〈숙명〉 · 다모 OST 2003"
+      },
+      {
+        "label": "서강에서 쓴 때",
+        "value": "2015 OR ~ 2024 OR"
+      },
+      {
+        "label": "종류",
+        "value": "액션곡"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=4mJop7zwY70",
+        "videoId": "4mJop7zwY70",
+        "title": "[서강대학교 응원단 트라이파시] 2024 서강대학교 교외 OR 대동제 - 02. 숙명",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=9W_8E6bFoR8",
+        "videoId": "9W_8E6bFoR8",
+        "title": "[서강대학교 온라인 응원제전] 2021 TROS - 숙명",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=_RLI9xexcJ8",
+        "videoId": "_RLI9xexcJ8",
+        "title": "2015 OR 서강대학교 응원단 액션곡 숙명",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-07T02:47:54.000Z",
+    "updatedAt": "2026-12-09T04:07:40.000Z",
+    "descriptionStatus": "draft"
+  }
+}

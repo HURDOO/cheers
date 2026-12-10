@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "samsung-lions-honyeon-ilche",
+    "organizationId": "samsung-lions",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "혼연일체",
+    "aliases": [
+      "혼연일체(渾然一體)",
+      "최강삼성"
+    ],
+    "symbolicLines": [
+      "최강삼성 라이온즈!",
+      "승리하라 라이온즈!"
+    ],
+    "descriptionText": "",
+    "descriptionStatus": "draft",
+    "lyrics": {
+      "lines": [
+        "일어나! 짝, 짝짝, 짝짝",
+        "외쳐라! 짝, 짝짝, 짝짝",
+        "우리는! 삼!(짝) 성!(짝) 라!(짝) 이!(짝) 온!(짝) 즈!(짝)",
+        "",
+        "승리의 순간을 꿈꾸며 뜨겁게",
+        "바로 여기 우리의 심장이 뛰는 곳",
+        "누구보다 빠르게 누구보다 강하게",
+        "모두가 하나 되어 멈추지 않는다",
+        "",
+        "최강삼성 라이온즈! 승리하라 라이온즈!",
+        "푸른 새 시대를 만들어 나~가자!",
+        "최강삼성 라이온즈! 승리하라 라이온즈!",
+        "바로 지금 여기서 시작되리라~",
+        "",
+        "혼! 연! 일! 체!",
+        "최강삼성 라이온즈! 승리하라 라이온즈!",
+        "푸른 새 시대를 만들어 나~가자!",
+        "최강삼성 라이온즈! 승리하라 라이온즈!",
+        "바로 지금 여기서 시작되리라~ (X2)"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2022년"
+      },
+      {
+        "label": "",
+        "value": ""
+      },
+      {
+        "label": "",
+        "value": ""
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=4Z3U9bQpG8Q",
+        "videoId": "4Z3U9bQpG8Q",
+        "title": "[라이온즈tv] 라팍을 플래시로 가득 채워주세요! 혼연일체 팀 응원가 🎼 #응원가배우기",
+        "channelName": "LionsTV",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=1-sZuKlOC0c",
+        "videoId": "1-sZuKlOC0c",
+        "title": "삼성라이온즈 응원가 혼연일체  풀영상 , 2026.03.29. vs 롯데자이언츠 in 대구 삼성라이온즈파크",
+        "channelName": "라희온 | rahuion | 삼성라이온즈",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "samsung-lions-honyeon-ilche-original"
+      }
+    ],
+    "revision": 5,
+    "createdAt": "2026-12-04T17:57:20.812Z",
+    "updatedAt": "2026-12-05T16:33:55.082Z"
+  }
+}

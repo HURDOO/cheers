@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "songId": "sogang-university-seogangeul-wihayeo",
+  "checkedAt": "2026-12-09",
+  "basis": "research/deep/sogang-university-originals-review.md",
+  "year": 2021,
+  "tags": [
+    "창단 10주년 신곡",
+    "액션곡"
+  ],
+  "origin": {
+    "kind": "adaptation",
+    "title": "승리를 위하여",
+    "artist": "트랜스픽션",
+    "meta": "2006 독일 월드컵 응원가",
+    "note": "대학 보도는 ‘벤치위레오와 함께 개사’라고만 적음 — 바탕 곡은 가사·음원 대조로 확인",
+    "verdict": "reported",
+    "sources": [
+      "pr",
+      "tfVictory"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 불린 해",
+      "value": "2021년 6월 4일 온라인 응원대제전 TROS",
+      "verdict": "verified",
+      "sources": [
+        "tros2021",
+        "behind"
+      ]
+    },
+    {
+      "label": "제작 참여",
+      "value": "벤치위레오 보컬 이준행 · 동문 이지호",
+      "verdict": "verified",
+      "sources": [
+        "perf2021"
+      ]
+    },
+    {
+      "label": "마지막 확인",
+      "value": "2025 CARDINAL 9월 축제 (2026 공식 영상에는 없음)",
+      "verdict": "verified",
+      "sources": [
+        "card2025"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2023 응원대제전 TROS의 첫 곡",
+      "verdict": "verified",
+      "sources": [
+        "tros2023"
+      ]
+    },
+    {
+      "text": "2024 수능 D-30 수험생 응원 영상에도 쓰였다",
+      "verdict": "verified",
+      "sources": [
+        "exam"
+      ]
+    },
+    {
+      "text": "같은 후렴이 연세대 응원단 〈룩셈부르크〉 메들리에도 들어간다 (연세대 공식 영상 원곡 표기)",
+      "verdict": "verified",
+      "sources": [
+        "yonseiLux"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tros2021",
+      "kind": "cheer-squad",
+      "label": "2021 온라인 응원대제전 TROS 서강을 위하여",
+      "url": "https://www.youtube.com/watch?v=WRzGLwq19Po"
+    },
+    {
+      "id": "behind",
+      "kind": "cheer-squad",
+      "label": "2021 신곡 비하인드",
+      "url": "https://www.youtube.com/watch?v=eBusfzLOb_c"
+    },
+    {
+      "id": "perf2021",
+      "kind": "cheer-squad",
+      "label": "2021 공연 영상 (참여자 표기)",
+      "url": "https://www.youtube.com/watch?v=fybX-CD5bxM"
+    },
+    {
+      "id": "pr",
+      "kind": "school",
+      "label": "서강대 홍보 — 서강 2030 비전선포식",
+      "url": "https://pr.sogang.ac.kr/front/boardview.do?bbsConfigFK=262&pkid=871037"
+    },
+    {
+      "id": "card2025",
+      "kind": "cheer-squad",
+      "label": "2025 CARDINAL 서강을 위하여",
+      "url": "https://www.youtube.com/watch?v=KSJMQD9eLag"
+    },
+    {
+      "id": "tros2023",
+      "kind": "cheer-squad",
+      "label": "2023 TROS 01. 서강을 위하여",
+      "url": "https://www.youtube.com/watch?v=FI7imDiwyCM"
+    },
+    {
+      "id": "exam",
+      "kind": "school",
+      "label": "2024 수험생 응원 영상",
+      "url": "https://www.youtube.com/watch?v=wkJAXBQhKKk"
+    },
+    {
+      "id": "tfVictory",
+      "kind": "music",
+      "label": "트랜스픽션 공식 채널 — 승리를 위하여 뮤직비디오",
+      "url": "https://www.youtube.com/watch?v=7fsLYW8uUd8"
+    },
+    {
+      "id": "yonseiLux",
+      "kind": "cheer-squad",
+      "label": "연세대 응원단 아카라카TV ‘룩셈부르크’ (설명란: 원곡 승리를 위하여·룩셈부르크)",
+      "url": "https://www.youtube.com/watch?v=GixNp0r9PU4"
+    }
+  ]
+}

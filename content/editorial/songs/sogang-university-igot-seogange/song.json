@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "sogang-university-igot-seogange",
+    "organizationId": "sogang-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "이곳 서강에",
+    "aliases": [
+      "이 곳 서강에"
+    ],
+    "symbolicLines": [
+      "자 보아라 그대",
+      "오 모두 하나되어"
+    ],
+    "descriptionText": "서강의 이름 아래 하나 된 숨결과 긍지를 노래하는 리딩곡이다. 응원단 공식 채널에서 가장 이른 영상은 2016년 2월 신입생 OR 대동제 무대로, 2015년 공식 기록에는 없어 2015년 말~2016년 초에 도입된 것으로 보인다.[* 2016 OR 공식 영상: https://www.youtube.com/watch?v=oWcwU9qo6TA]\n\n트라이파시가 ‘고유 응원곡’으로 직접 소개한 곡 가운데 하나이며, 2026 교외 OR에서는 두 번째 곡과 앵콜을 모두 맡았다.[* 2026 교외 OR 02. 이곳 서강에: https://www.youtube.com/watch?v=HkKk0ETy7Ns] 만든 사람은 공개되지 않았다.\n\n첫 소절 ‘들리는가 그대 우리의 소리’부터 뮤지컬 〈레 미제라블〉의 〈Do You Hear the People Sing?〉 선율을 따른다. 응원단이 원곡을 밝힌 적은 없다.[* 〈Do You Hear the People Sing?〉: https://en.wikipedia.org/wiki/Do_You_Hear_the_People_Sing%3F]",
+    "lyrics": {
+      "lines": [
+        "들리는가 그대 우리의 소리",
+        "서강의 이름에 하나된 숨결이",
+        "차오르는 긍지 솟구치는 전율",
+        "서강에 붉게 새기리",
+        "",
+        "자 보아라 그대 오 모두 하나되어",
+        "너 청년의 패기를 이곳 서강을",
+        "자 외쳐라 그대 오 모두 하나되어",
+        "우리들의 함성을 이곳 서강에",
+        "",
+        "(박수! 박수!)",
+        "",
+        "차오르는 긍지 솟구치는 전율",
+        "서강에 붉게 새기리",
+        "",
+        "자 보아라 그대 오 모두 하나되어 (FM! 어이! FM! 어이!)",
+        "너 청년의 패기를 이곳 서강을 (청년 서강!)",
+        "자 외쳐라 그대 오 모두 하나되어 (단과대 구호)",
+        "우리들의 함성을 이곳 서강에 (단과대 구호)",
+        "",
+        "자 보아라 그대 오 모두 하나되어",
+        "너 청년의 패기를 이곳 서강을",
+        "자 외쳐라 그대 오 모두 하나되어",
+        "우리들의 함성을 이곳 서강에"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "늦어도 2016 · 공식 영상 기록"
+      },
+      {
+        "label": "원곡",
+        "value": "〈레 미제라블〉 Do You Hear the People Sing? (선율)"
+      },
+      {
+        "label": "종류",
+        "value": "리딩곡"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=HkKk0ETy7Ns",
+        "videoId": "HkKk0ETy7Ns",
+        "title": "[서강대학교 응원단 트라이파시] 2026 서강대학교 교외 OR 대동제 - 02. 이곳 서강에",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=OY43t9b16iA",
+        "videoId": "OY43t9b16iA",
+        "title": "[서강대학교 응원단 트라이파시] 2026 CARDINAL 9월 축제 본판 무대 | 이곳 서강에",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=rw3ZBYnVqA0",
+        "videoId": "rw3ZBYnVqA0",
+        "title": "[서강대학교 응원단 트라이파시] 2025 서강대학교 응원대제전 TROS - 09. 이곳 서강에",
+        "channelName": "서강대학교 응원단 트라이파시TRIPATHY",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [
+      {
+        "type": "original-song",
+        "targetId": "les-miserables-do-you-hear-the-people-sing"
+      }
+    ],
+    "revision": 5,
+    "createdAt": "2026-12-07T02:37:26.000Z",
+    "updatedAt": "2026-12-09T14:00:35.000Z",
+    "descriptionStatus": "draft"
+  }
+}
