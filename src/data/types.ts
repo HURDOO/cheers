@@ -102,7 +102,7 @@ export interface CheerSongRecord {
   yearLabel: string;
   chronologyNote: string;
   durationSeconds?: number;
-  /** 전체 가사를 줄 단위로 저장합니다. */
+  /** 표기·구호·지시문을 뺀 가사 줄입니다. 검색, 카드, 행사 페이지가 씁니다. */
   lyrics: string[];
   description: string;
   /** 차기 스키마의 소개·사용 맥락·TMI 통합 본문입니다. */
@@ -122,6 +122,8 @@ export interface CheerSong extends CheerSongRecord {
   teamColorAlt: string;
   region: string;
   duration: number | null;
+  /** 구호·반복 표기가 들어 있는 원문 가사(docs/LYRICS_NOTATION.md)입니다. 가사 화면이 씁니다. */
+  lyricsSource: string[];
   lyricLine1: string;
   lyricLine2: string;
   symbolicLine1: string;

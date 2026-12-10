@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Minus, Plus, X } from "lucide-react";
+import type { LyricLayout } from "../../../shared/lyrics.mjs";
 import type { CheerSong } from "../../data/types";
 import { songStyle } from "./LyricCard";
-import { toStanzas } from "./lib";
+import { LyricsView } from "./LyricsView";
 
 const SCALE_KEY = "cheers-sing-scale";
 const SCALES = [0.8, 0.9, 1, 1.15, 1.3, 1.5];
@@ -60,12 +61,17 @@ function useScreenWakeLock() {
   return active;
 }
 
-export function SingAlong({ song, onClose }: { song: CheerSong; onClose: () => void }) {
+export function SingAlong({ song, layout, showCalls, onToggleCalls, onClose }: {
+  song: CheerSong;
+  layout: LyricLayout;
+  showCalls: boolean;
+  onToggleCalls: () => void;
+  onClose: () => void;
+}) {
   const [scale, setScale] = useState(readScale);
   const closeRef = useRef<HTMLButtonElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
   const awake = useScreenWakeLock();
-  const stanzas = toStanzas(song.lyrics);
 
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;
@@ -102,6 +108,11 @@ export function SingAlong({ song, onClose }: { song: CheerSong; onClose: () => v
           <span>{song.team}{awake ? " · 화면 켜짐 유지 중" : ""}</span>
         </div>
         <div className="sing__controls">
+          {layout.hasCalls && (
+            <button type="button" className="sing__calls" onClick={onToggleCalls} aria-pressed={showCalls}>
+              구호
+            </button>
+          )}
           <button type="button" onClick={() => changeScale(-1)} disabled={scale === SCALES[0]} aria-label="글자 작게">
             <Minus size={18} />
           </button>
@@ -115,11 +126,7 @@ export function SingAlong({ song, onClose }: { song: CheerSong; onClose: () => v
       </header>
 
       <div ref={bodyRef} className="sing__body" style={{ "--sing-scale": scale } as CSSProperties}>
-        {stanzas.map((stanza, index) => (
-          <p key={index} className="sing__stanza">
-            {stanza.map((line, lineIndex) => <span key={lineIndex}>{line}</span>)}
-          </p>
-        ))}
+        <LyricsView layout={layout} showCalls={showCalls} className="sing__lyrics" />
         <button type="button" className="sing__top" onClick={() => bodyRef.current?.scrollTo({ top: 0, behavior: "smooth" })}>
           처음으로
         </button>

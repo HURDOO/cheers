@@ -20,12 +20,12 @@
         "J (J J J) 스치는 바람에 (으쌰라으쌰)",
         "J (J J J) 그대모습 보이면 (으쌰라으쌰)",
         "난 (난 난 난) 오늘도 조용히 (으쌰라으쌰)",
-        "그대 (그대 그대 그대) 그리워하네",
-        "X2",
+        "그대 그리워하네",
+        "×2",
         "",
         "J 난 너를 못잊어 (좋아! 가는 거야!)",
         "J 난 너를 사랑해",
-        "X2"
+        "×2"
       ],
       "collapsedPreviewLineCount": 2
     },
@@ -69,8 +69,9 @@
         "targetId": "samaksajang-j-ege"
       }
     ],
-    "revision": 3,
+    "revision": 4,
     "createdAt": "2026-09-13T05:32:44.000Z",
-    "updatedAt": "2026-09-20T17:57:26.657Z"
+    "updatedAt": "2026-12-05T19:36:20.543Z",
+    "descriptionStatus": "draft"
   }
 }

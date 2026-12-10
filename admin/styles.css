@@ -2133,7 +2133,33 @@ body.is-resizing-column {
 .editor-note > button { padding: 0 2px; border: 0; background: transparent; color: var(--blue); font-size: 10px; vertical-align: super; }
 .editor-note-body { padding: 4px 8px; border-radius: 5px; background: #e8f1ff; color: #3d536c; font-size: 12px; }
 .editor-note-body a { color: var(--blue); }
-.editor-lyrics-more summary { margin-bottom: 10px; color: var(--blue); font-size: 12px; cursor: pointer; }
+/* 가사 미리보기: 사이트 LyricsView와 같은 규칙(shared/lyrics.mjs). 팀 색 대신 파랑을 쓴다. */
+.editor-reading .lv { --team-ink: var(--blue); --lv-gap: 14px; font-size: 15px; line-height: 1.7; }
+.editor-reading .lv-row { display: grid; grid-template-columns: 34px minmax(0, 1fr); padding-bottom: var(--lv-gap); }
+.editor-reading .lv-row:last-child { padding-bottom: 0; }
+.editor-reading .lv-gut { position: relative; }
+.editor-reading .lv-seg { position: absolute; top: 0; bottom: calc(-1 * var(--lv-gap)); left: 12px; border-left: 1.5px solid var(--line-strong); }
+.editor-reading .lv-seg.is-start { top: 0.62em; }
+.editor-reading .lv-seg.is-end { bottom: 0.35em; }
+.editor-reading .lv-row.has-head .lv-seg.is-start { top: calc(1.7em + 6px + 0.62em); }
+.editor-reading .lv-seg b { position: absolute; top: -0.5em; left: 0; padding: 0 3px; background: #fafbfc; color: var(--text-tertiary); font-size: 11px; font-weight: 600; line-height: 16px; white-space: nowrap; transform: translate(calc(-50% - 0.75px), -25%); }
+.editor-reading .lv-stanza, .editor-reading .lv-again { margin: 0; }
+.editor-reading .lv-line { display: block; }
+.editor-reading .lv-call { margin: 0 0.25em; color: var(--team-ink); font-size: 0.78em; font-weight: 600; }
+.editor-reading .lv-call.is-echo { font-size: 0.72em; font-weight: 500; opacity: 0.75; }
+.editor-reading .lv-line--call { padding-left: 1.4em; }
+.editor-reading .lv-line--call .lv-call { margin: 0; font-size: 0.86em; }
+.editor-reading .lv-ov { display: inline-grid; justify-items: start; margin: 0 0.2em 0 0.1em; }
+.editor-reading .lv-ov__lyric { border-bottom: 1.5px solid color-mix(in oklab, var(--team-ink) 45%, transparent); color: var(--text-secondary); }
+.editor-reading .lv-ov__call { margin-bottom: 4px; color: var(--team-ink); font-size: 0.78em; font-weight: 600; line-height: 1.5; }
+.editor-reading .lv-shout { -webkit-text-emphasis-style: dot; text-emphasis-style: dot; -webkit-text-emphasis-color: var(--team-ink); text-emphasis-color: var(--team-ink); -webkit-text-emphasis-position: over right; text-emphasis-position: over right; }
+.editor-reading .lv-cue { display: inline-block; padding: 0 9px; border-radius: 999px; background: var(--line); color: var(--text-secondary); font-size: 12px; font-weight: 600; line-height: 1.6; vertical-align: middle; }
+.editor-reading .lv-line--cue { margin: 2px 0 6px; text-align: center; }
+.editor-reading .lv-stanza > .lv-line--cue:first-child:not(:last-child) { margin-top: 0; text-align: left; }
+.editor-reading .lv-times { margin-left: 8px; color: var(--text-tertiary); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.editor-reading .lv-again { color: var(--text-tertiary); font-size: 13px; font-weight: 600; }
+.editor-reading .lv-mark { color: var(--red); }
+.editor-reading .lv-warning { margin: 0 0 12px; padding: 6px 10px; border-radius: 8px; background: var(--red-soft); color: var(--red); font-size: 12px; line-height: 1.5; }
 .video-lookup-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .video-lookup-row > span { color: var(--text-tertiary); font-size: 11px; line-height: 1.6; }
 .video-lookup-row > button { flex-shrink: 0; }

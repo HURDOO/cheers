@@ -1,9 +1,11 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Check, ExternalLink, Mic, Share2 } from "lucide-react";
+import { layoutLyrics, type LyricLayout } from "../../../shared/lyrics.mjs";
 import { InlineNotes } from "../components/InlineNotes";
 import { getCheerSong, getOriginalSong } from "../../data/catalog";
 import type { CheerSong, OriginalSong } from "../../data/types";
 import { LyricCard, openSongLink, songStyle, type Navigate } from "./LyricCard";
+import { LyricsView, useShowCalls } from "./LyricsView";
 import { SingAlong } from "./SingAlong";
 import { VideoPlayer } from "./VideoPlayer";
 import {
@@ -13,7 +15,6 @@ import {
   originalYearLabel,
   songHref,
   songsOfOriginal,
-  toStanzas,
   yearBadge,
 } from "./lib";
 
@@ -101,25 +102,26 @@ function ShareButton({ song }: { song: CheerSong }) {
   );
 }
 
-function Lyrics({ song, onSing }: { song: CheerSong; onSing: () => void }) {
-
-  const stanzas = toStanzas(song.lyrics);
-
+function Lyrics({ layout, showCalls, onToggleCalls, onSing }: {
+  layout: LyricLayout;
+  showCalls: boolean;
+  onToggleCalls: () => void;
+  onSing: () => void;
+}) {
   return (
     <section className="lyrics" aria-labelledby="lyrics-title">
       <div className="lyrics__head">
         <h2 id="lyrics-title" className="section-label">가사</h2>
+        {layout.hasCalls && (
+          <button type="button" className="sing-button sing-button--quiet" onClick={onToggleCalls}>
+            {showCalls ? "구호 숨기기" : "구호 보기"}
+          </button>
+        )}
         <button type="button" className="sing-button sing-button--quiet" onClick={onSing}>
           <Mic size={15} /> 따라 부르기
         </button>
       </div>
-      <div className="lyrics__body">
-        {stanzas.map((stanza, index) => (
-          <p key={index}>
-            {stanza.map((line, lineIndex) => <span key={lineIndex}>{line}</span>)}
-          </p>
-        ))}
-      </div>
+      <LyricsView layout={layout} showCalls={showCalls} className="lyrics__body" />
     </section>
   );
 }
@@ -172,6 +174,8 @@ export function SongPage({ song, navigate, singing, onSing }: {
     .slice(0, 3);
   const heroLines = [song.symbolicLine1, song.symbolicLine2].filter(Boolean);
   const hasLyrics = song.lyrics.some((line) => line.trim());
+  const lyricLayout = useMemo(() => layoutLyrics(song.lyricsSource), [song.lyricsSource]);
+  const [showCalls, toggleCalls] = useShowCalls();
   const openSing = () => onSing(true);
   const closeSing = useCallback(() => onSing(false), [onSing]);
 
@@ -181,7 +185,7 @@ export function SongPage({ song, navigate, singing, onSing }: {
 
   return (
     <article className="song" style={songStyle(song, heroLines)}>
-      {singing && hasLyrics && <SingAlong song={song} onClose={closeSing} />}
+      {singing && hasLyrics && <SingAlong song={song} layout={lyricLayout} showCalls={showCalls} onToggleCalls={toggleCalls} onClose={closeSing} />}
       <header className="song__hero">
         <div className="song__heading">
           <p className="song__meta">
@@ -213,7 +217,7 @@ export function SongPage({ song, navigate, singing, onSing }: {
         </aside>
 
         <div className="song__main">
-          {hasLyrics && <Lyrics song={song} onSing={openSing} />}
+          {hasLyrics && <Lyrics layout={lyricLayout} showCalls={showCalls} onToggleCalls={toggleCalls} onSing={openSing} />}
           <Facts song={song} />
           <section className="story" aria-labelledby="story-title">
             <h2 id="story-title" className="section-label">이야기</h2>

@@ -1352,23 +1352,182 @@ html[data-theme="light"] .archive {
 
 /* 가사 */
 
-.lyrics__body {
-  display: grid;
-  gap: 28px;
-}
+/* 가사 표기(docs/LYRICS_NOTATION.md)를 그리는 LyricsView. 곡 페이지와 따라 부르기가 함께 씁니다. */
 
-.lyrics__body p {
-  margin: 0;
-  padding-left: 20px;
-  border-left: 3px solid var(--c1);
-}
-
-.lyrics__body span {
-  display: block;
+.lv {
+  --team-ink: color-mix(in oklab, var(--c1) 50%, #fff);
+  --lv-gut: 40px;
+  --lv-gap: 28px;
+  --lv-line: 1.7;
+  --lv-mark: var(--text-3);
+  --lv-bar: var(--line-strong);
+  --lv-mask: var(--bg);
   font-size: clamp(19px, 1.9vw, 22px);
+}
+
+html[data-theme="light"] .archive .lv {
+  --team-ink: color-mix(in oklab, var(--c1) 88%, #000);
+}
+
+.lv-row {
+  display: grid;
+  grid-template-columns: var(--lv-gut) minmax(0, 1fr);
+  padding-bottom: var(--lv-gap);
+}
+
+.lv-row:last-child {
+  padding-bottom: 0;
+}
+
+.lv-gut {
+  position: relative;
+}
+
+/* 바는 절 아래 여백까지 이어져 다음 절의 바와 붙고, 회차 끝에서만 끊깁니다. */
+.lv-seg {
+  position: absolute;
+  top: 0;
+  bottom: calc(-1 * var(--lv-gap));
+  left: 14px;
+  border-left: 1.5px solid var(--lv-bar);
+}
+
+.lv-seg.is-start {
+  top: 0.62em;
+}
+
+.lv-seg.is-end {
+  bottom: 0.35em;
+}
+
+/* 절 맨 위 지시문([무반주] 등)은 바 범위 밖에 둡니다. */
+.lv-row.has-head .lv-seg.is-start {
+  top: calc(var(--lv-line) * 1em + 6px + 0.62em);
+}
+
+.lv-seg b {
+  position: absolute;
+  top: -0.5em;
+  left: 0;
+  padding: 0 3px;
+  background: var(--lv-mask);
+  color: var(--lv-mark);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  transform: translate(calc(-50% - 0.75px), -25%);
+}
+
+.lv-stanza {
+  margin: 0;
   font-weight: 700;
-  line-height: 1.7;
+  line-height: var(--lv-line);
   letter-spacing: -0.025em;
+}
+
+.lv-line {
+  display: block;
+}
+
+.lv-call {
+  margin: 0 0.25em;
+  color: var(--team-ink);
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.lv-call.is-echo {
+  font-size: 0.66em;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.lv-line--call {
+  padding-left: 1.4em;
+}
+
+.lv-line--call .lv-call {
+  margin: 0;
+  font-size: 0.8em;
+}
+
+.lv-ov {
+  display: inline-grid;
+  justify-items: start;
+  margin: 0 0.2em 0 0.1em;
+}
+
+.lv-ov__lyric {
+  border-bottom: 1.5px solid color-mix(in oklab, var(--team-ink) 45%, transparent);
+  color: var(--text-2);
+}
+
+.lv-ov__call {
+  margin-bottom: 4px;
+  color: var(--team-ink);
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+/* *연호*: 글자 위 드러냄표 */
+.lv-shout {
+  -webkit-text-emphasis-style: dot;
+  text-emphasis-style: dot;
+  -webkit-text-emphasis-color: var(--team-ink);
+  text-emphasis-color: var(--team-ink);
+  -webkit-text-emphasis-position: over right;
+  text-emphasis-position: over right;
+}
+
+.lv-cue {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+
+.lv-line--cue {
+  margin: 2px 0 6px;
+  text-align: center;
+}
+
+.lv-stanza > .lv-line--cue:first-child:not(:last-child) {
+  margin-top: 0;
+  text-align: left;
+}
+
+.lv-times {
+  margin-left: 8px;
+  color: var(--lv-mark);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.lv-again {
+  margin: 0;
+  color: var(--lv-mark);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.lv-mark {
+  color: var(--accent);
 }
 
 .lyrics__head {
@@ -1515,18 +1674,67 @@ html[data-theme="light"] .archive {
   -webkit-overflow-scrolling: touch;
 }
 
-.sing__stanza {
+.sing__lyrics {
+  --team-ink: rgba(255, 255, 255, 0.82);
+  --lv-gut: 44px;
+  --lv-gap: 1.4em;
+  --lv-line: 1.4;
+  --lv-mark: rgba(255, 255, 255, 0.72);
+  --lv-bar: rgba(255, 255, 255, 0.32);
+  --text-2: rgba(255, 255, 255, 0.72);
+  --surface-2: rgba(0, 0, 0, 0.25);
   max-width: 900px;
-  margin: 0 auto 1.4em;
+  margin: 0 auto;
   font-size: calc(clamp(26px, 7vw, 46px) * var(--sing-scale, 1));
+}
+
+html[data-theme="light"] .archive .sing__lyrics {
+  --team-ink: rgba(255, 255, 255, 0.82);
+}
+
+.sing__lyrics .lv-stanza {
   font-weight: 800;
-  line-height: 1.4;
   letter-spacing: -0.035em;
 }
 
-.sing__stanza span {
-  display: block;
+.sing__lyrics .lv-line {
   text-wrap: balance;
+}
+
+/* 팀 색 배경 위라 숫자 뒤를 가리지 않고, 바를 숫자 아래에서 시작합니다. */
+.sing__lyrics .lv-seg.is-start {
+  top: 1.1em;
+}
+
+.sing__lyrics .lv-row.has-head .lv-seg.is-start {
+  top: calc(var(--lv-line) * 1em + 6px + 1.1em);
+}
+
+.sing__lyrics .lv-seg b {
+  top: -0.95em;
+  background: none;
+  font-size: 13px;
+}
+
+.sing__lyrics .lv-shout {
+  -webkit-text-emphasis-color: #fff;
+  text-emphasis-color: #fff;
+}
+
+.sing__calls {
+  height: 42px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.sing__calls[aria-pressed="false"] {
+  opacity: 0.55;
+  text-decoration: line-through;
 }
 
 .sing__top {

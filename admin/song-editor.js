@@ -1,4 +1,5 @@
 import { parseInlineNotes, linkifyHttpUrls } from "../shared/inline-notes.mjs";
+import { layoutLyrics } from "../shared/lyrics.mjs";
 
 const escape = (value) => String(value ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#039;");
 const withBreaks = (value) => escape(value).replaceAll("\n", "<br>");
@@ -15,13 +16,36 @@ export function descriptionPreview(text) {
   }).join("")}</p>`).join("");
 }
 
+const AGAIN_COUNT = ["", "한", "두", "세", "네", "다섯"];
+
+function lyricSegmentsHtml(segments) {
+  return segments.map((segment) => {
+    switch (segment.type) {
+      case "text": return escape(segment.text);
+      case "shout": return `<span class="lv-shout">${escape(segment.text)}</span>`;
+      case "call": return `<span class="lv-call${segment.echo ? " is-echo" : ""}">${escape(segment.text)}</span>`;
+      case "overlap": return `<span class="lv-ov"><span class="lv-ov__lyric">${lyricSegmentsHtml(segment.lyric)}</span><span class="lv-ov__call">${escape(segment.call)}</span></span>`;
+      case "cue": return `<span class="lv-cue">${escape(segment.text)}</span>`;
+      default: return `<span class="lv-mark">${escape(segment.text)}</span>`;
+    }
+  }).join("");
+}
+
+// 사이트 LyricsView와 같은 규칙(shared/lyrics.mjs)으로 그린다. 범위를 알 수 없는 반복 표기는 여기서만 경고한다.
 export function lyricsPreview(text) {
-  const lines = text.replace(/\r\n/gu, "\n").split("\n");
   if (!text.trim()) return '<p class="editor-empty">가사를 붙여 넣으면 여기에 표시돼요.</p>';
-  const preview = `<p>${withBreaks(lines.slice(0, 2).join("\n"))}</p>`;
-  return lines.length > 2
-    ? `${preview}<details class="editor-lyrics-more"><summary>가사 더 보기</summary><p>${withBreaks(lines.slice(2).join("\n"))}</p></details>`
-    : preview;
+  const rows = layoutLyrics(text).rows.map((row) => {
+    if (row.type === "warning") return `<p class="lv-warning">${escape(row.text)}</p>`;
+    if (row.type === "again") return `<div class="lv-row"><span class="lv-gut"></span><p class="lv-again">↻ 처음부터 ${AGAIN_COUNT[row.times] ?? row.times} 번 더</p></div>`;
+    const bar = row.bar
+      ? `<span class="lv-seg${row.bar.start ? " is-start" : ""}${row.bar.end ? " is-end" : ""}">${row.bar.label ? `<b>${escape(row.bar.label)}</b>` : ""}</span>`
+      : "";
+    const lines = row.lines.map((line) => (
+      `<span class="lv-line${line.kind === "lyric" ? "" : ` lv-line--${line.kind}`}">${lyricSegmentsHtml(line.segments)}${line.times > 1 ? `<span class="lv-times">×${line.times}</span>` : ""}</span>`
+    )).join("");
+    return `<div class="lv-row${row.headCue ? " has-head" : ""}"><span class="lv-gut">${bar}</span><p class="lv-stanza">${lines}</p></div>`;
+  });
+  return `<div class="lv">${rows.join("")}</div>`;
 }
 
 export function readSongDraft(storage, key) {

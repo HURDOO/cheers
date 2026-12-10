@@ -23,13 +23,13 @@
         "외쳐라 그대여 우리의 승리를",
         "빛나라 그대여 영원히",
         "",
-        "(성대 연호)",
+        "[성대 연호]",
         "",
         "오오오 오오오 오오오오",
         "오오 오오오 오오오오 (어깨동무!)",
         "외쳐라 그대여 우리의 승리를",
         "빛나라 그대여 영원히",
-        "(X2)"
+        "×2"
       ],
       "collapsedPreviewLineCount": 2
     },
@@ -77,9 +77,9 @@
         "targetId": "doosan-bears-seungnireul-wihayeo"
       }
     ],
-    "revision": 9,
+    "revision": 10,
     "createdAt": "2026-09-02T10:18:38.111Z",
-    "updatedAt": "2026-09-26T15:58:44.130Z",
+    "updatedAt": "2026-12-05T19:36:20.476Z",
     "descriptionStatus": "polished"
   }
 }

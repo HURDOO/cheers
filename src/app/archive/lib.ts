@@ -102,7 +102,7 @@ export function matchesSearch(song: CheerSong, query: string) {
   if (!normalizedQuery) return true;
 
   const original = getOriginalSong(song.originalSongId);
-  return [song.title, ...song.aliases, ...song.symbolicLines, ...song.lyrics, song.team, song.region, original?.title, original?.artist]
+  return [song.title, ...song.aliases, ...song.symbolicLines, ...song.lyrics, ...song.lyricsSource, song.team, song.region, original?.title, original?.artist]
     .filter(Boolean)
     .some((value) => value!.toLocaleLowerCase("ko").includes(normalizedQuery));
 }
@@ -121,16 +121,6 @@ export function matchedLyricLines(song: CheerSong, query: string) {
   const index = lines.findIndex(includes);
   if (index < 0) return null;
   return lines[index + 1] ? [lines[index], lines[index + 1]] : [lines[index - 1] ?? "", lines[index]].filter(Boolean);
-}
-
-/** 빈 줄을 기준으로 가사를 절 단위로 나눕니다. */
-export function toStanzas(lyrics: string[]) {
-  const stanzas: string[][] = [[]];
-  lyrics.forEach((line) => {
-    if (line.trim()) stanzas[stanzas.length - 1].push(line);
-    else if (stanzas[stanzas.length - 1].length) stanzas.push([]);
-  });
-  return stanzas.filter((stanza) => stanza.length);
 }
 
 /** 가사 줄이 카드 폭을 꽉 채우도록 쓰는 대략적인 글자 폭(공백은 좁게). */
