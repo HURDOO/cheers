@@ -5,6 +5,8 @@ import { getTeamPage } from "../data/facts";
 import { HomePage } from "./archive/HomePage";
 import { SongPage } from "./archive/SongPage";
 import { TeamPage } from "./archive/TeamPage";
+import { MiniPlayer } from "./archive/MiniPlayer";
+import { PlaylistProvider } from "./archive/playlist";
 import { FILTER_TEAMS, songHref, type TeamFilter } from "./archive/lib";
 import "./archive/archive.css";
 
@@ -121,6 +123,19 @@ export default function App() {
     window.scrollTo({ top: 0 });
   }, []);
 
+  const openTeam = useCallback((teamId: string) => {
+    const current = routeRef.current;
+    if (current.teamId === teamId && !current.songId) return;
+    const depth: number = window.history.state?.songDepth ?? 0;
+    const fromHome = !current.songId && !current.teamId;
+    if (fromHome) homeScroll.current = window.scrollY;
+    const next = { ...current, songId: null, teamId, sing: false };
+    // 홈에서 들어왔으면 '전체 응원가'가 홈 기록으로 돌아가 스크롤 위치까지 복원하도록 깊이를 이어 둡니다.
+    window.history.pushState({ songDepth: fromHome ? 1 : depth > 0 ? depth + 1 : 0 }, "", routeUrl(next));
+    setRoute(next);
+    window.scrollTo({ top: 0 });
+  }, []);
+
   // 따라 부르기는 기록을 하나 쌓아 두고, 휴대폰 뒤로 가기로도 닫히게 합니다.
   const setSing = useCallback((sing: boolean) => {
     const current = routeRef.current;
@@ -147,7 +162,7 @@ export default function App() {
       const next = readRoute();
       setRoute(next);
       if (next.songId && next.songId === previous.songId) return;
-      if (!next.songId) requestAnimationFrame(() => window.scrollTo({ top: homeScroll.current }));
+      if (!next.songId && !next.teamId) requestAnimationFrame(() => window.scrollTo({ top: homeScroll.current }));
       else window.scrollTo({ top: 0 });
     }
     window.addEventListener("popstate", handlePopState);
@@ -171,6 +186,7 @@ export default function App() {
   }, []);
 
   return (
+    <PlaylistProvider>
     <div className="archive">
       <header className="topbar">
         <div className="topbar__inner">
@@ -200,7 +216,7 @@ export default function App() {
 
       <main>
         {song ? (
-          <SongPage song={song} navigate={navigate} singing={route.sing} onSing={setSing} />
+          <SongPage song={song} navigate={navigate} openTeam={openTeam} singing={route.sing} onSing={setSing} />
         ) : teamPage && team ? (
           <TeamPage team={team} page={teamPage} navigate={navigate} />
         ) : (
@@ -210,6 +226,7 @@ export default function App() {
             onFilter={(filter) => updateList({ filter })}
             onQuery={(query) => updateList({ query })}
             navigate={navigate}
+            openTeam={openTeam}
           />
         )}
       </main>
@@ -218,6 +235,8 @@ export default function App() {
         <p>{SITE_TITLE} — 응원석에서 부르는 노래와 그 원곡의 기록</p>
         <p>사용자가 검수한 곡만 공개합니다.</p>
       </footer>
+      <MiniPlayer navigate={navigate} />
     </div>
+    </PlaylistProvider>
   );
 }

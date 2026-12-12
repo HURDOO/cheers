@@ -135,6 +135,25 @@ test("작업 라벨을 강제 전환하지 않고 자유 본문과 영상 공개
   assert.equal(relabeled.workflowStage, "needs_work");
 });
 
+test("영상 끝 초를 저장하고 시작 초보다 앞서면 거절한다", async () => {
+  const { store } = await fixture();
+  const video = { rank: 1, sourceUrl: "https://www.youtube.com/watch?v=abcdefghijk&t=30s", title: "직캠", channelName: "채널" };
+  const saved = await store.saveSong("approved-song", { videos: [{ ...video, endSeconds: 95 }] }, 0);
+  assert.equal(saved.videos[0].endSeconds, 95);
+
+  const cleared = await store.saveSong("approved-song", { videos: [{ ...video, endSeconds: "" }] }, saved.revision);
+  assert.equal("endSeconds" in cleared.videos[0], false);
+
+  await assert.rejects(
+    store.saveSong("approved-song", { videos: [{ ...video, endSeconds: 30 }] }, cleared.revision),
+    (error) => error instanceof EditorialError && error.code === "INVALID_VIDEO_END",
+  );
+  await assert.rejects(
+    store.saveSong("approved-song", { videos: [{ ...video, endSeconds: "3분" }] }, cleared.revision),
+    (error) => error instanceof EditorialError && error.code === "INVALID_VIDEO_END",
+  );
+});
+
 test("오래된 revision으로 저장하면 덮어쓰지 않는다", async () => {
   const { store } = await fixture();
   const current = await store.getSong("approved-song");

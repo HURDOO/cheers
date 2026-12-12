@@ -33,6 +33,8 @@ export interface YouTubeMedia {
   preferred: boolean;
   availability: YouTubeMediaAvailability;
   startSeconds?: number;
+  /** 이어 듣기에서 다음 곡으로 넘길 지점(영상 처음부터의 초). 없으면 영상 끝까지 재생합니다. */
+  endSeconds?: number;
   durationSeconds?: number;
   checkedAt?: string;
   /** 차기 스키마에서 사용자가 정한 1~5 표시 순서입니다. */

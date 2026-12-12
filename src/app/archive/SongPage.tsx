@@ -6,7 +6,7 @@ import { getCheerSong, getOriginalSong } from "../../data/catalog";
 import { getSongFacts, getTeamPage, isShown, teamHref, type SongFactSheet } from "../../data/facts";
 import type { CheerSong, OriginalSong } from "../../data/types";
 import { FactNotes, FactOriginPanel, FactRows, FactSources } from "./FactSheet";
-import { LyricCard, openSongLink, songStyle, type Navigate } from "./LyricCard";
+import { LyricCard, openSongLink, openTeamLink, songStyle, type Navigate, type OpenTeam } from "./LyricCard";
 import { LyricsView, useShowCalls } from "./LyricsView";
 import { SingAlong } from "./SingAlong";
 import { VideoPlayer } from "./VideoPlayer";
@@ -179,9 +179,10 @@ function FactSheetSection({ song, sheet }: { song: CheerSong; sheet: SongFactShe
   );
 }
 
-export function SongPage({ song, navigate, singing, onSing }: {
+export function SongPage({ song, navigate, openTeam, singing, onSing }: {
   song: CheerSong;
   navigate: Navigate;
+  openTeam: OpenTeam;
   singing: boolean;
   onSing: (singing: boolean) => void;
 }) {
@@ -221,7 +222,7 @@ export function SongPage({ song, navigate, singing, onSing }: {
           <p className="song__meta">
             <span>{song.teamType === "baseball" ? "야구" : "대학"}</span>
             {teamPage ? (
-              <a className="song__team-link" href={teamHref(song.teamId)}>{song.team} 응원가 전체 →</a>
+              <a className="song__team-link" href={teamHref(song.teamId)} onClick={(event) => openTeamLink(event, song.teamId, openTeam)}>{song.team} 응원가 전체 →</a>
             ) : (
               <span>{song.team}</span>
             )}

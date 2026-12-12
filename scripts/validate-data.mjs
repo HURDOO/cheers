@@ -251,8 +251,8 @@ media.forEach((item) => {
     // URL 형식 오류는 validateUrl에서 보고합니다.
   }
 
-  for (const field of ["startSeconds", "durationSeconds"]) {
-    if (item[field] !== undefined && (!Number.isInteger(item[field]) || item[field] < (field === "durationSeconds" ? 1 : 0))) {
+  for (const field of ["startSeconds", "endSeconds", "durationSeconds"]) {
+    if (item[field] !== undefined && (!Number.isInteger(item[field]) || item[field] < (field === "startSeconds" ? 0 : 1))) {
       addError("media.json", item.id, `${field} 값이 올바르지 않습니다.`);
     }
   }

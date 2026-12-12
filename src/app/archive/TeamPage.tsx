@@ -5,6 +5,7 @@ import type { CheerSong, OriginalSong, Team } from "../../data/types";
 import { FactNotes, FactRows, FactSources } from "./FactSheet";
 import { LyricCard, type Navigate } from "./LyricCard";
 import { isCommissioned, isUnlinked, originalYearLabel, songsOfOriginal } from "./lib";
+import { ListenButtons } from "./ListenButtons";
 
 interface Lineage {
   song: CheerSong;
@@ -250,6 +251,7 @@ export function TeamPage({ team, page, navigate }: { team: Team; page: TeamFactP
             <span>가사 <b>{withLyrics}</b>곡</span>
             {lineages.length > 0 && <span>다른 응원석과 같은 멜로디 <b>{lineages.length}</b>곡</span>}
           </p>
+          <ListenButtons teamId={team.id} label={team.name} songs={songs} tone="hero" />
         </div>
         {slogan && (
           <p className="team__slogan" aria-hidden="true">

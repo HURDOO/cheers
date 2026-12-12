@@ -2265,3 +2265,291 @@ html[data-theme="light"] .archive .sing__lyrics {
   flex: 0 0 calc((100% - (var(--cols, 1) - 1) * var(--gap) - 36px) / var(--cols, 1));
   scroll-snap-align: start;
 }
+
+/* ── 이어 듣기 ─────────────────────────────────────────────────────────── */
+
+.listen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.listen--hero {
+  margin-top: 20px;
+}
+
+.listen--plain {
+  margin: 0 0 16px;
+}
+
+.listen button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s, border-color 0.2s;
+}
+
+.listen button:active {
+  transform: scale(0.97);
+}
+
+.listen__main small {
+  opacity: 0.6;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.listen--hero .listen__main {
+  border: 0;
+  background: #fff;
+  color: #111;
+}
+
+.listen--hero .listen__shuffle {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.18);
+  color: #fff;
+}
+
+.listen--hero .listen__shuffle:hover {
+  background: rgba(0, 0, 0, 0.32);
+}
+
+.listen--plain .listen__main {
+  border: 0;
+  background: var(--text);
+  color: var(--bg);
+}
+
+.listen--plain .listen__shuffle {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--text);
+}
+
+.listen--plain .listen__shuffle:hover {
+  border-color: var(--line-hover);
+}
+
+html.has-miniplayer .archive {
+  padding-bottom: calc(var(--mini-h, 92px) + env(safe-area-inset-bottom, 0px));
+}
+
+.mini {
+  --mini-h: 92px;
+  position: fixed;
+  z-index: 60;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  border-top: 1px solid var(--line-strong);
+  background: var(--bg-raised);
+  box-shadow: 0 -18px 40px -24px rgba(0, 0, 0, 0.6);
+}
+
+.mini__bar {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    "video info"
+    "video controls";
+  align-items: center;
+  gap: 4px 12px;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 10px 12px;
+}
+
+.mini__video {
+  grid-area: video;
+  overflow: hidden;
+  width: 128px;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  background: #000;
+}
+
+.mini__video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mini__info {
+  grid-area: info;
+  min-width: 0;
+}
+
+.mini__label {
+  margin: 0;
+  overflow: hidden;
+  color: var(--text-3);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.mini__title {
+  display: block;
+  overflow: hidden;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.mini__title:hover {
+  text-decoration: underline;
+}
+
+.mini__error {
+  margin: 2px 0 0;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.mini__controls {
+  grid-area: controls;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: -6px;
+}
+
+.mini .mini__btn {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-2);
+  cursor: pointer;
+}
+
+.mini .mini__btn:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.mini .mini__btn--toggle[aria-pressed="false"] {
+  color: var(--text-3);
+}
+
+.mini .mini__btn--toggle[aria-pressed="true"] {
+  color: var(--accent);
+}
+
+.mini .mini__btn--main {
+  width: 38px;
+  height: 38px;
+  background: var(--text);
+  color: var(--bg);
+}
+
+.mini .mini__btn--main:hover {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.mini__queue {
+  overflow-y: auto;
+  max-width: var(--max);
+  max-height: min(50vh, 420px);
+  margin: 0 auto;
+  padding: 8px 12px 0;
+  list-style: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.mini__queue button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-2);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mini__queue button:hover {
+  background: var(--surface);
+}
+
+.mini__queue button[aria-current="true"] {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.mini__queue-no {
+  width: 22px;
+  color: var(--text-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.mini__queue-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.mini__queue-note {
+  color: var(--text-3);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .mini__bar {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "video info controls";
+    gap: 16px;
+    padding: 10px var(--gutter);
+  }
+
+  .mini__video {
+    width: 160px;
+  }
+
+  .mini__controls {
+    gap: 4px;
+    margin-left: 0;
+  }
+
+  .mini .mini__btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .mini .mini__btn--main {
+    width: 44px;
+    height: 44px;
+  }
+
+  html.has-miniplayer .archive {
+    padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
+  }
+}
