@@ -97,7 +97,11 @@ export function MiniPlayer({ navigate }: { navigate: Navigate }) {
       setPlaying(false);
       return;
     }
-    if (!nextRef.current()) setPlaying(false);
+    // 반복을 끈 목록의 끝이면 멈춥니다. '다음'을 눌러 여기 왔으면 영상이 아직 나오고 있으니 직접 멈춥니다.
+    if (!nextRef.current()) {
+      playerRef.current?.pauseVideo();
+      setPlaying(false);
+    }
   }
   const advanceRef = useRef(advance);
   advanceRef.current = advance;
