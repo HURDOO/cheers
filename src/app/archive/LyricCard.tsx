@@ -3,6 +3,14 @@ import type { CheerSong } from "../../data/types";
 import { lyricFit, originLine, songHref, yearBadge } from "./lib";
 
 export type Navigate = (songId: string | null) => void;
+export type OpenTeam = (teamId: string) => void;
+
+/** 팀 페이지도 앱 안에서 옮겨 다녀야 이어 듣기가 끊기지 않습니다. */
+export function openTeamLink(event: MouseEvent<HTMLAnchorElement>, teamId: string, openTeam: OpenTeam) {
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  openTeam(teamId);
+}
 
 export function openSongLink(event: MouseEvent<HTMLAnchorElement>, songId: string, navigate: Navigate) {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

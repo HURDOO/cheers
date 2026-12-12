@@ -1241,6 +1241,7 @@ function videoSlot(video = {}, index) {
         <div class="field-wide" data-video-preview></div>
         <label class="field"><span>영상 제목</span><input data-video-field="title" value="${escapeHtml(video.title ?? "")}" /></label>
         <label class="field"><span>채널명</span><input data-video-field="channelName" value="${escapeHtml(video.channelName ?? "")}" /></label>
+        <label class="field"><span>이어 듣기 끝 지점 <small>선택 · 예: 3:25</small></span><input data-video-field="endSeconds" value="${escapeHtml(video.endSeconds ? formatTimestamp(video.endSeconds) : "")}" inputmode="numeric" placeholder="비우면 영상 끝까지" /></label>
         <label class="field field-wide"><span>공개 출처 문구 <small>선택</small></span><input data-video-field="attributionText" value="${escapeHtml(video.attributionText ?? "")}" /></label>
       </div>
     </details>`;
@@ -1563,6 +1564,12 @@ function captureOrganization() {
   };
 }
 
+// 끝 지점은 "3:25" 또는 초로 받는다. 읽을 수 없으면 원문을 보내 저장 단계에서 알려 준다.
+function videoEndPatch(text) {
+  if (!text) return {};
+  return { endSeconds: parseTimestamp(text) ?? text };
+}
+
 function captureSong() {
   const formData = new FormData(entityForm);
   const quickFacts = [...drawerBody.querySelectorAll("[data-fact-row]")].map((row) => ({
@@ -1577,6 +1584,7 @@ function captureSong() {
       title: field("title"),
       channelName: field("channelName"),
       attributionText: field("attributionText"),
+      ...videoEndPatch(field("endSeconds")),
     };
   }).filter((video) => video.sourceUrl);
   const relationships = [];
@@ -2032,6 +2040,7 @@ function ensureVideoSelection(song) {
       channelName: video.channelName,
       attributionText: video.attributionText ?? "",
       startSeconds: youtubeStartSeconds(video.sourceUrl),
+      endSeconds: video.endSeconds,
     })),
   };
   return workbench.selection;
@@ -2340,6 +2349,8 @@ async function saveWorkSong({ next = false } = {}) {
         title: item.title,
         channelName: item.channelName,
         attributionText: item.attributionText,
+        // 시작 지점을 끝 지점 뒤로 옮겼으면 예전 끝 지점은 버린다.
+        ...(item.endSeconds > (item.startSeconds ?? 0) ? { endSeconds: item.endSeconds } : {}),
       })),
     };
   } else {

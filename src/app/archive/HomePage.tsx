@@ -2,7 +2,9 @@ import { useState } from "react";
 import { ArrowLeft, ArrowRight, Search, X } from "lucide-react";
 import { getOriginalSong } from "../../data/catalog";
 import { getTeamPage, teamHref } from "../../data/facts";
-import { LyricCard, openSongLink, songStyle, type Navigate } from "./LyricCard";
+import type { CheerSong } from "../../data/types";
+import { ListenButtons } from "./ListenButtons";
+import { LyricCard, openSongLink, openTeamLink, songStyle, type Navigate, type OpenTeam } from "./LyricCard";
 import {
   FILTER_TEAMS,
   HERO_SONGS,
@@ -149,12 +151,13 @@ function SharedOriginals({ navigate }: { navigate: Navigate }) {
   );
 }
 
-export function HomePage({ filter, query, onFilter, onQuery, navigate }: {
+export function HomePage({ filter, query, onFilter, onQuery, navigate, openTeam }: {
   filter: TeamFilter;
   query: string;
   onFilter: (filter: TeamFilter) => void;
   onQuery: (query: string) => void;
   navigate: Navigate;
+  openTeam: OpenTeam;
 }) {
   const results = ORDERED_SONGS.filter((song) => matchesFilter(song, filter) && matchesSearch(song, query));
   const isBrowsingAll = filter === "all" && !query.trim();
@@ -162,6 +165,13 @@ export function HomePage({ filter, query, onFilter, onQuery, navigate }: {
     : filter === "university" ? "대학 응원가"
       : filter === "baseball" ? "야구 응원가"
         : `${FILTER_TEAMS.find((team) => team.id === filter)?.name ?? ""} 응원가`;
+
+  // 학교·구단 하나를 골랐을 때만 이어 듣기를 보여 줍니다. 팀 페이지가 있으면 그 추천 순서를 따릅니다.
+  const listenTeam = query.trim() ? null : FILTER_TEAMS.find((team) => team.id === filter) ?? null;
+  const teamOrder = listenTeam ? getTeamPage(listenTeam.id)?.order.songIds : undefined;
+  const listenSongs = teamOrder
+    ? teamOrder.map((id) => results.find((song) => song.id === id)).filter((song): song is CheerSong => Boolean(song))
+    : results;
 
   return (
     <>
@@ -179,8 +189,11 @@ export function HomePage({ filter, query, onFilter, onQuery, navigate }: {
             </h2>
             <span className="block__count">{results.length}곡</span>
           </header>
+          {listenTeam && (
+            <ListenButtons teamId={listenTeam.id} label={listenTeam.name} songs={listenSongs} tone="plain" />
+          )}
           {getTeamPage(filter) && !query.trim() && (
-            <a className="team-banner" href={teamHref(filter)}>
+            <a className="team-banner" href={teamHref(filter)} onClick={(event) => openTeamLink(event, filter, openTeam)}>
               <span>새내기 추천 순서와 알아 둘 것까지 한 페이지에</span>
               <b>{FILTER_TEAMS.find((team) => team.id === filter)?.name} 응원가 페이지 <ArrowRight size={15} /></b>
             </a>

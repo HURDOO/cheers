@@ -274,6 +274,7 @@ export function toPublicSong(song, canonical = null) {
       title: String(video.title ?? ""),
       channelName: String(video.channelName ?? ""),
       attributionText: String(video.attributionText ?? ""),
+      ...(Number.isInteger(video.endSeconds) ? { endSeconds: video.endSeconds } : {}),
     })),
     relationships: [...(song.relationships ?? [])].map((relationship) => ({
       type: relationship.type,
@@ -320,6 +321,9 @@ export function validatePublicCatalog(catalog) {
     for (const video of song.videos ?? []) {
       if (!Number.isInteger(video.rank) || video.rank < 1 || video.rank > 5 || ranks.has(video.rank)) {
         details.push(`${song.id}: 영상 순위가 올바르지 않습니다.`);
+      }
+      if (video.endSeconds !== undefined && (!Number.isInteger(video.endSeconds) || video.endSeconds < 1)) {
+        details.push(`${song.id}: ${video.rank}번 영상의 끝 초가 올바르지 않습니다.`);
       }
       ranks.add(video.rank);
     }

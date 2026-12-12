@@ -1,7 +1,7 @@
 import { createHash, randomBytes } from "node:crypto";
 import { readFile, readdir, mkdir, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { extractYouTubeVideoId } from "../shared/youtube.mjs";
+import { extractYouTubeVideoId, youtubeStartSeconds } from "../shared/youtube.mjs";
 export { extractYouTubeVideoId } from "../shared/youtube.mjs";
 
 const ORGANIZATION_TYPES = new Set(["baseball", "university"]);
@@ -672,6 +672,7 @@ function normalizeVideos(value) {
     if (videoIds.has(videoId)) throw new EditorialError("DUPLICATE_VIDEO", "같은 YouTube 영상을 두 번 넣을 수 없습니다.");
     ranks.add(rank);
     videoIds.add(videoId);
+    const endSeconds = normalizeEndSeconds(item?.endSeconds, sourceUrl, rank);
     result.push({
       rank,
       role: VIDEO_ROLES[rank - 1],
@@ -680,9 +681,23 @@ function normalizeVideos(value) {
       title: limitedText(item?.title, "영상 제목", 300).trim(),
       channelName: limitedText(item?.channelName, "채널명", 200).trim(),
       attributionText: limitedText(item?.attributionText, "공개 출처 문구", 500).trim(),
+      ...(endSeconds === undefined ? {} : { endSeconds }),
     });
   }
   return result.sort((left, right) => left.rank - right.rank);
+}
+
+// 이어 듣기에서 이 영상을 멈추고 다음 곡으로 넘길 지점(영상 처음부터의 초). 비우면 영상 끝까지 재생한다.
+function normalizeEndSeconds(value, sourceUrl, rank) {
+  if (value === undefined || value === null || value === "") return undefined;
+  const endSeconds = Number(value);
+  if (!Number.isInteger(endSeconds) || endSeconds < 1 || endSeconds > 86_400) {
+    throw new EditorialError("INVALID_VIDEO_END", `${rank}번 영상의 끝 초는 1 이상의 정수여야 합니다.`);
+  }
+  if (endSeconds <= youtubeStartSeconds(sourceUrl)) {
+    throw new EditorialError("INVALID_VIDEO_END", `${rank}번 영상의 끝 초는 시작 초보다 뒤여야 합니다.`);
+  }
+  return endSeconds;
 }
 
 function normalizeRelationships(value) {

@@ -22,6 +22,7 @@ interface PublishedVideo {
   title: string;
   channelName: string;
   attributionText: string;
+  endSeconds?: number;
 }
 
 interface PublishedRelationship {
@@ -192,6 +193,7 @@ function toYouTubeMedia(song: PublishedSong, video: PublishedVideo): YouTubeMedi
     availability: "unchecked",
     rank: video.rank,
     ...(startSeconds ? { startSeconds } : {}),
+    ...(video.endSeconds && video.endSeconds > (startSeconds ?? 0) ? { endSeconds: video.endSeconds } : {}),
     attributionText: video.attributionText || undefined,
   };
 }
