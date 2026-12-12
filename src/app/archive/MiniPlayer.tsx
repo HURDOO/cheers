@@ -101,6 +101,8 @@ export function MiniPlayer({ navigate }: { navigate: Navigate }) {
     if (!nextRef.current()) {
       playerRef.current?.pauseVideo();
       setPlaying(false);
+      // 넘기지 못했으니 표시를 풀어, 반복을 켠 뒤 '다음'을 누르면 다시 넘어가게 합니다.
+      advancedFor.current = -1;
     }
   }
   const advanceRef = useRef(advance);
