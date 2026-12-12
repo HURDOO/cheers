@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ExternalLink, Play } from "lucide-react";
 import type { CheerSong } from "../../data/types";
+import { usePlaylist } from "./playlist";
 
 /** 곡이 바뀌면 상태가 초기화되도록 부모에서 key={song.id}로 렌더합니다. */
 export function VideoPlayer({ song }: { song: CheerSong }) {
@@ -8,6 +9,20 @@ export function VideoPlayer({ song }: { song: CheerSong }) {
   const [activeId, setActiveId] = useState(mediaList[0]?.id ?? "");
   const [playing, setPlaying] = useState(false);
   const media = mediaList.find(({ id }) => id === activeId) ?? mediaList[0];
+  const { startCount, notifyPageVideo } = usePlaylist();
+  const seenStart = useRef(startCount);
+
+  // 이어 듣기를 새로 틀면 이 영상은 닫아 두 소리가 겹치지 않게 합니다.
+  useEffect(() => {
+    if (startCount === seenStart.current) return;
+    seenStart.current = startCount;
+    setPlaying(false);
+  }, [startCount]);
+
+  const play = () => {
+    setPlaying(true);
+    notifyPageVideo();
+  };
 
   if (!media) {
     return (
@@ -34,7 +49,7 @@ export function VideoPlayer({ song }: { song: CheerSong }) {
             referrerPolicy="strict-origin-when-cross-origin"
           />
         ) : (
-          <button type="button" className="video__poster" onClick={() => setPlaying(true)} aria-label={`${media.title} 재생`}>
+          <button type="button" className="video__poster" onClick={play} aria-label={`${media.title} 재생`}>
             <img src={`https://i.ytimg.com/vi/${media.videoId}/hqdefault.jpg`} alt="" loading="lazy" />
             <span className="video__play"><Play size={22} fill="currentColor" /></span>
           </button>
@@ -56,7 +71,7 @@ export function VideoPlayer({ song }: { song: CheerSong }) {
               key={item.id}
               type="button"
               aria-pressed={item.id === media.id}
-              onClick={() => { setActiveId(item.id); setPlaying(true); }}
+              onClick={() => { setActiveId(item.id); play(); }}
             >
               <span>{index + 1}</span>
               {item.title}
