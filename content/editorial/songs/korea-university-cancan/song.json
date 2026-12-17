@@ -67,6 +67,15 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=5vrOE6MqYds&t=250s",
+        "videoId": "5vrOE6MqYds",
+        "title": "'KOREA 코리아 +' 너 그리고 나 + 캉캉  I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=0iDtpz3-oJE",
         "videoId": "0iDtpz3-oJE",
         "title": "캉캉  |  고려대학교 응원단 온라인 응원 OT",
@@ -74,21 +83,12 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=KKM4JqTgYlE",
         "videoId": "KKM4JqTgYlE",
         "title": "캉캉 - [고려대학교 응원단 온라인 응원OT]",
         "channelName": "고려대학교 응원단",
-        "attributionText": ""
-      },
-      {
-        "rank": 3,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=5vrOE6MqYds",
-        "videoId": "5vrOE6MqYds",
-        "title": "'KOREA 코리아 +' 너 그리고 나 + 캉캉  I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
       },
       {
@@ -111,9 +111,9 @@
       }
     ],
     "relationships": [],
-    "revision": 2,
+    "revision": 3,
     "createdAt": "2026-12-17T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.080Z",
+    "updatedAt": "2026-12-17T20:10:26.512Z",
     "descriptionStatus": "draft"
   }
 }

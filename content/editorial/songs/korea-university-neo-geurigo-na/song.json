@@ -65,19 +65,20 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
-        "sourceUrl": "https://www.youtube.com/watch?v=HpPuEQgtoI4",
-        "videoId": "HpPuEQgtoI4",
-        "title": "너 그리고 나  |  고려대학교 응원단 온라인 응원 OT",
-        "channelName": "고려대학교 응원단",
-        "attributionText": ""
+        "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4&t=3s",
+        "videoId": "giZAO5gITu4",
+        "title": "[2026 고려대 응원OT] '너 그리고 나 + 입실렌티 IPSELENTI' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 141
       },
       {
         "rank": 2,
         "role": "featured-field",
-        "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4",
-        "videoId": "giZAO5gITu4",
-        "title": "[2026 고려대 응원OT] '너 그리고 나 + 입실렌티 IPSELENTI' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "sourceUrl": "https://www.youtube.com/watch?v=HpPuEQgtoI4",
+        "videoId": "HpPuEQgtoI4",
+        "title": "너 그리고 나  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
         "attributionText": ""
       },
       {
@@ -109,9 +110,9 @@
       }
     ],
     "relationships": [],
-    "revision": 3,
+    "revision": 4,
     "createdAt": "2026-12-17T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.084Z",
+    "updatedAt": "2026-12-17T20:10:26.580Z",
     "descriptionStatus": "draft"
   }
 }

@@ -62,19 +62,20 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
-        "sourceUrl": "https://www.youtube.com/watch?v=pwB98zVWn5w",
-        "videoId": "pwB98zVWn5w",
-        "title": "붉은 노을  |  고려대학교 응원단 온라인 응원 OT",
-        "channelName": "고려대학교 응원단",
-        "attributionText": ""
-      },
-      {
-        "rank": 2,
-        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=R57kRw9i5Ww&t=11s",
         "videoId": "R57kRw9i5Ww",
         "title": "[2026 고려대/연세대 합동응원전] 붉은 노을 (KU) vs 토요일은 밤이 좋아 (YU) - 2026 상반기 고려대/연세대 합동응원OT #고려대학교 #연세대학교 #합응",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 145
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=pwB98zVWn5w",
+        "videoId": "pwB98zVWn5w",
+        "title": "붉은 노을  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
         "attributionText": ""
       },
       {
@@ -106,9 +107,9 @@
       }
     ],
     "relationships": [],
-    "revision": 3,
+    "revision": 4,
     "createdAt": "2026-12-18T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.057Z",
+    "updatedAt": "2026-12-17T20:10:26.504Z",
     "descriptionStatus": "draft"
   }
 }

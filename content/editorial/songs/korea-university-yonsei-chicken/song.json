@@ -77,6 +77,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=807s",
+        "videoId": "rjmj1xH5Y1w",
+        "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 933
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=LjuI4oTIaPg",
         "videoId": "LjuI4oTIaPg",
         "title": "연세치킨  |  고려대학교 응원단 온라인 응원 OT",
@@ -84,8 +94,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=5661QCeauWE&t=325s",
         "videoId": "5661QCeauWE",
         "title": "[2026 고려대 응원OT] 참새몬 잡는 호돌몬! '참새가 (2025신곡) + 연세치킨' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
@@ -93,7 +103,7 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=1096s",
         "videoId": "YfOihs-VAMM",
@@ -102,21 +112,12 @@
         "attributionText": ""
       },
       {
-        "rank": 4,
+        "rank": 5,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=eQF797kE5E8",
         "videoId": "eQF797kE5E8",
         "title": "2025 고려대 x 연세대 합동응원 OT | 연세치킨 🐯",
         "channelName": "고려대학교 교육TV방송국 KUTV",
-        "attributionText": ""
-      },
-      {
-        "rank": 5,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=813s",
-        "videoId": "rjmj1xH5Y1w",
-        "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
       }
     ],
@@ -126,9 +127,9 @@
         "targetId": "eruption-one-way-ticket"
       }
     ],
-    "revision": 5,
+    "revision": 6,
     "createdAt": "2026-09-05T06:15:38.149Z",
-    "updatedAt": "2026-12-17T19:43:47.076Z",
+    "updatedAt": "2026-12-17T20:10:26.611Z",
     "descriptionStatus": "draft"
   }
 }

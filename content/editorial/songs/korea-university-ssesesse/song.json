@@ -83,6 +83,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=1364s",
+        "videoId": "YfOihs-VAMM",
+        "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 1464
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=V6A_O5eOJZc",
         "videoId": "V6A_O5eOJZc",
         "title": "쎄쎄쎄  |  고려대학교 응원단 온라인 응원 OT",
@@ -90,8 +100,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=qSIfnhQHDvE",
         "videoId": "qSIfnhQHDvE",
         "title": "[2026 고려대 응원OT] 연대는 한물간 철.새! 쉿하고 꿇어라 연.세!  '쎄쎄쎄 + 꿇어라 연세' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
@@ -99,28 +109,19 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=O4AfSRKGhYU",
         "videoId": "O4AfSRKGhYU",
         "title": "[2022 합동응원] 흥겹게 신나게 놀려보자 '쎄쎄쎄(KU)' vs 'WOO(YU)'  - 합응 I 고연전 I 연고전",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
-      },
-      {
-        "rank": 4,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=1364",
-        "videoId": "YfOihs-VAMM",
-        "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-        "attributionText": ""
       }
     ],
     "relationships": [],
-    "revision": 3,
+    "revision": 4,
     "createdAt": "2026-12-17T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.066Z",
+    "updatedAt": "2026-12-17T20:10:26.594Z",
     "descriptionStatus": "draft"
   }
 }

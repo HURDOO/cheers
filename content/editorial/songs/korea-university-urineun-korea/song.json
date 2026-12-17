@@ -93,6 +93,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=400s",
+        "videoId": "rjmj1xH5Y1w",
+        "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 537
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=A05Mp1fJbvw",
         "videoId": "A05Mp1fJbvw",
         "title": "우리는 고대  |  고려대학교 응원단 온라인 응원 OT (원곡: rock star-슈퍼키드, 60' cardin-글랜체크)",
@@ -100,8 +110,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=cc_p_GKSydQ&t=505s",
         "videoId": "cc_p_GKSydQ",
         "title": "[2026 고려대 응원OT] 멘트 포함 '고래사냥+우리는 고대' 새내기 호랑이를 환영하는 부단장 바람 ' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
@@ -109,20 +119,11 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=X0PyJ6hftGE&t=1603s",
         "videoId": "X0PyJ6hftGE",
         "title": "[4k / 2026 고려대 하반기 응원OT] 1부 응원곡 교육 '영원히+들보기+하늘이여+오필승코리아+붉은노을+코리아+go100+카운트다운+입실렌티+우리는고대+쎄쎄쎄",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-        "attributionText": ""
-      },
-      {
-        "rank": 4,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=400s",
-        "videoId": "rjmj1xH5Y1w",
-        "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
       },
@@ -146,9 +147,9 @@
         "targetId": "glen-check-60s-cardin"
       }
     ],
-    "revision": 5,
+    "revision": 6,
     "createdAt": "2026-09-05T06:15:38.144Z",
-    "updatedAt": "2026-12-17T19:43:47.062Z",
+    "updatedAt": "2026-12-17T20:10:26.603Z",
     "descriptionStatus": "draft"
   }
 }

@@ -63,6 +63,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=ORI0ZebruK8&t=737s",
+        "videoId": "ORI0ZebruK8",
+        "title": "[2026 고려대 입실렌티] 3부 응원 전반부_녹지운동장에서 청춘을 노래하다 '청춘예찬 + 백야 + 출사표 + 카운트다운 + 연세치킨 + 입실렌티 + 예예예'#고려대응원가 [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 905
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=3uO3tsovZd4",
         "videoId": "3uO3tsovZd4",
         "title": "IPSELENTI  |  고려대학교 응원단 온라인 응원 OT",
@@ -70,8 +80,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=gOF_WTNzadw",
         "videoId": "gOF_WTNzadw",
         "title": "[ELISE LIVE] 고대 교호 발사! '입실렌티 IPSELENTI' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 #두둠칫 [4k60p]",
@@ -79,7 +89,7 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4",
         "videoId": "giZAO5gITu4",
@@ -88,28 +98,19 @@
         "attributionText": ""
       },
       {
-        "rank": 4,
+        "rank": 5,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=17T__-S21wI",
         "videoId": "17T__-S21wI",
         "title": "[2022 고연전 응원] '입실렌티' 입실렌티 체이홉 카시코시코시코!  -  고려대학교 응원가 / 주경기장 / 연고전 / 고려대 교호",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
-      },
-      {
-        "rank": 5,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=ORI0ZebruK8&t=737",
-        "videoId": "ORI0ZebruK8",
-        "title": "[2026 고려대 입실렌티] 3부 응원 전반부_녹지운동장에서 청춘을 노래하다 '청춘예찬 + 백야 + 출사표 + 카운트다운 + 연세치킨 + 입실렌티 + 예예예'#고려대응원가 [4K]",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-        "attributionText": ""
       }
     ],
     "relationships": [],
-    "revision": 3,
+    "revision": 4,
     "createdAt": "2026-12-17T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.054Z",
+    "updatedAt": "2026-12-17T20:10:26.556Z",
     "descriptionStatus": "draft"
   }
 }

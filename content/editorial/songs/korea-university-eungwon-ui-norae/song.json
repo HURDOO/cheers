@@ -44,6 +44,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=10s",
+        "videoId": "xhIL1LbkMIQ",
+        "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 66
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=Nbhy6JrXW7E",
         "videoId": "Nbhy6JrXW7E",
         "title": "응원의 노래  |  고려대학교 응원단 온라인 응원 OT",
@@ -51,20 +61,11 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=e8PIfcjNhF0&t=180s",
         "videoId": "e8PIfcjNhF0",
         "title": "[2026 고려대 응원OT] 1부 응원단장 풀버전 '입장+응원의 노래+엘리제+석탑+무인도+고연가+포에버' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-        "attributionText": ""
-      },
-      {
-        "rank": 3,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=10s",
-        "videoId": "xhIL1LbkMIQ",
-        "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
       },
@@ -88,9 +89,9 @@
       }
     ],
     "relationships": [],
-    "revision": 3,
+    "revision": 4,
     "createdAt": "2026-12-18T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.089Z",
+    "updatedAt": "2026-12-17T20:10:26.527Z",
     "descriptionStatus": "draft"
   }
 }

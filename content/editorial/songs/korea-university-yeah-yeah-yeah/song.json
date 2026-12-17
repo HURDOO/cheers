@@ -71,6 +71,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=183s",
+        "videoId": "YfOihs-VAMM",
+        "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 331
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=0tX2SmbErik",
         "videoId": "0tX2SmbErik",
         "title": "Yeah Yeah Yeah  |  고려대학교 응원단 온라인 응원 OT",
@@ -78,8 +88,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=SXRw3ucTgJY",
         "videoId": "SXRw3ucTgJY",
         "title": "[ELISE LIVE] '예예예' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 #주경기장 #예예예 #yeahyeahyeah [4k60p]",
@@ -87,20 +97,11 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=A1PtntjnVM0&t=3s",
         "videoId": "A1PtntjnVM0",
         "title": "[2026 고려대 응원OT] Everybody Say! '예예예 + 호들갑'  #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-        "attributionText": ""
-      },
-      {
-        "rank": 4,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=183s",
-        "videoId": "YfOihs-VAMM",
-        "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
       },
@@ -120,9 +121,9 @@
         "targetId": "no-brain-rock-it-rocket"
       }
     ],
-    "revision": 5,
+    "revision": 6,
     "createdAt": "2026-09-05T06:15:38.190Z",
-    "updatedAt": "2026-12-17T19:43:47.060Z",
+    "updatedAt": "2026-12-17T20:10:26.607Z",
     "descriptionStatus": "draft"
   }
 }

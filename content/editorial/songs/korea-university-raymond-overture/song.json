@@ -70,19 +70,20 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
-        "sourceUrl": "https://www.youtube.com/watch?v=6b3suzKZ_9w",
-        "videoId": "6b3suzKZ_9w",
-        "title": "레이몽드 서곡 - [고려대학교 응원단 온라인 응원OT]",
-        "channelName": "고려대학교 응원단",
-        "attributionText": ""
-      },
-      {
-        "rank": 2,
-        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=JcHt90Fy86k",
         "videoId": "JcHt90Fy86k",
         "title": "부활한 Ole Ole Ole '레이몽드 서곡' 신입생 응원 OT 오리엔테이션 4k 60p 고대 Korea University @화정체육관",
         "channelName": "Cheerss 치얼쓰",
+        "attributionText": "",
+        "endSeconds": 125
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=6b3suzKZ_9w",
+        "videoId": "6b3suzKZ_9w",
+        "title": "레이몽드 서곡 - [고려대학교 응원단 온라인 응원OT]",
+        "channelName": "고려대학교 응원단",
         "attributionText": ""
       },
       {
@@ -114,9 +115,9 @@
       }
     ],
     "relationships": [],
-    "revision": 3,
+    "revision": 4,
     "createdAt": "2026-12-18T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.096Z",
+    "updatedAt": "2026-12-17T20:10:26.585Z",
     "descriptionStatus": "draft"
   }
 }

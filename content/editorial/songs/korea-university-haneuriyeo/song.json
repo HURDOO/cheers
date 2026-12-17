@@ -68,19 +68,20 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
-        "sourceUrl": "https://www.youtube.com/watch?v=BD4GSGsE9FQ",
-        "videoId": "BD4GSGsE9FQ",
-        "title": "하늘이여  |  고려대학교 응원단 온라인 응원 OT",
-        "channelName": "고려대학교 응원단",
-        "attributionText": ""
-      },
-      {
-        "rank": 2,
-        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=a2tIQSqaCWA&t=3s",
         "videoId": "a2tIQSqaCWA",
         "title": "[2026 고려대 입실렌티] 녹지운동장을 붉게 채운 2부 기수부 응원 '하늘이여 + 화려 피어난 함성 + 영원하라 + Young Tigers 영타이거즈 #입실렌티 #YT  [4K]",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 130
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=BD4GSGsE9FQ",
+        "videoId": "BD4GSGsE9FQ",
+        "title": "하늘이여  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
         "attributionText": ""
       },
       {
@@ -108,9 +109,9 @@
         "targetId": "duo-orientango-pasion-triste"
       }
     ],
-    "revision": 5,
+    "revision": 6,
     "createdAt": "2026-09-05T06:15:38.165Z",
-    "updatedAt": "2026-12-17T19:43:47.043Z",
+    "updatedAt": "2026-12-17T20:10:26.542Z",
     "descriptionStatus": "draft"
   }
 }

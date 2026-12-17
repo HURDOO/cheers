@@ -57,6 +57,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=278s",
+        "videoId": "rjmj1xH5Y1w",
+        "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 400
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=JROvTLnWPPk",
         "videoId": "JROvTLnWPPk",
         "title": "호랑이  |  고려대학교 응원단 온라인 응원 OT",
@@ -64,8 +74,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=WLwifYE-jYY",
         "videoId": "WLwifYE-jYY",
         "title": "2017 고연전 응원 신곡 - 호랑이  (2017 고려대학교 응원단 안암응원OT)",
@@ -73,7 +83,7 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=-ey5BJw4lxo",
         "videoId": "-ey5BJw4lxo",
@@ -82,28 +92,19 @@
         "attributionText": ""
       },
       {
-        "rank": 4,
+        "rank": 5,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=1PInH8ROFRg",
         "videoId": "1PInH8ROFRg",
         "title": "'꿇어라 연세 + 연세치킨 + 호랑이' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
-      },
-      {
-        "rank": 5,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w",
-        "videoId": "rjmj1xH5Y1w",
-        "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-        "attributionText": ""
       }
     ],
     "relationships": [],
-    "revision": 2,
+    "revision": 3,
     "createdAt": "2026-12-17T00:00:00.000Z",
-    "updatedAt": "2026-12-17T19:43:47.073Z",
+    "updatedAt": "2026-12-17T20:10:26.551Z",
     "descriptionStatus": "draft"
   }
 }

@@ -56,6 +56,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=s5bs6r71wns&t=130s",
+        "videoId": "s5bs6r71wns",
+        "title": "2024, 들어라 보아라 그리고 기억하라 '들보기 + 민족의 아리아 + 자유의 불꽃' 축제 IPSELENTI 입실렌티 4k 60p 고대 Korea University @녹지운동장",
+        "channelName": "Cheerss 치얼쓰",
+        "attributionText": "",
+        "endSeconds": 272
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=y2ePCYfTcGk",
         "videoId": "y2ePCYfTcGk",
         "title": "2024년 대박 신곡 '자유의 불꽃' 소개영상 | 고려대학교 응원단 X KUBS",
@@ -63,8 +73,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=XQKW0sr9lRM&t=169s",
         "videoId": "XQKW0sr9lRM",
         "title": "2024 신곡 '자유의 불꽃' 고려대학교 응원단 '석탑' 신입생 응원 OT 오리엔테이션 4k 60p 고대 Korea University @화정체육관",
@@ -72,28 +82,19 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=JOF_qxe4qPI",
         "videoId": "JOF_qxe4qPI",
         "title": "2024 고려대학교 응원 OT | “자유의 불꽃” 다시보기🐯",
         "channelName": "고려대학교 교육TV방송국 KUTV",
         "attributionText": ""
-      },
-      {
-        "rank": 4,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=s5bs6r71wns&t=130s",
-        "videoId": "s5bs6r71wns",
-        "title": "2024, 들어라 보아라 그리고 기억하라 '들보기 + 민족의 아리아 + 자유의 불꽃' 축제 IPSELENTI 입실렌티 4k 60p 고대 Korea University @녹지운동장",
-        "channelName": "Cheerss 치얼쓰",
-        "attributionText": ""
       }
     ],
     "relationships": [],
-    "revision": 1,
+    "revision": 2,
     "createdAt": "2026-12-18T00:00:00.000Z",
-    "updatedAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-17T20:10:26.616Z",
     "descriptionStatus": "draft"
   }
 }

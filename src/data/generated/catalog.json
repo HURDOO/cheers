@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "releaseId": "20261217T195855009Z-170ede8a57",
-  "generatedAt": "2026-12-17T19:58:55.009Z",
+  "releaseId": "20261217T201033433Z-aba4777900",
+  "generatedAt": "2026-12-17T20:10:33.433Z",
   "organizations": [
     {
       "id": "doosan-bears",
@@ -1364,19 +1364,20 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=pwB98zVWn5w",
-          "videoId": "pwB98zVWn5w",
-          "title": "붉은 노을  |  고려대학교 응원단 온라인 응원 OT",
-          "channelName": "고려대학교 응원단",
-          "attributionText": ""
-        },
-        {
-          "rank": 2,
-          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=R57kRw9i5Ww&t=11s",
           "videoId": "R57kRw9i5Ww",
           "title": "[2026 고려대/연세대 합동응원전] 붉은 노을 (KU) vs 토요일은 밤이 좋아 (YU) - 2026 상반기 고려대/연세대 합동응원OT #고려대학교 #연세대학교 #합응",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 145
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=pwB98zVWn5w",
+          "videoId": "pwB98zVWn5w",
+          "title": "붉은 노을  |  고려대학교 응원단 온라인 응원 OT",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -1408,8 +1409,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "ab99b470d25f93104aba598d06cae65d449390db5c3f1ed202352f0ff1b60a02"
+      "sourceRevision": 4,
+      "contentHash": "003ed3d2252db41b2dc5b862a2877def254609fb32dc88e4a57ec8275c0883ec"
     },
     {
       "id": "korea-university-cancan",
@@ -1475,6 +1476,15 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=5vrOE6MqYds&t=250s",
+          "videoId": "5vrOE6MqYds",
+          "title": "'KOREA 코리아 +' 너 그리고 나 + 캉캉  I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": ""
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=0iDtpz3-oJE",
           "videoId": "0iDtpz3-oJE",
           "title": "캉캉  |  고려대학교 응원단 온라인 응원 OT",
@@ -1482,21 +1492,12 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=KKM4JqTgYlE",
           "videoId": "KKM4JqTgYlE",
           "title": "캉캉 - [고려대학교 응원단 온라인 응원OT]",
           "channelName": "고려대학교 응원단",
-          "attributionText": ""
-        },
-        {
-          "rank": 3,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=5vrOE6MqYds",
-          "videoId": "5vrOE6MqYds",
-          "title": "'KOREA 코리아 +' 너 그리고 나 + 캉캉  I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
         {
@@ -1519,8 +1520,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 2,
-      "contentHash": "0cb27ea4f2915d2d34c5d3f4f7c3128b942e3edc422757acbd9d81e905ec5f1d"
+      "sourceRevision": 3,
+      "contentHash": "6e6999e55922e3817006751957c18eda283326fba8aaa5bf99d7feee202f3ada"
     },
     {
       "id": "korea-university-champs-elysees",
@@ -1578,6 +1579,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=16s",
+          "videoId": "rjmj1xH5Y1w",
+          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 165
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=HqTxg0K6Uus",
           "videoId": "HqTxg0K6Uus",
           "title": "샹젤리제  |  고려대학교 응원단 온라인 응원 OT",
@@ -1585,20 +1596,11 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=pZnAKBeS46w&t=178s",
           "videoId": "pZnAKBeS46w",
           "title": "[2026 고려대 응원OT] 봉쥬르~ 너도 나도 룰루랄라 '샹젤리제' + 'Go100' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT #봉지응원 [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 3,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=16s",
-          "videoId": "rjmj1xH5Y1w",
-          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -1627,8 +1629,8 @@
           "targetId": "joe-dassin-les-champs-elysees"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "26b333be2cf0234499c765521351c9a2795fb27886a12c813cfbf5e32e943b9f"
+      "sourceRevision": 6,
+      "contentHash": "dae3f5e9ca9aaf94459d354b6a68aea72d6e319c3dfe55077599e95576249591"
     },
     {
       "id": "korea-university-chamsaega",
@@ -1790,6 +1792,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=586s",
+          "videoId": "xhIL1LbkMIQ",
+          "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 760
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=_o9U9I-8l3U",
           "videoId": "_o9U9I-8l3U",
           "title": "청춘예찬  |  고려대학교 응원단 온라인 응원 OT",
@@ -1797,8 +1809,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=2NMarORt_ug",
           "videoId": "2NMarORt_ug",
           "title": "[ELISE LIVE] 아! 아름다운 사랑, 낭만이 되어라! '청춘예찬' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 [4k60p]",
@@ -1806,20 +1818,11 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=tKGUwBqnSrY&t=354s",
           "videoId": "tKGUwBqnSrY",
           "title": "[4k / 2026 고려대 하반기 응원OT] 기수부 YT 레파토리 응원 풀버전 '퍼포먼스 + 영원하라 + 청춘예찬 +백야 + Young Tigers 영타이거즈 #YT",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 4,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=586s",
-          "videoId": "xhIL1LbkMIQ",
-          "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -1834,8 +1837,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 4,
-      "contentHash": "e12345d2d0aec5013012ffa5db80c6acafd065941df59242b3dcf606f84630ed"
+      "sourceRevision": 5,
+      "contentHash": "b98ebd94cc5ccb0cb46b880e768152cffc3e52638563cd34540d0a2433f856c4"
     },
     {
       "id": "korea-university-chulsapyo",
@@ -2220,6 +2223,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=10s",
+          "videoId": "xhIL1LbkMIQ",
+          "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 66
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=Nbhy6JrXW7E",
           "videoId": "Nbhy6JrXW7E",
           "title": "응원의 노래  |  고려대학교 응원단 온라인 응원 OT",
@@ -2227,20 +2240,11 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=e8PIfcjNhF0&t=180s",
           "videoId": "e8PIfcjNhF0",
           "title": "[2026 고려대 응원OT] 1부 응원단장 풀버전 '입장+응원의 노래+엘리제+석탑+무인도+고연가+포에버' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 3,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=10s",
-          "videoId": "xhIL1LbkMIQ",
-          "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -2264,8 +2268,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "7605263f989e8c1597f48b618991041bf66e9658dff51c4d6e5d503898471cd7"
+      "sourceRevision": 4,
+      "contentHash": "2fed874d3eda9f74db282a5155a02cb0f53a4afd5a113020f8329fb5301293d4"
     },
     {
       "id": "korea-university-forever",
@@ -2455,19 +2459,19 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=BW9pzp2WBYs",
-          "videoId": "BW9pzp2WBYs",
-          "title": "Go!100!  |  고려대학교 응원단 온라인 응원 OT",
-          "channelName": "고려대학교 응원단",
+          "sourceUrl": "https://www.youtube.com/watch?v=pZnAKBeS46w&t=334s",
+          "videoId": "pZnAKBeS46w",
+          "title": "[2026 고려대 응원OT] 봉쥬르~ 너도 나도 룰루랄라 '샹젤리제' + 'Go100' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT #봉지응원 [4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
         {
           "rank": 2,
           "role": "featured-field",
-          "sourceUrl": "https://www.youtube.com/watch?v=pZnAKBeS46w&t=334s",
-          "videoId": "pZnAKBeS46w",
-          "title": "[2026 고려대 응원OT] 봉쥬르~ 너도 나도 룰루랄라 '샹젤리제' + 'Go100' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT #봉지응원 [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "sourceUrl": "https://www.youtube.com/watch?v=BW9pzp2WBYs",
+          "videoId": "BW9pzp2WBYs",
+          "title": "Go!100!  |  고려대학교 응원단 온라인 응원 OT",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -2504,8 +2508,8 @@
           "targetId": "pachelbel-canon-in-d"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "e96eb0660dca9624eb5a1bfd2841d7b204d591f7a11a81ed2d9d1719e506526a"
+      "sourceRevision": 6,
+      "contentHash": "3529c9585eba5030fe1856fec096c6eb6167f87ee5fb967e8d21d02ef532442f"
     },
     {
       "id": "korea-university-godaereul-binnaerira",
@@ -2743,6 +2747,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=0rEta6lXq6M&t=1078s",
+          "videoId": "0rEta6lXq6M",
+          "title": "[합동응원OT D-DAY] 고뽕 & 응원 1발 장전. 2026 하반기 서울 응원OT 3부 판쓸이 #1 - #고려대응원가 #고연전 #응원OT",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 1252
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=0hoS4tD3INs",
           "videoId": "0hoS4tD3INs",
           "title": "고연가-고대를 사랑하라  |  고려대학교 응원단 온라인 응원 OT",
@@ -2750,20 +2764,11 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=JjGJ-Xg4Ao4&t=216s",
           "videoId": "JjGJ-Xg4Ao4",
           "title": "[2026 고려대 응원OT] 거치른 벌판으로, 달려가자 으쌰라 으쌰! '젊은 그대 + 고연가 고대를 사랑하라' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 3,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=0rEta6lXq6M&t=1078s",
-          "videoId": "0rEta6lXq6M",
-          "title": "[합동응원OT D-DAY] 고뽕 & 응원 1발 장전. 2026 하반기 서울 응원OT 3부 판쓸이 #1 - #고려대응원가 #고연전 #응원OT",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -2792,8 +2797,8 @@
           "targetId": "yiruma-kiss-the-rain"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "6cc96f5b45a2862d85fefa13dfa4cb19a0fc07fbc2adef9d900ed423e79e0f57"
+      "sourceRevision": 6,
+      "contentHash": "911ef7b753fec960e7d8e1acc32b8b17b503d14b21e2b77b3e7a59bd23d27fa9"
     },
     {
       "id": "korea-university-goraesanyang",
@@ -2936,19 +2941,20 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=BD4GSGsE9FQ",
-          "videoId": "BD4GSGsE9FQ",
-          "title": "하늘이여  |  고려대학교 응원단 온라인 응원 OT",
-          "channelName": "고려대학교 응원단",
-          "attributionText": ""
-        },
-        {
-          "rank": 2,
-          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=a2tIQSqaCWA&t=3s",
           "videoId": "a2tIQSqaCWA",
           "title": "[2026 고려대 입실렌티] 녹지운동장을 붉게 채운 2부 기수부 응원 '하늘이여 + 화려 피어난 함성 + 영원하라 + Young Tigers 영타이거즈 #입실렌티 #YT  [4K]",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 130
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=BD4GSGsE9FQ",
+          "videoId": "BD4GSGsE9FQ",
+          "title": "하늘이여  |  고려대학교 응원단 온라인 응원 OT",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -2976,8 +2982,8 @@
           "targetId": "duo-orientango-pasion-triste"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "dd73b69a5abff1220491876d229c939edd023fb6339a00fa8519fa2429d7767c"
+      "sourceRevision": 6,
+      "contentHash": "458dd10e798873e0d4aa712e754711f08736ace627585cf2210906171253e5ed"
     },
     {
       "id": "korea-university-hodeulgap",
@@ -3061,19 +3067,19 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=DqlIzRCP0B8",
-          "videoId": "DqlIzRCP0B8",
-          "title": "호들甲  |  고려대학교 응원단 온라인 응원 OT",
-          "channelName": "고려대학교 응원단",
+          "sourceUrl": "https://www.youtube.com/watch?v=A1PtntjnVM0&t=162s",
+          "videoId": "A1PtntjnVM0",
+          "title": "[2026 고려대 응원OT] Everybody Say! '예예예 + 호들갑'  #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
         {
           "rank": 2,
           "role": "featured-field",
-          "sourceUrl": "https://www.youtube.com/watch?v=A1PtntjnVM0&t=162s",
-          "videoId": "A1PtntjnVM0",
-          "title": "[2026 고려대 응원OT] Everybody Say! '예예예 + 호들갑'  #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "sourceUrl": "https://www.youtube.com/watch?v=DqlIzRCP0B8",
+          "videoId": "DqlIzRCP0B8",
+          "title": "호들甲  |  고려대학교 응원단 온라인 응원 OT",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -3096,8 +3102,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "1269c210f9322348600599b478c152a64bb93ac473c4ada75da2fa1e481d8153"
+      "sourceRevision": 4,
+      "contentHash": "c8f3eaa2778c9ee38433a35808298258c9c50c4d421321f4e3eae8d2d9714664"
     },
     {
       "id": "korea-university-horangi",
@@ -3153,6 +3159,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=278s",
+          "videoId": "rjmj1xH5Y1w",
+          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 400
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=JROvTLnWPPk",
           "videoId": "JROvTLnWPPk",
           "title": "호랑이  |  고려대학교 응원단 온라인 응원 OT",
@@ -3160,8 +3176,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=WLwifYE-jYY",
           "videoId": "WLwifYE-jYY",
           "title": "2017 고연전 응원 신곡 - 호랑이  (2017 고려대학교 응원단 안암응원OT)",
@@ -3169,7 +3185,7 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=-ey5BJw4lxo",
           "videoId": "-ey5BJw4lxo",
@@ -3178,27 +3194,18 @@
           "attributionText": ""
         },
         {
-          "rank": 4,
+          "rank": 5,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=1PInH8ROFRg",
           "videoId": "1PInH8ROFRg",
           "title": "'꿇어라 연세 + 연세치킨 + 호랑이' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
-        },
-        {
-          "rank": 5,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w",
-          "videoId": "rjmj1xH5Y1w",
-          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
         }
       ],
       "relationships": [],
-      "sourceRevision": 2,
-      "contentHash": "e91cf05b13017f93e215a32bcfd2bb3325da0437d2a1e6b2650f4d7a816eb6bb"
+      "sourceRevision": 3,
+      "contentHash": "a9da39a87459d22cbf644039c21c63bf516fca7b0da661b2dba8a70b4dfce7c4"
     },
     {
       "id": "korea-university-hwaryeo-pieonan-hamseong",
@@ -3329,6 +3336,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=ORI0ZebruK8&t=737s",
+          "videoId": "ORI0ZebruK8",
+          "title": "[2026 고려대 입실렌티] 3부 응원 전반부_녹지운동장에서 청춘을 노래하다 '청춘예찬 + 백야 + 출사표 + 카운트다운 + 연세치킨 + 입실렌티 + 예예예'#고려대응원가 [4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 905
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=3uO3tsovZd4",
           "videoId": "3uO3tsovZd4",
           "title": "IPSELENTI  |  고려대학교 응원단 온라인 응원 OT",
@@ -3336,8 +3353,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=gOF_WTNzadw",
           "videoId": "gOF_WTNzadw",
           "title": "[ELISE LIVE] 고대 교호 발사! '입실렌티 IPSELENTI' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 #두둠칫 [4k60p]",
@@ -3345,7 +3362,7 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4",
           "videoId": "giZAO5gITu4",
@@ -3354,27 +3371,18 @@
           "attributionText": ""
         },
         {
-          "rank": 4,
+          "rank": 5,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=17T__-S21wI",
           "videoId": "17T__-S21wI",
           "title": "[2022 고연전 응원] '입실렌티' 입실렌티 체이홉 카시코시코시코!  -  고려대학교 응원가 / 주경기장 / 연고전 / 고려대 교호",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
-        },
-        {
-          "rank": 5,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=ORI0ZebruK8&t=737",
-          "videoId": "ORI0ZebruK8",
-          "title": "[2026 고려대 입실렌티] 3부 응원 전반부_녹지운동장에서 청춘을 노래하다 '청춘예찬 + 백야 + 출사표 + 카운트다운 + 연세치킨 + 입실렌티 + 예예예'#고려대응원가 [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "0e53be21f6a68887874dbfa2af9b2865be21d11860655098b2e2fd625a2b2e45"
+      "sourceRevision": 4,
+      "contentHash": "1e67aae6c5213ad70ae4f22785ebcd5f1fe974df32767f6f5b9d9bd2000a0dc4"
     },
     {
       "id": "korea-university-jeolmeun-geudae",
@@ -3430,19 +3438,20 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=3fvbwSs--O4",
-          "videoId": "3fvbwSs--O4",
-          "title": "젊은 그대  |  고려대학교 응원단 온라인 응원 OT",
-          "channelName": "고려대학교 응원단",
-          "attributionText": ""
-        },
-        {
-          "rank": 2,
-          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=JjGJ-Xg4Ao4&t=108s",
           "videoId": "JjGJ-Xg4Ao4",
           "title": "[2026 고려대 응원OT] 거치른 벌판으로, 달려가자 으쌰라 으쌰! '젊은 그대 + 고연가 고대를 사랑하라' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 216
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=3fvbwSs--O4",
+          "videoId": "3fvbwSs--O4",
+          "title": "젊은 그대  |  고려대학교 응원단 온라인 응원 OT",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -3474,8 +3483,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "6f73be92337ab996bc0c729c2b7ed8a6effa47b68031c0f8f66b5fb5a45e0402"
+      "sourceRevision": 4,
+      "contentHash": "b523ac675113d0d2fa71aab9d14b11bf1904927823a3f7630e6d356073b01506"
     },
     {
       "id": "korea-university-jiya-ui-hamseong",
@@ -3537,19 +3546,20 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=umGBzyyklyE",
-          "videoId": "umGBzyyklyE",
-          "title": "지야의 함성 | 고려대학교 응원단 온라인 응원 OT",
-          "channelName": "고려대학교 응원단",
-          "attributionText": ""
-        },
-        {
-          "rank": 2,
-          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=T4xjd-GvwUM&t=124s",
           "videoId": "T4xjd-GvwUM",
           "title": "[4k / 2026 고려대 하반기 응원OT] 1부 하이라이트 '고래사냥 + 지야의 함성 +화려  + 포에버 FOREVER + 민족의 아리아'  #고려대응원가 #응원OT #고연전",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 237
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=umGBzyyklyE",
+          "videoId": "umGBzyyklyE",
+          "title": "지야의 함성 | 고려대학교 응원단 온라인 응원 OT",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -3586,8 +3596,8 @@
           "targetId": "matvey-blanter-katyusha"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "fab477dfe261f4e3f3a75a86b0a357350633f10ffad6416a36e6e726fb75bdaa"
+      "sourceRevision": 6,
+      "contentHash": "af528873695e0bf7a558e21963e4cee89e7b45eb66d2afd47d3e9560ad112ddd"
     },
     {
       "id": "korea-university-k-o-r-e-a",
@@ -3657,6 +3667,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=165s",
+          "videoId": "rjmj1xH5Y1w",
+          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 278
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=LayccNNj_k0",
           "videoId": "LayccNNj_k0",
           "title": "KOREA  |  고려대학교 응원단 온라인 응원 OT",
@@ -3664,8 +3684,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=KgXrobzx2No",
           "videoId": "KgXrobzx2No",
           "title": "K.O.R.E.A ( 2012 대박 신곡 ) - [고려대학교 응원단 온라인 응원OT]",
@@ -3673,20 +3693,11 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=X0PyJ6hftGE&t=898",
           "videoId": "X0PyJ6hftGE",
           "title": "[4k / 2026 고려대 하반기 응원OT] 1부 응원곡 교육 '영원히+들보기+하늘이여+오필승코리아+붉은노을+코리아+go100+카운트다운+입실렌티+우리는고대+쎄쎄쎄",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 4,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w",
-          "videoId": "rjmj1xH5Y1w",
-          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -3701,8 +3712,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "0ba5be129a5b856d405ef80907c9591ebdd35717fb7e25389a7b90b23ac84d04"
+      "sourceRevision": 4,
+      "contentHash": "5e020d3c847c65b51f48d97d969179e05a94e86b46c8f503bcf6d8cd03c0e4fd"
     },
     {
       "id": "korea-university-kkureora-yonsei",
@@ -3970,6 +3981,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=453s",
+          "videoId": "xhIL1LbkMIQ",
+          "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 586
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=u080FPwuuy8",
           "videoId": "u080FPwuuy8",
           "title": "무인도  |  고려대학교 응원단 온라인 응원 OT",
@@ -3977,20 +3998,11 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=e8PIfcjNhF0&t=712s",
           "videoId": "e8PIfcjNhF0",
           "title": "[2026 고려대 응원OT] 1부 응원단장 풀버전 '입장+응원의 노래+엘리제+석탑+무인도+고연가+포에버' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 3,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=453s",
-          "videoId": "xhIL1LbkMIQ",
-          "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -4019,8 +4031,8 @@
           "targetId": "kim-choo-ja-muindo"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "b016db7a2b55b495e232f26eaa1f03c7710a1d344338c92ec67ff54a5522b5d8"
+      "sourceRevision": 6,
+      "contentHash": "86fb6bcd9b1de099d27d1fe735a40bd9f37ba6a8c60ece01a6a5a68989a737d8"
     },
     {
       "id": "korea-university-neo-geurigo-na",
@@ -4084,19 +4096,20 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=HpPuEQgtoI4",
-          "videoId": "HpPuEQgtoI4",
-          "title": "너 그리고 나  |  고려대학교 응원단 온라인 응원 OT",
-          "channelName": "고려대학교 응원단",
-          "attributionText": ""
+          "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4&t=3s",
+          "videoId": "giZAO5gITu4",
+          "title": "[2026 고려대 응원OT] '너 그리고 나 + 입실렌티 IPSELENTI' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 141
         },
         {
           "rank": 2,
           "role": "featured-field",
-          "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4",
-          "videoId": "giZAO5gITu4",
-          "title": "[2026 고려대 응원OT] '너 그리고 나 + 입실렌티 IPSELENTI' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "sourceUrl": "https://www.youtube.com/watch?v=HpPuEQgtoI4",
+          "videoId": "HpPuEQgtoI4",
+          "title": "너 그리고 나  |  고려대학교 응원단 온라인 응원 OT",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -4128,8 +4141,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "cca928abbf8f0cacb3df850647d6d17a06156a2b3ab860bbc3efacc53d0db7e4"
+      "sourceRevision": 4,
+      "contentHash": "a332488ef3251ac87dc7c4dc7e3e7fd42912ddec8df37c7c979103f5f5b4ce80"
     },
     {
       "id": "korea-university-oh-pilseung-korea",
@@ -4281,19 +4294,20 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
-          "sourceUrl": "https://www.youtube.com/watch?v=6b3suzKZ_9w",
-          "videoId": "6b3suzKZ_9w",
-          "title": "레이몽드 서곡 - [고려대학교 응원단 온라인 응원OT]",
-          "channelName": "고려대학교 응원단",
-          "attributionText": ""
-        },
-        {
-          "rank": 2,
-          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=JcHt90Fy86k",
           "videoId": "JcHt90Fy86k",
           "title": "부활한 Ole Ole Ole '레이몽드 서곡' 신입생 응원 OT 오리엔테이션 4k 60p 고대 Korea University @화정체육관",
           "channelName": "Cheerss 치얼쓰",
+          "attributionText": "",
+          "endSeconds": 125
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
+          "sourceUrl": "https://www.youtube.com/watch?v=6b3suzKZ_9w",
+          "videoId": "6b3suzKZ_9w",
+          "title": "레이몽드 서곡 - [고려대학교 응원단 온라인 응원OT]",
+          "channelName": "고려대학교 응원단",
           "attributionText": ""
         },
         {
@@ -4325,8 +4339,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "3daa91e608d5aea58fe227469cebd751486d347dbd286d382d0027e443759c98"
+      "sourceRevision": 4,
+      "contentHash": "f7ba130cb3f6975fe1e743988269132da0b10b6b656b98ea9fd0b1c6ee4bd0a5"
     },
     {
       "id": "korea-university-seoktap",
@@ -4528,6 +4542,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=537s",
+          "videoId": "rjmj1xH5Y1w",
+          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 693
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=54LdboZa0QU",
           "videoId": "54LdboZa0QU",
           "title": "싱글벙글  |  고려대학교 응원단 온라인 응원 OT",
@@ -4535,8 +4559,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=TBgoH8KYqKw&t=180s",
           "videoId": "TBgoH8KYqKw",
           "title": "[2026 고려대 응원OT] 골반이 멈추지 않는 조단장과 함께 '싱글벙글 + 입실렌티 IPSELENTI #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
@@ -4544,7 +4568,7 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=Tbex2Oh9YqM",
           "videoId": "Tbex2Oh9YqM",
@@ -4553,27 +4577,18 @@
           "attributionText": ""
         },
         {
-          "rank": 4,
+          "rank": 5,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=f5C6erLyEwE",
           "videoId": "f5C6erLyEwE",
           "title": "2025 고려대학교 응원OT | 싱글벙글 🐯",
           "channelName": "고려대학교 교육TV방송국 KUTV",
           "attributionText": ""
-        },
-        {
-          "rank": 5,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=537s",
-          "videoId": "rjmj1xH5Y1w",
-          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
         }
       ],
       "relationships": [],
-      "sourceRevision": 6,
-      "contentHash": "b174e95a30a219600e0f800f93d170cb8568f116e147010cbd01eb49cbf6052b"
+      "sourceRevision": 7,
+      "contentHash": "6a72f5fa08ba6f24ef83e102b5a4a537a4212c78cb7caa6c08e25a513ddba063"
     },
     {
       "id": "korea-university-ssesesse",
@@ -4655,6 +4670,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=1364s",
+          "videoId": "YfOihs-VAMM",
+          "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 1464
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=V6A_O5eOJZc",
           "videoId": "V6A_O5eOJZc",
           "title": "쎄쎄쎄  |  고려대학교 응원단 온라인 응원 OT",
@@ -4662,8 +4687,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=qSIfnhQHDvE",
           "videoId": "qSIfnhQHDvE",
           "title": "[2026 고려대 응원OT] 연대는 한물간 철.새! 쉿하고 꿇어라 연.세!  '쎄쎄쎄 + 꿇어라 연세' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
@@ -4671,27 +4696,18 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=O4AfSRKGhYU",
           "videoId": "O4AfSRKGhYU",
           "title": "[2022 합동응원] 흥겹게 신나게 놀려보자 '쎄쎄쎄(KU)' vs 'WOO(YU)'  - 합응 I 고연전 I 연고전",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
-        },
-        {
-          "rank": 4,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=1364",
-          "videoId": "YfOihs-VAMM",
-          "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
         }
       ],
       "relationships": [],
-      "sourceRevision": 3,
-      "contentHash": "623543dcf1d4a2eb5f8adaf6434d6a390630a4c947e8c976e7fa5227fd03b13c"
+      "sourceRevision": 4,
+      "contentHash": "7177517a802432e46e068900aa87114ecb8eabbaf9bdbf9601e28fd3a90823d4"
     },
     {
       "id": "korea-university-swiit",
@@ -4764,6 +4780,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=7PinwU9aktY",
+          "videoId": "7PinwU9aktY",
+          "title": "'쉬잇! + 호들갑 + 예예예 Yeah Yeah Yeah' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 158
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=1MKTPoSmW5U",
           "videoId": "1MKTPoSmW5U",
           "title": "쉬잇!  |  고려대학교 응원단 온라인 응원 OT",
@@ -4771,21 +4797,12 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=A6xVTGgyiPM",
           "videoId": "A6xVTGgyiPM",
           "title": "쉬잇~! - [고려대학교 응원단 온라인 응원OT]",
           "channelName": "고려대학교 응원단",
-          "attributionText": ""
-        },
-        {
-          "rank": 3,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=7PinwU9aktY",
-          "videoId": "7PinwU9aktY",
-          "title": "'쉬잇! + 호들갑 + 예예예 Yeah Yeah Yeah' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
         {
@@ -4799,8 +4816,8 @@
         }
       ],
       "relationships": [],
-      "sourceRevision": 2,
-      "contentHash": "a5d5b034eda586d5a6f7d609e78f520f3be286a587dea8156acb49d044f0e35d"
+      "sourceRevision": 3,
+      "contentHash": "1de0b5f3d83dc91672c599c80c3fcd55f2d5f5b51d6c5fa7921a2fb9ce68b7c3"
     },
     {
       "id": "korea-university-urineun-korea",
@@ -4892,6 +4909,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=400s",
+          "videoId": "rjmj1xH5Y1w",
+          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 537
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=A05Mp1fJbvw",
           "videoId": "A05Mp1fJbvw",
           "title": "우리는 고대  |  고려대학교 응원단 온라인 응원 OT (원곡: rock star-슈퍼키드, 60' cardin-글랜체크)",
@@ -4899,8 +4926,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=cc_p_GKSydQ&t=505s",
           "videoId": "cc_p_GKSydQ",
           "title": "[2026 고려대 응원OT] 멘트 포함 '고래사냥+우리는 고대' 새내기 호랑이를 환영하는 부단장 바람 ' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
@@ -4908,20 +4935,11 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=X0PyJ6hftGE&t=1603s",
           "videoId": "X0PyJ6hftGE",
           "title": "[4k / 2026 고려대 하반기 응원OT] 1부 응원곡 교육 '영원히+들보기+하늘이여+오필승코리아+붉은노을+코리아+go100+카운트다운+입실렌티+우리는고대+쎄쎄쎄",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 4,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=400s",
-          "videoId": "rjmj1xH5Y1w",
-          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -4945,8 +4963,8 @@
           "targetId": "glen-check-60s-cardin"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "013ce034313267c776c7b67053c5c79c2ac2dd6dae2b8bbf2a2fb63d5838d496"
+      "sourceRevision": 6,
+      "contentHash": "3e86e157fd0e38b68a54d9bcaf348aa52e677858823f61fe2e63e04908fe043c"
     },
     {
       "id": "korea-university-yeah-yeah-yeah",
@@ -5016,6 +5034,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=183s",
+          "videoId": "YfOihs-VAMM",
+          "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 331
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=0tX2SmbErik",
           "videoId": "0tX2SmbErik",
           "title": "Yeah Yeah Yeah  |  고려대학교 응원단 온라인 응원 OT",
@@ -5023,8 +5051,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=SXRw3ucTgJY",
           "videoId": "SXRw3ucTgJY",
           "title": "[ELISE LIVE] '예예예' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 #주경기장 #예예예 #yeahyeahyeah [4k60p]",
@@ -5032,20 +5060,11 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=A1PtntjnVM0&t=3s",
           "videoId": "A1PtntjnVM0",
           "title": "[2026 고려대 응원OT] Everybody Say! '예예예 + 호들갑'  #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-          "attributionText": ""
-        },
-        {
-          "rank": 4,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=183s",
-          "videoId": "YfOihs-VAMM",
-          "title": "2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k",
           "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         },
@@ -5065,8 +5084,8 @@
           "targetId": "no-brain-rock-it-rocket"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "4eb8699c5888a634f5ba4e1848dfa6c01b82906c5c81e95fb684bac2fb0bbec5"
+      "sourceRevision": 6,
+      "contentHash": "6cec2f5787fb1366f674a42262b9c68a410fdd49f60c6e2bbef683f26d2549f8"
     },
     {
       "id": "korea-university-yeongwonhara",
@@ -5309,6 +5328,16 @@
         {
           "rank": 1,
           "role": "official-or-lyrics",
+          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=807s",
+          "videoId": "rjmj1xH5Y1w",
+          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+          "attributionText": "",
+          "endSeconds": 933
+        },
+        {
+          "rank": 2,
+          "role": "featured-field",
           "sourceUrl": "https://www.youtube.com/watch?v=LjuI4oTIaPg",
           "videoId": "LjuI4oTIaPg",
           "title": "연세치킨  |  고려대학교 응원단 온라인 응원 OT",
@@ -5316,8 +5345,8 @@
           "attributionText": ""
         },
         {
-          "rank": 2,
-          "role": "featured-field",
+          "rank": 3,
+          "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=5661QCeauWE&t=325s",
           "videoId": "5661QCeauWE",
           "title": "[2026 고려대 응원OT] 참새몬 잡는 호돌몬! '참새가 (2025신곡) + 연세치킨' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
@@ -5325,7 +5354,7 @@
           "attributionText": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=YfOihs-VAMM&t=1096s",
           "videoId": "YfOihs-VAMM",
@@ -5334,21 +5363,12 @@
           "attributionText": ""
         },
         {
-          "rank": 4,
+          "rank": 5,
           "role": "additional",
           "sourceUrl": "https://www.youtube.com/watch?v=eQF797kE5E8",
           "videoId": "eQF797kE5E8",
           "title": "2025 고려대 x 연세대 합동응원 OT | 연세치킨 🐯",
           "channelName": "고려대학교 교육TV방송국 KUTV",
-          "attributionText": ""
-        },
-        {
-          "rank": 5,
-          "role": "additional",
-          "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w&t=813s",
-          "videoId": "rjmj1xH5Y1w",
-          "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
-          "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
           "attributionText": ""
         }
       ],
@@ -5358,8 +5378,8 @@
           "targetId": "eruption-one-way-ticket"
         }
       ],
-      "sourceRevision": 5,
-      "contentHash": "488689108d73b669e8ba21f4e537c22e91e53eaa5ba3a4207a529112cffd9f48"
+      "sourceRevision": 6,
+      "contentHash": "5399b493ba461f6882846f16e0b18215ed8e1a973518c62e37ed7171418a93e5"
     },
     {
       "id": "korea-university-young-tigers",

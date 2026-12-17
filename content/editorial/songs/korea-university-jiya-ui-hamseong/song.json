@@ -63,19 +63,20 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
-        "sourceUrl": "https://www.youtube.com/watch?v=umGBzyyklyE",
-        "videoId": "umGBzyyklyE",
-        "title": "지야의 함성 | 고려대학교 응원단 온라인 응원 OT",
-        "channelName": "고려대학교 응원단",
-        "attributionText": ""
-      },
-      {
-        "rank": 2,
-        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=T4xjd-GvwUM&t=124s",
         "videoId": "T4xjd-GvwUM",
         "title": "[4k / 2026 고려대 하반기 응원OT] 1부 하이라이트 '고래사냥 + 지야의 함성 +화려  + 포에버 FOREVER + 민족의 아리아'  #고려대응원가 #응원OT #고연전",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 237
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=umGBzyyklyE",
+        "videoId": "umGBzyyklyE",
+        "title": "지야의 함성 | 고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
         "attributionText": ""
       },
       {
@@ -112,9 +113,9 @@
         "targetId": "matvey-blanter-katyusha"
       }
     ],
-    "revision": 5,
+    "revision": 6,
     "createdAt": "2026-09-05T06:15:38.122Z",
-    "updatedAt": "2026-12-17T19:43:47.041Z",
+    "updatedAt": "2026-12-17T20:10:26.565Z",
     "descriptionStatus": "draft"
   }
 }

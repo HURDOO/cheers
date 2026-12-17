@@ -58,6 +58,16 @@
       {
         "rank": 1,
         "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=586s",
+        "videoId": "xhIL1LbkMIQ",
+        "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": "",
+        "endSeconds": 760
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
         "sourceUrl": "https://www.youtube.com/watch?v=_o9U9I-8l3U",
         "videoId": "_o9U9I-8l3U",
         "title": "청춘예찬  |  고려대학교 응원단 온라인 응원 OT",
@@ -65,8 +75,8 @@
         "attributionText": ""
       },
       {
-        "rank": 2,
-        "role": "featured-field",
+        "rank": 3,
+        "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=2NMarORt_ug",
         "videoId": "2NMarORt_ug",
         "title": "[ELISE LIVE] 아! 아름다운 사랑, 낭만이 되어라! '청춘예찬' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 [4k60p]",
@@ -74,20 +84,11 @@
         "attributionText": ""
       },
       {
-        "rank": 3,
+        "rank": 4,
         "role": "additional",
         "sourceUrl": "https://www.youtube.com/watch?v=tKGUwBqnSrY&t=354s",
         "videoId": "tKGUwBqnSrY",
         "title": "[4k / 2026 고려대 하반기 응원OT] 기수부 YT 레파토리 응원 풀버전 '퍼포먼스 + 영원하라 + 청춘예찬 +백야 + Young Tigers 영타이거즈 #YT",
-        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
-        "attributionText": ""
-      },
-      {
-        "rank": 4,
-        "role": "additional",
-        "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=586s",
-        "videoId": "xhIL1LbkMIQ",
-        "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
         "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
         "attributionText": ""
       },
@@ -102,9 +103,9 @@
       }
     ],
     "relationships": [],
-    "revision": 4,
+    "revision": 5,
     "createdAt": "2026-09-05T06:15:38.174Z",
-    "updatedAt": "2026-12-17T19:43:47.035Z",
+    "updatedAt": "2026-12-17T20:10:26.522Z",
     "descriptionStatus": "draft"
   }
 }
