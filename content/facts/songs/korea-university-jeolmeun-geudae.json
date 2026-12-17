@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-jeolmeun-geudae",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-jeolmeun-geudae/research.md",
+  "year": 1985,
+  "tags": [
+    "전통곡",
+    "가요 원곡",
+    "원가사"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "젊은 그대",
+    "artist": "김수철",
+    "note": "응원단 공식 영상 설명이 원곡을 김수철 〈젊은 그대〉로 적는다. 가사는 원곡 그대로이고 ‘(고대!)’ 구호와 ‘으쌰라 으쌰’ 추임새를 더해 부른다",
+    "sources": [
+      "yt-3fvbwSs--O4"
+    ]
+  },
+  "rows": [
+    {
+      "label": "사용 시작",
+      "value": "1985 — 응원단 촬영팀 영상 설명 ‘1985년부터 이어져온’",
+      "verdict": "reported",
+      "sources": [
+        "yt-dCRZw27ptk0"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2026-03-17 신입생 응원OT(곡 교육 + 본곡) · 2024 고연전 잠실야구장",
+      "verdict": "verified",
+      "sources": [
+        "yt-JjGJ-Xg4Ao4",
+        "yt-dCRZw27ptk0"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2010년대 중반부터 2019년까지 불리지 않다가 2020년 하반기 온라인 응원OT에서 되살아났다는 기록이 있다",
+      "verdict": "reported",
+      "sources": [
+        "namuKuPre2000"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-3fvbwSs--O4",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 젊은 그대  |  고려대학교 응원단 온라인 응원 OT",
+      "url": "https://www.youtube.com/watch?v=3fvbwSs--O4"
+    },
+    {
+      "id": "yt-JjGJ-Xg4Ao4",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [2026 고려대 응원OT] 거치른 벌판으로, 달려가자 으쌰라 으쌰! '젊은 그대 + 고연가 고대를 사랑하라' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+      "url": "https://www.youtube.com/watch?v=JjGJ-Xg4Ao4"
+    },
+    {
+      "id": "yt-dCRZw27ptk0",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 거치른 벌판으로 달려가자! 젊은 고대! 젊은 그대! - 2024 고연전 응원OT  #고려대학교응원단 #고려대응원가 #응원OT #",
+      "url": "https://www.youtube.com/watch?v=dCRZw27ptk0"
+    },
+    {
+      "id": "namuKuPre2000",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2000년대 이전 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2000년대%20이전"
+    }
+  ]
+}

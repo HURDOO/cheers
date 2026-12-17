@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-bulgeun-noeul",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "붉은 노을",
+    "aliases": [
+      "붉은노을"
+    ],
+    "symbolicLines": [
+      "난 너를 사랑해",
+      "이 세상은 너뿐이야"
+    ],
+    "descriptionText": "응원단이 ‘고려대학교 대표 봉지 응원곡’이라고 소개하는 곡으로, 빨간 응원 봉지를 흔들어 관중석을 붉게 물들인다. 응원단장의 시작 멘트도 ‘이곳을 붉게 물들여 보겠습니다! 붉은 노을!’이다.[* 응원단 공식 온라인 응원OT: https://www.youtube.com/watch?v=pwB98zVWn5w]\n\n이문세의 원곡 가사를 그대로 부른다. 언제부터 응원가로 썼는지는 위키도 불확실하다고 적는다. 2013년 응원단 공식 온라인 응원OT에 이미 있고, 2026년에도 신입생 응원OT·입실렌티·합동응원에서 불렀다.[* 나무위키 고려대학교/응원가(연대 미상): https://d.namu.moe/w/고려대학교/응원가][* 2013 공식 온라인 응원OT: https://www.youtube.com/watch?v=LnJ0dRXV8jw][* 2026 상반기 합동응원: https://www.youtube.com/watch?v=R57kRw9i5Ww]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "붉게 물든 노을 바라보면",
+        "슬픈 그대 얼굴 생각이 나",
+        "고개 숙이네 눈물 흘러",
+        "아무 말 할 수가 없지만",
+        "",
+        "난 너를 사랑해",
+        "이 세상은 너뿐이야",
+        "소리쳐 부르지만",
+        "저 대답 없는 노을만 붉게 타는데",
+        "",
+        "[간주]",
+        "",
+        "붉게 물든 노을 바라보면",
+        "슬픈 그대 얼굴 생각이 나",
+        "고개 숙이네 눈물 흘러",
+        "아무 말 할 수가 없지만",
+        "",
+        "난 너를 사랑해",
+        "이 세상은 너뿐이야",
+        "소리쳐 부르지만",
+        "저 대답 없는 노을만 붉게 타는데",
+        "×3"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "미상(2013 공식 온라인 응원OT에 있음)"
+      },
+      {
+        "label": "원곡",
+        "value": "이문세 〈붉은 노을〉 · 가사 그대로"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티 · 합동응원(봉지응원)"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=pwB98zVWn5w",
+        "videoId": "pwB98zVWn5w",
+        "title": "붉은 노을  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=R57kRw9i5Ww&t=11s",
+        "videoId": "R57kRw9i5Ww",
+        "title": "[2026 고려대/연세대 합동응원전] 붉은 노을 (KU) vs 토요일은 밤이 좋아 (YU) - 2026 상반기 고려대/연세대 합동응원OT #고려대학교 #연세대학교 #합응",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=1R5jFoOOrHQ&t=255s",
+        "videoId": "1R5jFoOOrHQ",
+        "title": "[2026 고려대 응원OT] 2026 대박신곡 '오 필승 코리아' & 붉은 노을 #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT #봉지응원 [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=MtsccoBG0DM",
+        "videoId": "MtsccoBG0DM",
+        "title": "2025 고려대학교 응원OT | 붉은 노을 🐯",
+        "channelName": "고려대학교 교육TV방송국 KUTV",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=LnJ0dRXV8jw",
+        "videoId": "LnJ0dRXV8jw",
+        "title": "붉은노을 - [고려대학교 응원단 온라인 응원OT]",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.057Z",
+    "descriptionStatus": "draft"
+  }
+}

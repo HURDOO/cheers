@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-jayu-ui-bulkkot",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-jayu-ui-bulkkot/research.md",
+  "year": 2024,
+  "tags": [
+    "대박 신곡",
+    "게임 음악 원곡"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "Operation Phoenix",
+    "artist": "Crowne",
+    "note": "응원단 공식 소개 영상 설명이 원곡을 표기한다",
+    "sources": [
+      "yt-y2ePCYfTcGk"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2024-03-12 신입생 응원OT",
+      "verdict": "verified",
+      "sources": [
+        "yt-XQKW0sr9lRM",
+        "yt-JOF_qxe4qPI"
+      ]
+    },
+    {
+      "label": "최근 확인",
+      "value": "2024-05-25 입실렌티 — 이후 응원OT·고연전 목록에서는 찾지 못함",
+      "verdict": "reported",
+      "sources": [
+        "yt-s5bs6r71wns"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2024년 9월 응원단 촬영팀의 ‘2024년 기준 사용 중인 응원가’ 플레이리스트에는 빠져 있다",
+      "verdict": "verified",
+      "sources": [
+        "yt-loKoFegoNU8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-y2ePCYfTcGk",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 2024년 대박 신곡 '자유의 불꽃' 소개영상 | 고려대학교 응원단 X KUBS",
+      "url": "https://www.youtube.com/watch?v=y2ePCYfTcGk"
+    },
+    {
+      "id": "yt-XQKW0sr9lRM",
+      "kind": "fan",
+      "label": "Cheerss 치얼쓰 — 2024 신곡 '자유의 불꽃' 고려대학교 응원단 '석탑' 신입생 응원 OT 오리엔테이션 4k 60p 고대 Korea University @화정체육관",
+      "url": "https://www.youtube.com/watch?v=XQKW0sr9lRM"
+    },
+    {
+      "id": "yt-JOF_qxe4qPI",
+      "kind": "news",
+      "label": "고려대학교 교육TV방송국 KUTV — 2024 고려대학교 응원 OT | “자유의 불꽃” 다시보기🐯",
+      "url": "https://www.youtube.com/watch?v=JOF_qxe4qPI"
+    },
+    {
+      "id": "yt-s5bs6r71wns",
+      "kind": "fan",
+      "label": "Cheerss 치얼쓰 — 2024, 들어라 보아라 그리고 기억하라 '들보기 + 민족의 아리아 + 자유의 불꽃' 축제 IPSELENTI 입실렌티 4k 60p 고대 Korea University @녹지운동장",
+      "url": "https://www.youtube.com/watch?v=s5bs6r71wns"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전 플레이리스트 (대박신곡을 곁들인) (곡별 연도 목록)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    }
+  ]
+}

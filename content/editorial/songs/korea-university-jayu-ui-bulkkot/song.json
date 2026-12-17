@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-jayu-ui-bulkkot",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "자유의 불꽃",
+    "aliases": [
+      "자유의불꽃"
+    ],
+    "symbolicLines": [
+      "",
+      ""
+    ],
+    "descriptionText": "2024년 신입생 응원OT에서 공개된 ‘대박 신곡’이다. 응원단은 KUBS와 함께 소개 영상을 따로 만들었다.[* 응원단 공식 소개 영상: https://www.youtube.com/watch?v=y2ePCYfTcGk][* KUTV 2024 응원OT ‘자유의 불꽃’ 다시보기: https://www.youtube.com/watch?v=JOF_qxe4qPI]\n\n위키에 따르면 응원단장 멘트는 ‘우주를 향한 여러분의 부르짖음은 자유의 이름으로 조국을 빛낼 것입니다’이고, 〈민족의 아리아〉처럼 교정의 호상비문에서 가사 일부를 빌려 왔다.[* 나무위키 2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대]",
+    "lyrics": {
+      "lines": [
+        "누군가 건넨 작은 불씨여",
+        "이곳에 다시금 피어나",
+        "그대가 받은 작은 불씨여",
+        "민족의 환희로 불타올라",
+        "",
+        "그대, 자유의 불꽃이여",
+        "고대를 밝히리라",
+        "불타는 야망의 상징이여",
+        "조국을 빛내리라",
+        "",
+        "[간주]",
+        "",
+        "그대, 자유의 불꽃이여",
+        "고대를 밝히리라",
+        "불타는 야망의 상징이여",
+        "조국을 빛내리라",
+        "",
+        "조국을 빛내리라"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2024 신입생 응원OT"
+      },
+      {
+        "label": "원곡",
+        "value": "Crowne 〈Operation Phoenix〉"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티(2024)"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=y2ePCYfTcGk",
+        "videoId": "y2ePCYfTcGk",
+        "title": "2024년 대박 신곡 '자유의 불꽃' 소개영상 | 고려대학교 응원단 X KUBS",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=XQKW0sr9lRM&t=169s",
+        "videoId": "XQKW0sr9lRM",
+        "title": "2024 신곡 '자유의 불꽃' 고려대학교 응원단 '석탑' 신입생 응원 OT 오리엔테이션 4k 60p 고대 Korea University @화정체육관",
+        "channelName": "Cheerss 치얼쓰",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=JOF_qxe4qPI",
+        "videoId": "JOF_qxe4qPI",
+        "title": "2024 고려대학교 응원 OT | “자유의 불꽃” 다시보기🐯",
+        "channelName": "고려대학교 교육TV방송국 KUTV",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=s5bs6r71wns&t=130s",
+        "videoId": "s5bs6r71wns",
+        "title": "2024, 들어라 보아라 그리고 기억하라 '들보기 + 민족의 아리아 + 자유의 불꽃' 축제 IPSELENTI 입실렌티 4k 60p 고대 Korea University @녹지운동장",
+        "channelName": "Cheerss 치얼쓰",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 1,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-18T00:00:00.000Z",
+    "descriptionStatus": "draft"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-godaereul-binnaerira",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "고연가 - 고대를 빛내리라",
+    "aliases": [
+      "고대를 빛내리라",
+      "고빛",
+      "고연가 세번째 이야기"
+    ],
+    "symbolicLines": [
+      "반짝이는 승리의 별",
+      "고대를 빛내리라"
+    ],
+    "descriptionText": "2011년 〈고연가 - 고대를 사랑하라〉·〈고대를 노래하라〉에 이은 ‘고연가 세 번째 이야기’로, 2024년 고연전 응원OT에서 ‘2024 대박신곡’으로 공개된 짧은 승리 합창이다. 같은 해 9월 9일 세종 응원OT에서도 불러 두 캠퍼스에서 함께 가르쳤다.[* 2024 고연전 응원OT ‘고연가 고대를 빛내리라’: https://www.youtube.com/watch?v=EaiDQR_r4U4][* 2024 세종 응원OT: https://www.youtube.com/watch?v=of6SYEpdWV4]\n\n‘저 하늘에 빛나는 별 이곳에 가득 모아 / 반짝이는 승리의 별 고대를 빛내리라’ 네 줄을 되풀이하는 구조다. 2025 입실렌티에서는 고연가 세 곡을 ‘고연가 3종 세트’로 이어 불렀다.[* 2025 입실렌티 고연가 3종 세트: https://www.youtube.com/watch?v=CMognvKFbHM]\n\n다만 2026년 신입생 응원OT·입실렌티·하반기 응원OT에서 ‘고연가’로 확인된 곡은 모두 〈고대를 노래하라〉나 〈고대를 사랑하라〉였고, 이 곡을 부른 2026년 영상은 찾지 못했다. 지금도 부르는지는 확실하지 않다. 위키는 신형원의 〈터〉를 원곡으로 적고 한화 이글스 〈사랑한다 최강한화〉와 같은 원곡이라고 설명하지만, 음원 대조는 하지 않았다.[* 2026 하반기 응원OT A급 응원곡 풀버전: https://www.youtube.com/watch?v=xhIL1LbkMIQ][* 나무위키 고려대학교/응원가/2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "저 하늘에 빛나는 별",
+        "이곳에 가득 모아",
+        "워어어 워어어",
+        "반짝이는 승리의 별",
+        "고대를 빛내리라",
+        "",
+        "[간주]",
+        "(고대! ×6)",
+        "",
+        "저 하늘에 빛나는 별",
+        "이곳에 가득 모아",
+        "반짝이는 승리의 별",
+        "고대를 빛내리라",
+        "",
+        "워 워워워 워 워워워",
+        "워 워워워 워워워",
+        "반짝이는 승리의 별",
+        "고대를 빛내리라",
+        "×2"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2024 고연전 응원OT"
+      },
+      {
+        "label": "원곡",
+        "value": "신형원 〈터〉로 전해짐"
+      },
+      {
+        "label": "부르는 때",
+        "value": "2024~2025 응원OT · 입실렌티 (2026 미확인)"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=EaiDQR_r4U4",
+        "videoId": "EaiDQR_r4U4",
+        "title": "2024 대박신곡. 고연가 세번째 이야기, ' 고연가 고대를 빛내리라'  -2024 고연전 응원OT  #고려대학교응원단 #고려대응원가 #응원OT #고연가",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=CMognvKFbHM",
+        "videoId": "CMognvKFbHM",
+        "title": "[2025 입실렌티 응원] 고대를 사랑하는 노래. 고연가 3종 세트 I 고연가 고대를 사랑하라 + 고연가 고대를 노래하라 + 고연가 고대를 빛내리라 #고려대응원가 [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=of6SYEpdWV4",
+        "videoId": "of6SYEpdWV4",
+        "title": "2024.09.09 고연전 세종응원OT[고연가(고대를 빛내리라)]",
+        "channelName": "KODA",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=nMKGhwgVvCo",
+        "videoId": "nMKGhwgVvCo",
+        "title": "고연가, 세번째 이야기 '고연가 - 고대를 빛내리라 + 붉은 노을 + KOREA' 고려대학교 2024 하반기 응원 OT 4k 60p 고대 @화정체육관",
+        "channelName": "Cheerss 치얼쓰",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.093Z",
+    "descriptionStatus": "draft"
+  }
+}

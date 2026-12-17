@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-godaereul-binnaerira",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-godaereul-binnaerira/research.md",
+  "year": 2024,
+  "tags": [
+    "고연가",
+    "대박 신곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "터",
+    "artist": "신형원",
+    "note": "위키 기록(한화 〈사랑한다 최강한화〉와 같은 원곡). 음원 대조 전",
+    "sources": [
+      "namuKu2020s",
+      "bugsTeo"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2024 고연전 응원OT — ‘2024 대박신곡, 고연가 세 번째 이야기’",
+      "verdict": "reported",
+      "sources": [
+        "yt-EaiDQR_r4U4"
+      ]
+    },
+    {
+      "label": "세종",
+      "value": "2024-09-09 세종 응원OT",
+      "verdict": "reported",
+      "sources": [
+        "yt-of6SYEpdWV4"
+      ]
+    },
+    {
+      "label": "2026",
+      "value": "신입생 OT · 입실렌티 · 하반기 OT의 고연가 표본에서 이 곡은 확인 안 됨",
+      "verdict": "reported",
+      "sources": [
+        "yt-JMVq-f9d1lE",
+        "yt-0I68AUpqaqc",
+        "yt-xhIL1LbkMIQ"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2011년 고연가 두 곡에 이은 세 번째 고연가로 소개됐다",
+      "verdict": "reported",
+      "sources": [
+        "yt-EaiDQR_r4U4",
+        "yt-nMKGhwgVvCo"
+      ]
+    },
+    {
+      "text": "2025 입실렌티에서 고연가 세 곡을 ‘고연가 3종 세트’로 이어 불렀다. 영상 설명은 세 번째 곡을 ‘고대를 사랑하라 (2024)’로 잘못 적었지만 제목과 해시태그는 ‘빛내리라’다",
+      "verdict": "verified",
+      "sources": [
+        "yt-CMognvKFbHM"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "namuKu2020s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2020년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2020년대"
+    },
+    {
+      "id": "bugsTeo",
+      "kind": "music",
+      "label": "신형원 터 곡 정보·가사",
+      "url": "https://music.bugs.co.kr/track/108884?wl_ref=list_tr_08_ab"
+    },
+    {
+      "id": "yt-EaiDQR_r4U4",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2024 대박신곡 고연가 세번째 이야기 고대를 빛내리라, 설명에 가사·구성",
+      "url": "https://www.youtube.com/watch?v=EaiDQR_r4U4"
+    },
+    {
+      "id": "yt-of6SYEpdWV4",
+      "kind": "fan",
+      "label": "KODA — 2024.09.09 고연전 세종응원OT [고연가(고대를 빛내리라)]",
+      "url": "https://www.youtube.com/watch?v=of6SYEpdWV4"
+    },
+    {
+      "id": "yt-JMVq-f9d1lE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 신입생 응원OT 고연가 & FOREVER(크림슨 두루마기 단장)",
+      "url": "https://www.youtube.com/watch?v=JMVq-f9d1lE"
+    },
+    {
+      "id": "yt-0I68AUpqaqc",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 입실렌티 3부 응원제(고연가 고대를 노래하라 등)",
+      "url": "https://www.youtube.com/watch?v=0I68AUpqaqc"
+    },
+    {
+      "id": "yt-xhIL1LbkMIQ",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 하반기 응원OT 1부 A급 응원곡 풀버전(곡별 연도)",
+      "url": "https://www.youtube.com/watch?v=xhIL1LbkMIQ"
+    },
+    {
+      "id": "yt-nMKGhwgVvCo",
+      "kind": "fan",
+      "label": "Cheerss 치얼쓰 — 고연가, 세번째 이야기 고대를 빛내리라 + 붉은 노을 + KOREA (2024 하반기 응원 OT)",
+      "url": "https://www.youtube.com/watch?v=nMKGhwgVvCo"
+    },
+    {
+      "id": "yt-CMognvKFbHM",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2025 입실렌티 고연가 3종 세트",
+      "url": "https://www.youtube.com/watch?v=CMognvKFbHM"
+    }
+  ]
+}

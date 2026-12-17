@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-horangi",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "호랑이",
+    "aliases": [
+      "우리는 호랑이",
+      "안암골의 호랑이"
+    ],
+    "symbolicLines": [
+      "안암골의 호랑이가 나가신다",
+      "우리는 호! 랑! 이!"
+    ],
+    "descriptionText": "라이프 앤 타임(Life and Time)의 2014년 곡 〈호랑이〉에 고려대 가사를 붙인 동작 응원가다. 2017년 안암 응원OT에서 ‘2017 고연전 응원 신곡’으로 처음 소개됐다.[* 응원단 공식 ‘호랑이’ 온라인 응원OT (원곡 표기): https://www.youtube.com/watch?v=JROvTLnWPPk][* 2017 안암응원OT ‘2017 고연전 응원 신곡 - 호랑이’: https://www.youtube.com/watch?v=WLwifYE-jYY]\n\n1절 가사에 고려대의 다른 응원가 이름이 들어간다. ‘엘리제도 기뻐하는 오늘 밤에’, ‘뱃노래가 울려퍼질 오늘밤에’에서 〈엘리제를 위하여〉와 〈뱃노래〉를 부르고, ‘안암골의 호랑이가 나가신다’ 뒤에 ‘고대 애니멀사운드 발사’ 구호로 관중이 동물 소리를 낸다. 같은 구호는 공식 응원곡 〈KU : the Korea〉에도 나온다.[* 응원단 공식 ‘호랑이’ 가사: https://www.youtube.com/watch?v=JROvTLnWPPk][* 응원단 공식 ‘KU : the Korea’: https://www.youtube.com/watch?v=hhaenpGog1w]\n\n공식 제목은 ‘호랑이’지만 2절 ‘우리는 호! 랑! 이!’ 때문에 현장에서는 ‘우리는 호랑이’로도 부른다. 2025 고연전 안암OT와 2026 하반기 응원OT에서도 〈연세치킨〉과 함께 가르쳤다.[* 2025 고연전 안암응원OT: https://www.youtube.com/watch?v=1PInH8ROFRg][* 2026 하반기 응원OT ‘호랑이 + 연세치킨’: https://www.youtube.com/watch?v=-ey5BJw4lxo]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "엘리제도 기뻐하는 오늘 밤에",
+        "(올라간다 올라간다 아 고대)",
+        "안암골의 호랑이도 춤을 추네",
+        "(올라간다 올라간다 아 고대)",
+        "뱃노래가 울려퍼질 오늘밤에",
+        "(올라간다 올라간다 아 고대)",
+        "안암골의 호랑이가 나가신다",
+        "(고대 애니멀사운드 발사)",
+        "",
+        "우리는 호! 랑! 이! ×4",
+        "",
+        "[간주]",
+        "",
+        "우리는 호! 랑! 이! ×4",
+        "",
+        "우리는 호! 랑! 이! ×4"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2017 고연전 신곡"
+      },
+      {
+        "label": "원곡",
+        "value": "라이프 앤 타임 〈호랑이〉(2014)"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=JROvTLnWPPk",
+        "videoId": "JROvTLnWPPk",
+        "title": "호랑이  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=WLwifYE-jYY",
+        "videoId": "WLwifYE-jYY",
+        "title": "2017 고연전 응원 신곡 - 호랑이  (2017 고려대학교 응원단 안암응원OT)",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=-ey5BJw4lxo",
+        "videoId": "-ey5BJw4lxo",
+        "title": "[4k / 2026 고려대 하반기 응원OT] \"으아~호랑이.들이대!\" 심상치 않은 신입단원이 들어왔다.김흥국과 안암대공.응원곡 교육 '호랑이 + 연세치킨' #응원OT #고려대응원가",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=1PInH8ROFRg",
+        "videoId": "1PInH8ROFRg",
+        "title": "'꿇어라 연세 + 연세치킨 + 호랑이' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=rjmj1xH5Y1w",
+        "videoId": "rjmj1xH5Y1w",
+        "title": "[2026 고려대 입실렌티] 신나는 응원곡만 모아! 2부 응원#3 조단장턴 '샹젤리제 + 코리아 + 호랑이 + 우리는 고대 + 싱글벙글 + 쎄쎄쎄 + 연세치킨 + 입실렌티'[4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 2,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.073Z",
+    "descriptionStatus": "draft"
+  }
+}

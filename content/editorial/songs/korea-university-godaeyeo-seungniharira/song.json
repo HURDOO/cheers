@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-godaeyeo-seungniharira",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "고대여 승리하리라",
+    "aliases": [
+      "우리는 승리하리라"
+    ],
+    "symbolicLines": [
+      "",
+      ""
+    ],
+    "descriptionText": "위키에 따르면 2025년 고연전 응원OT에서 처음 공개된 곡이다. ‘잠깐 넘어져도 다시 일어설 테니 찬란한 오늘을 빛내리라’는 가사와 교훈의 ‘자유’·‘진리’를 담았다.[* 나무위키 2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대][* 교우 동기회 영상 ‘2025년 응원곡 신곡’: https://www.youtube.com/watch?v=-G_iq_lAM6Y]",
+    "lyrics": {
+      "lines": [
+        "워워워 고대고대",
+        "워워워 워워워 고대고대",
+        "워워워 워워워 워워 고대고대",
+        "워워워 워워워 고대고대",
+        "",
+        "우리는 승리하리라",
+        "워워워 고대여 승리하리라",
+        "잠깐 넘어져도 다시 일어설 테니",
+        "찬란한 오늘을 빛내리라",
+        "",
+        "[간주]",
+        "(고대! ×4)",
+        "",
+        "자유를 향하는 우리의 노래",
+        "진리를 향하는 영원한 불꽃",
+        "",
+        "우리는 승리하리라",
+        "워워워 고대여 승리하리라",
+        "잠깐 넘어져도 다시 일어설 테니",
+        "찬란한 오늘을 빛내리라"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2025 고연전 응원OT(위키 기록)"
+      },
+      {
+        "label": "원곡",
+        "value": "미확인"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT(2025)"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=-G_iq_lAM6Y",
+        "videoId": "-G_iq_lAM6Y",
+        "title": "2025년 응원곡 신곡 [고대여 승리하리라]",
+        "channelName": "고대95 동기회",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 1,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-18T00:00:00.000Z",
+    "descriptionStatus": "draft"
+  }
+}

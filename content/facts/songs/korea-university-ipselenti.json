@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-ipselenti",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-ipselenti/research.md",
+  "year": 2013,
+  "tags": [
+    "교호",
+    "창작곡",
+    "두둠칫"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "commissioned",
+    "title": "창작곡",
+    "artist": "엘리제(Elise) · SINS 작사·작곡·편곡",
+    "meta": "2013-10-27 싱글 ‘Ipselenti’ · 2:27",
+    "note": "벅스 앨범·트랙 크레딧",
+    "sources": [
+      "bugsIpselentiAlbum",
+      "bugsIpselentiTrack"
+    ]
+  },
+  "rows": [
+    {
+      "label": "음원",
+      "value": "2013-10-27 엘리제 싱글 ‘Ipselenti’ · 2분 27초",
+      "verdict": "verified",
+      "sources": [
+        "bugsIpselentiAlbum"
+      ]
+    },
+    {
+      "label": "바탕",
+      "value": "교훈(자유·정의·진리)과 교호 ‘입실렌티 체이홉…’",
+      "verdict": "verified",
+      "sources": [
+        "yt-3uO3tsovZd4",
+        "kuSymbols"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2025 고연전 엘리제 라이브 · 2026 신입생 OT · 2026 입실렌티",
+      "verdict": "verified",
+      "sources": [
+        "yt-gOF_WTNzadw",
+        "yt-giZAO5gITu4"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "교훈의 JUSTITIA를 ‘JUSTICE’로 부르고, 교훈에 없는 ‘GOTCHA!’를 넷째 구호로 붙였다",
+      "verdict": "verified",
+      "sources": [
+        "yt-3uO3tsovZd4"
+      ]
+    },
+    {
+      "text": "고대신문은 IPSELENTI가 교호를, 2014년 〈우리는 고대!〉가 승리호를 모티브로 했다고 짝지었다",
+      "verdict": "verified",
+      "sources": [
+        "kunews2014Seungniho"
+      ]
+    },
+    {
+      "text": "‘두둠칫’은 이 곡의 별칭이고 따로 세는 곡이 아니다",
+      "verdict": "verified",
+      "sources": [
+        "bugsIpselentiAlbum",
+        "yt-gOF_WTNzadw"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bugsIpselentiAlbum",
+      "kind": "music",
+      "label": "Bugs 앨범 「Ipselenti」 엘리제(Elise), 2013.10.27",
+      "url": "https://music.bugs.co.kr/album/393084"
+    },
+    {
+      "id": "bugsIpselentiTrack",
+      "kind": "music",
+      "label": "Bugs 트랙 「Ipselenti」 크레딧(SINS 작사·작곡·편곡)",
+      "url": "https://music.bugs.co.kr/track/3245036"
+    },
+    {
+      "id": "yt-3uO3tsovZd4",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — IPSELENTI | 온라인 응원 OT (2020, 가사·교훈·교호 설명)",
+      "url": "https://www.youtube.com/watch?v=3uO3tsovZd4"
+    },
+    {
+      "id": "kuSymbols",
+      "kind": "school",
+      "label": "고려대학교 공식 상징물: 교훈·호랑이",
+      "url": "https://kfrs.korea.ac.kr/koreaSejong/7789/subview.do"
+    },
+    {
+      "id": "yt-gOF_WTNzadw",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [ELISE LIVE] 입실렌티 IPSELENTI 2025 고연전 (#두둠칫)",
+      "url": "https://www.youtube.com/watch?v=gOF_WTNzadw"
+    },
+    {
+      "id": "yt-giZAO5gITu4",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 응원OT 너 그리고 나 + 입실렌티 IPSELENTI",
+      "url": "https://www.youtube.com/watch?v=giZAO5gITu4"
+    },
+    {
+      "id": "kunews2014Seungniho",
+      "kind": "news",
+      "label": "고대신문 「따라해요. 고대인이 외치는 흥겨운 승리호」(2014-10-09)",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=21014"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-oh-pilseung-korea",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "오 필승 코리아",
+    "aliases": [
+      "오필승코리아"
+    ],
+    "symbolicLines": [
+      "오 필승 코리아",
+      "오 오레 오레"
+    ],
+    "descriptionText": "고려대학교 응원단이 2026년 ‘대박신곡’으로 가르친 물결 응원 곡이다. 2026년 3월 17일 신입생 응원OT에서 ‘오 필승 코리아 교육’ 멘트와 ‘물결 응원 연습’을 거쳐 처음 불렀고, 영상 설명은 ‘붉은 물결을 만들어 내는 2026 대박신곡’이라고 적었다.[* 2026 응원OT ‘2026 대박신곡 오 필승 코리아 & 붉은 노을’: https://www.youtube.com/watch?v=1R5jFoOOrHQ]\n\n2026년 5월 22일 입실렌티에서는 1부 마지막 곡이었다. 응원봉지를 든 2만 학우가 ‘돌아온 물결응원’으로 붉은 물결을 만들었고, 영상 설명은 ‘2026 월드컵 축구대표팀의 선전까지 함께 응원’한다고 적었다. 9월 하반기 응원OT 1부 교육곡에도 들어가 정기 고연전 레퍼토리가 됐다.[* 2026 입실렌티 ‘오 필승 코리아’ 물결 응원: https://www.youtube.com/watch?v=BG1KTNd0bhc][* 2026 하반기 응원OT 1부 응원곡 교육: https://www.youtube.com/watch?v=X0PyJ6hftGE]\n\n본문은 원곡 가사를 바꾸지 않고 부른다. 2026 응원OT 영상을 들어 보면 처음부터 끝까지 ‘오 필승 코리아’와 ‘오 오레 오레’만 되풀이하고 고려대 개사는 없다. 2002년 윤도현밴드 록 편곡을 바탕으로 응원단 밴드 엘리제가 라이브로 연주하며, 학교 몫은 대한민국 박수와 기타 간주 때의 파도타기(물결 응원) 연출이다. 위키도 본문 가사는 원곡과 거의 같다고 적는다. 그래서 학교 응원가로 둘지는 이 점을 두고 다시 판단한다.[* 2026 응원OT ‘2026 대박신곡 오 필승 코리아 & 붉은 노을’: https://www.youtube.com/watch?v=1R5jFoOOrHQ][* 나무위키 고려대학교/응원가/2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대]",
+    "lyrics": {
+      "lines": [
+        "오 필승 코리아",
+        "오 필승 코리아",
+        "오 필승 코리아",
+        "오 오레 오레",
+        "×4",
+        "",
+        "[간주]",
+        "",
+        "오 필승 코리아",
+        "오 필승 코리아",
+        "오 필승 코리아",
+        "오 오레 오레",
+        "",
+        "[고대 연호]",
+        "",
+        "오 필승 코리아",
+        "오 필승 코리아",
+        "오 필승 코리아",
+        "오 오레 오레"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2026 신입생 응원OT"
+      },
+      {
+        "label": "원곡",
+        "value": "〈오 필승 코리아〉 윤도현밴드 판 · 가사 그대로"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티 물결 응원"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=1R5jFoOOrHQ",
+        "videoId": "1R5jFoOOrHQ",
+        "title": "[2026 고려대 응원OT] 2026 대박신곡 '오 필승 코리아' & 붉은 노을 #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT #봉지응원 [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=BG1KTNd0bhc",
+        "videoId": "BG1KTNd0bhc",
+        "title": "[2026 고려대 입실렌티] '오 필승 코리아' 붉은 호랑이들의 물결 응원! I 2026 대박신곡 #고려대응원가 #오필승코리아 #월드컵 #대한민국 #응원 #고려대축제 [4k]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=X0PyJ6hftGE&t=474",
+        "videoId": "X0PyJ6hftGE",
+        "title": "[4k / 2026 고려대 하반기 응원OT] 1부 응원곡 교육 '영원히+들보기+하늘이여+오필승코리아+붉은노을+코리아+go100+카운트다운+입실렌티+우리는고대+쎄쎄쎄",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 5,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.050Z",
+    "descriptionStatus": "draft"
+  }
+}

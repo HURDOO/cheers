@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-baekya",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "백야",
+    "aliases": [
+      "白夜"
+    ],
+    "symbolicLines": [
+      "영원한 저 빛처럼",
+      "우리 하나되어"
+    ],
+    "descriptionText": "2023년 3월 10일 신입생 응원OT에서 ‘2023 대박 신곡’으로 처음 공개된 서정적인 합창 응원가다. 열흘 뒤 녹지운동장 합동응원에서 고대신문이 ‘새로운 응원가 백야도 함께 불렀다’고 보도했다.[* 2023 신입생 응원OT ‘백야 (2023 대박 신곡)’: https://www.youtube.com/watch?v=y7rNVPopjAA][* 고대신문 2023-03-20: https://www.kunews.ac.kr/news/articleView.html?idxno=40685]\n\n첫 공개 영상 설명은 곡의 뜻을 ‘어떤 밤이 찾아와도, 우리는 절대 어두워지지 않을 것입니다’라고 풀었다. 야간 입실렌티와 고연전에서 휴대전화 불빛을 흔들며 부르고, 3절 ‘영원한! 고대여! 찬란한! 그대여!’는 응원단 선창을 관중이 따라 한다.[* 첫 공개 영상 설명: https://www.youtube.com/watch?v=y7rNVPopjAA]\n\n나온 해인 2023년 입실렌티에 맞춰 교내 방송국 KUTV가 18개 단과대학 학생이 이어 부르는 영상을 만들었고, 같은 해 응원단 공식 채널의 KUBS 합작 응원가 플레이리스트에도 들어갔다. 위키는 응원단 음악부 엘리제의 자작곡이라고 적지만, 공식 작사·작곡 표기는 아직 확인하지 못했다.[* KUTV 2023 입실렌티 ‘백야’: https://www.youtube.com/watch?v=L2ff-UqAXNo][* KUBS X 고려대학교 응원단 플레이리스트: https://www.youtube.com/watch?v=O3Q_sjGJUpE][* 나무위키 고려대학교/응원가/2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "워어어 워어어",
+        "워어어 워어어",
+        "",
+        "영원한 저 빛처럼",
+        "우리 하나되어",
+        "다시 이곳에서",
+        "우리 함께 할거야",
+        "×2",
+        "",
+        "영원한! (영원한!)",
+        "고대여! (고대여!)",
+        "찬란한! (찬란한!)",
+        "그대여! (그대여!)",
+        "",
+        "워어어 워어어",
+        "워어어 워어어",
+        "",
+        "[간주]",
+        "(고대! ×8)",
+        "",
+        "영원한 저 빛처럼",
+        "우리 하나되어",
+        "다시 이곳에서",
+        "우리 함께 할거야",
+        "×2"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2023 신입생 응원OT"
+      },
+      {
+        "label": "원곡",
+        "value": "창작곡으로 전해짐(엘리제, 공식 표기 미확인)"
+      },
+      {
+        "label": "부르는 때",
+        "value": "입실렌티 · 고연전 · 응원OT"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=y7rNVPopjAA",
+        "videoId": "y7rNVPopjAA",
+        "title": "백야 (2023 대박 신곡) - 2023 고려대학교 신입생 응원OT / 고려대학교 응원단",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=Gl7KCi1WtT8",
+        "videoId": "Gl7KCi1WtT8",
+        "title": "[ELISE LIVE] 지금 이 곳에서 우리 함께 할거야 '백야' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 #백야 [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=rWih6E0c1Kw",
+        "videoId": "rWih6E0c1Kw",
+        "title": "[2026 고려대 응원OT] 별빛처럼 빛나는 그대들 '백야' (2023 응원곡) #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=L2ff-UqAXNo",
+        "videoId": "L2ff-UqAXNo",
+        "title": "[KUTV 2023 입실렌티] 고려대학교 18개 단과대학 학생들이 함께 부르는 '백야'",
+        "channelName": "고려대학교 교육TV방송국 KUTV",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=ORI0ZebruK8",
+        "videoId": "ORI0ZebruK8",
+        "title": "[2026 고려대 입실렌티] 3부 응원 전반부_녹지운동장에서 청춘을 노래하다 '청춘예찬 + 백야 + 출사표 + 카운트다운 + 연세치킨 + 입실렌티 + 예예예'#고려대응원가 [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.038Z",
+    "descriptionStatus": "draft"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-hodeulgap",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "호들갑",
+    "aliases": [
+      "호들甲",
+      "Exaggeration"
+    ],
+    "symbolicLines": [
+      "우리 민족고대 호랑이야",
+      "10점 만점에 10점"
+    ],
+    "descriptionText": "교호 ‘카시코시코시코 칼마시케시케시’를 이에반 폴카 리듬에 얹어 끝없이 되풀이하는 2017년 신곡이다. 응원단은 ‘한 번만 부르면 교호는 절대 잊어버리지 못한다는 그 응원곡’이라고 소개한다.[* 응원단 공식 온라인 응원OT: https://www.youtube.com/watch?v=DqlIzRCP0B8][* 2017 고연전 ‘깨방정 대박신곡’: https://www.youtube.com/watch?v=vZd4yMGejCE]\n\n위키는 전주와 간주에서 보조마이크가 ‘양팔을 모으고 찌르는’ 이른바 ‘모찌’ 동작을 외친다고 적는다. 2026 신입생 응원OT에서도 〈Yeah Yeah Yeah〉에 이어 불렀다.[* 나무위키 2010년대: https://d.namu.moe/w/고려대학교/응원가/2010년대][* 2026 신입생 응원OT: https://www.youtube.com/watch?v=A1PtntjnVM0]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "|:",
+        "우리 민족 고대 호랑이야",
+        "민족의 힘으로 고대 얍",
+        "우리 민족 고대 호랑이야",
+        "호랑이 힘으로 고대 얍",
+        "",
+        "우리 민족 고대 호랑이",
+        "카시코시코시코시코시코시코시코",
+        "우리 민족 고대 호랑이",
+        "칼마시케시케시케시케시케시케시케",
+        "",
+        "카시코시코시코시코시코시코",
+        "칼마시케시케시케시케시케시케시케",
+        "카시코시코시코시코시코시코",
+        "칼마시케시케시케시케시케시케시케",
+        ":|",
+        "",
+        "[간주]",
+        "",
+        "우리 민족 고대 호랑이야",
+        "민족의 힘으로 고대 얍",
+        "우리 민족 고대 호랑이야",
+        "호랑이 힘으로 고대 얍",
+        "",
+        "우리 민족 고대 호랑이",
+        "카시코시코시코시코시코시코시코",
+        "우리 민족 고대 호랑이",
+        "칼마시케시케시케시케시케시케시케",
+        "",
+        "카시코시코시코시코시코시코",
+        "카시코시코시코시코시코시코",
+        "카시코시코시코시",
+        "카시코시코시코시",
+        "카시코시코시코시 코",
+        "",
+        "우리 민족 고대 호랑이야",
+        "민족의 힘으로 고대 얍",
+        "우리 민족 고대 호랑이야",
+        "호랑이 힘으로 고대 얍",
+        "",
+        "카시코시코시코시코시코시코",
+        "칼마시케시케시케시케시케시케시케",
+        "카시코시코시코시코시코시코",
+        "칼마시케시케시케시케시케시케시케"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2017 고연전 신곡"
+      },
+      {
+        "label": "원곡",
+        "value": "〈Ievan polkka〉 · R3hab 〈Tiger〉"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=DqlIzRCP0B8",
+        "videoId": "DqlIzRCP0B8",
+        "title": "호들甲  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=A1PtntjnVM0&t=162s",
+        "videoId": "A1PtntjnVM0",
+        "title": "[2026 고려대 응원OT] Everybody Say! '예예예 + 호들갑'  #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=7PinwU9aktY",
+        "videoId": "7PinwU9aktY",
+        "title": "'쉬잇! + 호들갑 + 예예예 Yeah Yeah Yeah' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=vZd4yMGejCE",
+        "videoId": "vZd4yMGejCE",
+        "title": "2017 고연전 깨방정 대박신곡 -  '호들갑' (고려대학교 응원단)",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.069Z",
+    "descriptionStatus": "draft"
+  }
+}

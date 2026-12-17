@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-godaeyeo-seungniharira",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-godaeyeo-seungniharira/research.md",
+  "year": 2025,
+  "tags": [
+    "대박 신곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "unknown",
+    "title": "원곡 미확인",
+    "note": "위키와 교우 동기회 영상 모두 원곡을 적지 않았다",
+    "sources": [
+      "namuKu2020s",
+      "yt--G_iq_lAM6Y"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2025 고연전 응원OT(위키) — 교우 동기회가 2025-09-04 ‘2025년 응원곡 신곡’으로 영상 게시",
+      "verdict": "reported",
+      "sources": [
+        "namuKu2020s",
+        "yt--G_iq_lAM6Y"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "응원단 촬영팀의 2025~2026 영상 목록과 곡별 타임스탬프에서는 이 곡을 찾지 못했다",
+      "verdict": "reported",
+      "sources": [
+        "yt-X0PyJ6hftGE"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt--G_iq_lAM6Y",
+      "kind": "alumni",
+      "label": "고대95 동기회 — 2025년 응원곡 신곡 [고대여 승리하리라]",
+      "url": "https://www.youtube.com/watch?v=-G_iq_lAM6Y"
+    },
+    {
+      "id": "namuKu2020s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2020년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2020년대"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [4k / 2026 고려대 하반기 응원OT] 1부 응원곡 교육 '영원히+들보기+하늘이여+오필승코리아+붉은노을+코리아+go100+카운트다운+입실렌티+우리는고대+쎄쎄쎄 (곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-neo-geurigo-na",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-neo-geurigo-na/research.md",
+  "yearLabel": "2017 확인",
+  "tags": [
+    "봉지응원",
+    "고백송"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "Mai più così lontano",
+    "artist": "Andrea Bocelli",
+    "meta": "1999 · 앨범 《Sogno》",
+    "note": "응원단 공식 온라인 OT 설명의 원곡 표기",
+    "sources": [
+      "yt-HpPuEQgtoI4",
+      "yt-gBoCjVv5VD4",
+      "bocelliSogno"
+    ]
+  },
+  "rows": [
+    {
+      "label": "가장 이른 영상",
+      "value": "2017-09-12 안암 OT (위키는 2016 신곡으로 적음)",
+      "verdict": "reported",
+      "sources": [
+        "yt-1A80izFULqY",
+        "namuKu2010s"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2025 고연전 안암OT(KOREA·캉캉과) · 2026 신입생 OT(입실렌티와)",
+      "verdict": "verified",
+      "sources": [
+        "yt-5vrOE6MqYds",
+        "yt-giZAO5gITu4"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "공식 설명은 ‘나를 설레게하는 그 사람에게 외쳐볼까요?’라며 고백하는 노래로 소개한다",
+      "verdict": "verified",
+      "sources": [
+        "yt-HpPuEQgtoI4"
+      ]
+    },
+    {
+      "text": "후렴 끝 ‘좋! 아! 해! 요!’, ‘사! 랑! 해! 요!’는 한 글자씩 끊어 외친다",
+      "verdict": "verified",
+      "sources": [
+        "yt-HpPuEQgtoI4"
+      ]
+    },
+    {
+      "text": "응원단 촬영팀의 2024 응원가 라이브 플레이리스트(39곡)에는 빠져 있다",
+      "verdict": "verified",
+      "sources": [
+        "yt-loKoFegoNU8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-HpPuEQgtoI4",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 너 그리고 나 | 온라인 응원 OT (2020, 가사·구성·원곡 표기)",
+      "url": "https://www.youtube.com/watch?v=HpPuEQgtoI4"
+    },
+    {
+      "id": "yt-gBoCjVv5VD4",
+      "kind": "music",
+      "label": "Andrea Bocelli - Mai piu' cosi' lontano (Topic)",
+      "url": "https://www.youtube.com/watch?v=gBoCjVv5VD4"
+    },
+    {
+      "id": "bocelliSogno",
+      "kind": "music",
+      "label": "Andrea Bocelli 공식 Sogno 트랙 목록",
+      "url": "https://andreabocelli.com/it/discografia/sogno/"
+    },
+    {
+      "id": "yt-1A80izFULqY",
+      "kind": "fan",
+      "label": "KODA — 2017.09.12 안암 OT - 너그리고나",
+      "url": "https://www.youtube.com/watch?v=1A80izFULqY"
+    },
+    {
+      "id": "namuKu2010s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2010년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2010년대"
+    },
+    {
+      "id": "yt-5vrOE6MqYds",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2025 고연전 안암응원OT KOREA + 너 그리고 나 + 캉캉",
+      "url": "https://www.youtube.com/watch?v=5vrOE6MqYds"
+    },
+    {
+      "id": "yt-giZAO5gITu4",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 응원OT 너 그리고 나 + 입실렌티 IPSELENTI",
+      "url": "https://www.youtube.com/watch?v=giZAO5gITu4"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전(곡별 연도 목록)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    }
+  ]
+}

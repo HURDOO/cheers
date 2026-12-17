@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-bulgeun-noeul",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-bulgeun-noeul/research.md",
+  "yearLabel": "2013 확인",
+  "tags": [
+    "봉지응원",
+    "가요 원곡",
+    "원가사"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "붉은 노을",
+    "artist": "이문세",
+    "note": "응원단 공식 영상 설명이 원곡을 이문세 〈붉은 노을〉로 적는다. 위키는 반주가 〈나는 가수다〉의 YB·윤하 편곡을 섞은 것이라고 적는다(미확인)",
+    "sources": [
+      "yt-pwB98zVWn5w",
+      "namuKu"
+    ]
+  },
+  "rows": [
+    {
+      "label": "확인된 가장 이른 기록",
+      "value": "2013-04 응원단 공식 온라인 응원OT ‘붉은노을’",
+      "verdict": "verified",
+      "sources": [
+        "yt-LnJ0dRXV8jw"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2026 신입생 응원OT · 상반기 합동응원 · 입실렌티 · 하반기 응원OT",
+      "verdict": "verified",
+      "sources": [
+        "yt-1R5jFoOOrHQ",
+        "yt-R57kRw9i5Ww",
+        "yt-X0PyJ6hftGE"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2026 하반기 응원OT·합동응원 곡 목록은 이 곡만 연도 없이 ‘붉은 노을 (KU)’로 적는다",
+      "verdict": "verified",
+      "sources": [
+        "yt-X0PyJ6hftGE",
+        "yt-YfOihs-VAMM"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-pwB98zVWn5w",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 붉은 노을  |  고려대학교 응원단 온라인 응원 OT",
+      "url": "https://www.youtube.com/watch?v=pwB98zVWn5w"
+    },
+    {
+      "id": "yt-R57kRw9i5Ww",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [2026 고려대/연세대 합동응원전] 붉은 노을 (KU) vs 토요일은 밤이 좋아 (YU) - 2026 상반기 고려대/연세대 합동응원OT #고려대학교 #연세대학교 #합응",
+      "url": "https://www.youtube.com/watch?v=R57kRw9i5Ww"
+    },
+    {
+      "id": "yt-1R5jFoOOrHQ",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [2026 고려대 응원OT] 2026 대박신곡 '오 필승 코리아' & 붉은 노을 #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT #봉지응원 [4K]",
+      "url": "https://www.youtube.com/watch?v=1R5jFoOOrHQ"
+    },
+    {
+      "id": "yt-LnJ0dRXV8jw",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 붉은노을 - [고려대학교 응원단 온라인 응원OT]",
+      "url": "https://www.youtube.com/watch?v=LnJ0dRXV8jw"
+    },
+    {
+      "id": "namuKu",
+      "kind": "wiki",
+      "label": "고려대학교/응원가(개요·연대 미상 곡)",
+      "url": "https://d.namu.moe/w/고려대학교/응원가"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [4k / 2026 고려대 하반기 응원OT] 1부 응원곡 교육 '영원히+들보기+하늘이여+오필승코리아+붉은노을+코리아+go100+카운트다운+입실렌티+우리는고대+쎄쎄쎄 (곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    },
+    {
+      "id": "yt-YfOihs-VAMM",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 고려대/연세대 합동응원 신나는 B급 응원곡 모음집 '오늘밤새 + 예예예 + 토요일은 밤이 좋아 + 연세치킨 + 굿바이' 등 13곡 #합동응원 #합응 #고려대 #연세대 4k (KU/YU·연도 표기)",
+      "url": "https://www.youtube.com/watch?v=YfOihs-VAMM"
+    }
+  ]
+}

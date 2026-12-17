@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "teamId": "korea-university",
+  "title": "고려대 응원가",
+  "lead": "고려대학교 응원단(음악부 엘리제, 기수부 Young Tigers)이 신입생·하반기 응원OT, 입실렌티 ‘지.야의 함성’, 고연 합동응원과 정기 고연전에서 응원을 이끈다",
+  "checkedAt": "2026-12-17",
+  "slogan": {
+    "lines": [
+      "자유 · 정의 · 진리"
+    ],
+    "label": "고려대학교 교훈",
+    "note": "LIBERTAS · JUSTITIA · VERITAS — 응원가 〈IPSELENTI〉 1절이 이 교훈을 외친다",
+    "verdict": "verified",
+    "sources": [
+      "kuSymbols",
+      "yt-3uO3tsovZd4"
+    ]
+  },
+  "rows": [
+    {
+      "label": "응원단",
+      "value": "고려대학교 응원단 — 단장단 · 음악부 엘리제(Elise, 라이브 연주·음원) · 기수부 Young Tigers. 촬영팀 Team KU Leaders가 행사 영상을 남긴다",
+      "verdict": "reported",
+      "sources": [
+        "f-squad-intro",
+        "bugsIpselentiAlbum",
+        "yt-JMVq-f9d1lE"
+      ]
+    },
+    {
+      "label": "공식 응원가(악보)",
+      "value": "〈고려대학교 응원가〉 조지훈 작사 · 이홍렬 작곡 — 학교 홈페이지에 악보 PDF 공개",
+      "verdict": "verified",
+      "sources": [
+        "p-ku-a-1"
+      ]
+    },
+    {
+      "label": "교호",
+      "value": "‘입실렌티 체이홉 카시코시코시코 칼마시케시케시 고려대학’",
+      "verdict": "verified",
+      "sources": [
+        "yt-3uO3tsovZd4"
+      ]
+    },
+    {
+      "label": "가장 오래된 현행 응원곡",
+      "value": "〈응원의 노래〉(1967) — 응원단이 ‘뱃노래보다 7년 앞선 1967년에 만들어진 곡’으로 소개",
+      "verdict": "verified",
+      "sources": [
+        "yt-Nbhy6JrXW7E"
+      ]
+    },
+    {
+      "label": "대표 행사",
+      "value": "신입생 응원OT(3월) · 입실렌티 ‘지.야의 함성’(5월, 녹지운동장) · 하반기 응원OT(9월) · 고연 합동응원 · 정기 고연전",
+      "verdict": "verified",
+      "sources": [
+        "yt-1R5jFoOOrHQ",
+        "yt-BG1KTNd0bhc",
+        "yt-X0PyJ6hftGE",
+        "yt-YfOihs-VAMM"
+      ]
+    },
+    {
+      "label": "공식 채널",
+      "value": "YouTube ‘고려대학교 응원단’ · Instagram @ku_cheerleaders",
+      "verdict": "verified",
+      "sources": [
+        "f-squad-links"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "입실렌티는 응원제 형식의 고려대 축제다. 2026년에는 ‘47th 지.야의 함성 IPSELENTI’로 5월 22일 녹지운동장에서 열렸다. 축제 이름은 교호의 첫 단어이자 2013년 응원곡 제목이기도 하다",
+      "verdict": "verified",
+      "sources": [
+        "yt-Bx90J_hiCmU",
+        "yt-BG1KTNd0bhc",
+        "yt-3uO3tsovZd4"
+      ]
+    },
+    {
+      "text": "응원단은 해마다 새 곡을 ‘대박 신곡’이라 부르며 응원OT에서 먼저 가르친다. 2024년에는 〈고대를 빛내리라〉, 2026년에는 〈012 : 영원히〉·〈오 필승 코리아〉가 그렇게 소개됐다",
+      "verdict": "reported",
+      "sources": [
+        "yt-loKoFegoNU8",
+        "yt-X0PyJ6hftGE"
+      ]
+    },
+    {
+      "text": "신곡은 학교 상징을 모티브로 삼는 일이 많다. 2013년 〈IPSELENTI〉는 교호를, 2014년 〈우리는 고대!〉는 승리호를 모티브로 했다",
+      "verdict": "verified",
+      "sources": [
+        "kunews2014Seungniho"
+      ]
+    },
+    {
+      "text": "엘리제는 응원곡을 직접 연주하는 음악부이고, 2013년에는 자체 제작 싱글 〈Ipselenti〉를 음원으로 냈다",
+      "verdict": "verified",
+      "sources": [
+        "f-squad-intro",
+        "bugsIpselentiAlbum"
+      ]
+    },
+    {
+      "text": "공식 온라인 응원OT 영상은 곡마다 가사·구성과 원곡을 함께 적는 학습 자료다. 모든 곡에 원곡 표기가 있지는 않다",
+      "verdict": "verified",
+      "sources": [
+        "yt-LayccNNj_k0",
+        "yt-HpPuEQgtoI4",
+        "yt-0iDtpz3-oJE"
+      ]
+    },
+    {
+      "text": "2023년 3월 녹지운동장 합동응원(5년 만)에서 연세대 부단장이 ‘엘리제 어디 출장 갔나요?’라고 도발하자, 고려대 부단장이 ‘올해 고연전도 고려대가 필승, 전승, 압승’이라고 받아쳤다",
+      "verdict": "verified",
+      "sources": [
+        "kunews2023Cheer"
+      ]
+    },
+    {
+      "text": "2026 정기 고연전(10월 2~3일)에서 고려대가 야구·농구·럭비를 이겨 3승 2패로 종합 우승했다",
+      "verdict": "verified",
+      "sources": [
+        "p-ku-a-47"
+      ]
+    },
+    {
+      "text": "응원단장 무대 의상의 기본은 크림슨 두루마기다. 2026 신입생 응원OT 영상은 이를 ‘응원단장복의 근본’이라고 소개했다",
+      "verdict": "verified",
+      "sources": [
+        "yt-JMVq-f9d1lE"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kuSymbols",
+      "kind": "school",
+      "label": "고려대학교 공식 상징물: 교훈·호랑이",
+      "url": "https://kfrs.korea.ac.kr/koreaSejong/7789/subview.do"
+    },
+    {
+      "id": "yt-3uO3tsovZd4",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — IPSELENTI | 온라인 응원 OT (2020, 가사·교훈·교호 설명)",
+      "url": "https://www.youtube.com/watch?v=3uO3tsovZd4"
+    },
+    {
+      "id": "f-squad-intro",
+      "kind": "cheer-squad",
+      "label": "2014 조단장 명의 응원단 소개",
+      "url": "https://kuple.kr/index.php?document_srl=100938&listStyle=viewer&mid=poster&order_type=asc&page=29&sort_index=readed_count"
+    },
+    {
+      "id": "bugsIpselentiAlbum",
+      "kind": "music",
+      "label": "Bugs 앨범 「Ipselenti」 엘리제(Elise), 2013.10.27",
+      "url": "https://music.bugs.co.kr/album/393084"
+    },
+    {
+      "id": "yt-JMVq-f9d1lE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 신입생 응원OT 고연가 & FOREVER(크림슨 두루마기 단장)",
+      "url": "https://www.youtube.com/watch?v=JMVq-f9d1lE"
+    },
+    {
+      "id": "p-ku-a-1",
+      "kind": "school",
+      "label": "고려대학교 홈페이지 「고려대학교 응원가」 악보 PDF(조지훈 작사·이홍렬 작곡)",
+      "url": "https://www.korea.ac.kr/sites/ko/files/song/ku_cheer_song.pdf"
+    },
+    {
+      "id": "yt-Nbhy6JrXW7E",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 응원의 노래 | 온라인 응원 OT (2020, 1967년 곡 설명)",
+      "url": "https://www.youtube.com/watch?v=Nbhy6JrXW7E"
+    },
+    {
+      "id": "yt-1R5jFoOOrHQ",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 응원OT 2026 대박신곡 오 필승 코리아 & 붉은 노을",
+      "url": "https://www.youtube.com/watch?v=1R5jFoOOrHQ"
+    },
+    {
+      "id": "yt-BG1KTNd0bhc",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 입실렌티 오 필승 코리아 2026 대박신곡(물결 응원)",
+      "url": "https://www.youtube.com/watch?v=BG1KTNd0bhc"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 하반기 응원OT 1부 응원곡 교육(곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    },
+    {
+      "id": "yt-YfOihs-VAMM",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 고려대/연세대 합동응원 B급 응원곡 모음(KU/YU·연도 표기)",
+      "url": "https://www.youtube.com/watch?v=YfOihs-VAMM"
+    },
+    {
+      "id": "f-squad-links",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 Linktree",
+      "url": "https://linktr.ee/ku_cheerleaders"
+    },
+    {
+      "id": "yt-Bx90J_hiCmU",
+      "kind": "news",
+      "label": "고려대학교 교육TV방송국 KUTV — 2026 FESTA 18개 단과대가 부르는 고려대 응원가 메들리(47th 지.야의 함성 IPSELENTI 일정)",
+      "url": "https://www.youtube.com/watch?v=Bx90J_hiCmU"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전(곡별 연도 목록)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    },
+    {
+      "id": "kunews2014Seungniho",
+      "kind": "news",
+      "label": "고대신문 「따라해요. 고대인이 외치는 흥겨운 승리호」(2014-10-09)",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=21014"
+    },
+    {
+      "id": "yt-LayccNNj_k0",
+      "kind": "cheer-squad",
+      "label": "KOREA  |  고려대학교 응원단 온라인 응원 OT",
+      "url": "https://www.youtube.com/watch?v=LayccNNj_k0"
+    },
+    {
+      "id": "yt-HpPuEQgtoI4",
+      "kind": "cheer-squad",
+      "label": "너 그리고 나  |  고려대학교 응원단 온라인 응원 OT",
+      "url": "https://www.youtube.com/watch?v=HpPuEQgtoI4"
+    },
+    {
+      "id": "yt-0iDtpz3-oJE",
+      "kind": "cheer-squad",
+      "label": "캉캉  |  고려대학교 응원단 온라인 응원 OT",
+      "url": "https://www.youtube.com/watch?v=0iDtpz3-oJE"
+    },
+    {
+      "id": "kunews2023Cheer",
+      "kind": "news",
+      "label": "고대신문 「호랑이와 독수리, 사활 건 응원 전쟁」(2023-03-20)",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=40685"
+    },
+    {
+      "id": "p-ku-a-47",
+      "kind": "school",
+      "label": "고려대 경영대학 뉴스 [고연전 특집] 2026년 고연전 종합 우승(2026-10-13)",
+      "url": "https://biz.korea.ac.kr/news/news_view.html?no=4554"
+    }
+  ],
+  "order": {
+    "label": "새내기 추천 순서",
+    "basis": "2024~2026 응원OT·입실렌티·고연전에서 부른 곡을 대표 떼창곡과 전통곡, 2020년대 곡, 응원 동작곡, 연세대를 겨냥한 놀림곡 순으로 정리",
+    "songIds": [
+      "korea-university-minjogui-aria",
+      "korea-university-forever",
+      "korea-university-deureora-boara-geurigo-gieokhara",
+      "korea-university-baennorae",
+      "korea-university-elise-reul-wihayeo",
+      "korea-university-chulsapyo",
+      "korea-university-goraesanyang",
+      "korea-university-seoktap",
+      "korea-university-godaereul-noraehara",
+      "korea-university-godaereul-saranghara",
+      "korea-university-yeongwonhara",
+      "korea-university-hwaryeo-pieonan-hamseong",
+      "korea-university-cheongchun-yechan",
+      "korea-university-yeongwonhi",
+      "korea-university-young-tigers",
+      "korea-university-baekya",
+      "korea-university-seungni-ui-hamseong",
+      "korea-university-jiya-ui-hamseong",
+      "korea-university-haneuriyeo",
+      "korea-university-go-100",
+      "korea-university-champs-elysees",
+      "korea-university-oh-pilseung-korea",
+      "korea-university-k-o-r-e-a",
+      "korea-university-ipselenti",
+      "korea-university-bulgeun-noeul",
+      "korea-university-yeah-yeah-yeah",
+      "korea-university-urineun-korea",
+      "korea-university-singgeulbeonggeul",
+      "korea-university-kkureora-yonsei",
+      "korea-university-ssesesse",
+      "korea-university-hodeulgap",
+      "korea-university-countdown",
+      "korea-university-horangi",
+      "korea-university-yonsei-chicken",
+      "korea-university-chamsaega",
+      "korea-university-cancan",
+      "korea-university-muindo",
+      "korea-university-neo-geurigo-na",
+      "korea-university-jeolmeun-geudae",
+      "korea-university-eungwon-ui-norae"
+    ]
+  },
+  "retired": {
+    "label": "최근 부르지 않는 곡",
+    "basis": "2026 응원OT·입실렌티·고연전 영상에서 부른 기록을 찾지 못한 곡",
+    "songIds": [
+      "korea-university-jayu-ui-bulkkot",
+      "korea-university-hongyeon",
+      "korea-university-makgeolli-changa-2024",
+      "korea-university-godaeyeo-seungniharira",
+      "korea-university-swiit",
+      "korea-university-godaereul-binnaerira",
+      "korea-university-raymond-overture"
+    ]
+  }
+}

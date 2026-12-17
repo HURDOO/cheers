@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-raymond-overture",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-raymond-overture/research.md",
+  "year": 1990,
+  "tags": [
+    "전통곡",
+    "축구 응원 원곡",
+    "부활곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "Olé, Olé, Olé",
+    "note": "위키와 2024 응원OT 영상 제목(‘부활한 Ole Ole Ole’)이 이 선율을 원곡으로 든다. 제목의 ‘레이몽드 서곡’(토마 〈레이몽〉 서곡)과의 관계는 확인하지 못했다",
+    "sources": [
+      "namuKuPre2000",
+      "yt-JcHt90Fy86k"
+    ]
+  },
+  "rows": [
+    {
+      "label": "사용 시작",
+      "value": "1990 — 위키와 2024 응원가 플레이리스트 연도 표기",
+      "verdict": "reported",
+      "sources": [
+        "namuKuPre2000",
+        "yt-loKoFegoNU8"
+      ]
+    },
+    {
+      "label": "부활",
+      "value": "2024-03-12 신입생 응원OT · 2024-09 하반기 응원OT",
+      "verdict": "verified",
+      "sources": [
+        "yt-JcHt90Fy86k",
+        "yt-5iYxjrSYJVY"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2025~2026년 응원OT·입실렌티 곡 목록에서는 찾지 못했다(합동응원의 ‘서곡’은 연세대 곡)",
+      "verdict": "reported",
+      "sources": [
+        "yt-X0PyJ6hftGE"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-JcHt90Fy86k",
+      "kind": "fan",
+      "label": "Cheerss 치얼쓰 — 부활한 Ole Ole Ole '레이몽드 서곡' 신입생 응원 OT 오리엔테이션 4k 60p 고대 Korea University @화정체육관",
+      "url": "https://www.youtube.com/watch?v=JcHt90Fy86k"
+    },
+    {
+      "id": "yt-5iYxjrSYJVY",
+      "kind": "fan",
+      "label": "Cheerss 치얼쓰 — 가슴이 이끄는 응원곡 '민족의 아리아 + 레이몽드 서곡 + 고노래 + 영원하라 + 출사표' 고려대학교 2024 하반기 응원 OT 4k 60p 고대 @화정체육관",
+      "url": "https://www.youtube.com/watch?v=5iYxjrSYJVY"
+    },
+    {
+      "id": "namuKuPre2000",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2000년대 이전 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2000년대%20이전"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전 플레이리스트 (대박신곡을 곁들인) (곡별 연도 목록)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [4k / 2026 고려대 하반기 응원OT] 1부 응원곡 교육 '영원히+들보기+하늘이여+오필승코리아+붉은노을+코리아+go100+카운트다운+입실렌티+우리는고대+쎄쎄쎄 (곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    }
+  ]
+}

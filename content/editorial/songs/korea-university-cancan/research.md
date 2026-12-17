@@ -1,0 +1,34 @@
+## 근거 문서
+- 조사(Claude 워커 pillow): research/university-census/round-9/pillow/korea-university.json — 「캉캉」
+- 조사(Codex 워커 fern): research/university-census/round-9/fern/korea-university.json — 「캉캉」
+- 곡 목록: research/university-census/inventory/korea-university.json (처음 찾은 워커: pillow)
+- 사실 시트: content/facts/songs/korea-university-cancan.json
+- 핵심 출처:
+  - 고려대학교 응원단 공식 채널 — 캉캉 | 온라인 응원 OT (2020, 가사·구성·원곡 표기): https://www.youtube.com/watch?v=0iDtpz3-oJE
+  - LPG Long Pretty Girls 발매일·트랙 목록: https://music.bugs.co.kr/album/8010632
+  - LPG 캉캉 원곡 가사: https://music.bugs.co.kr/track/80111709
+  - 디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2021 고려대학교 응원OT 캉캉 (2007년 신곡), 설명에 가사: https://www.youtube.com/watch?v=eFOiR2zS4TM
+  - 디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전(곡별 연도 목록): https://www.youtube.com/watch?v=loKoFegoNU8
+  - 고려대학교 응원가 2000년대 기록: https://d.namu.moe/w/고려대학교/응원가/2000년대
+  - 고려대학교 응원단 공식 채널 — 캉캉 온라인 응원OT (2013, 가사·구성): https://www.youtube.com/watch?v=KKM4JqTgYlE
+  - KODA — 2023.05.26 IPSELENTI 지.야의 함성[캉캉]: https://www.youtube.com/watch?v=8b6FFiyK6ok
+  - 디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2024 입실렌티 판쓸이 응원 19곡(턴별 타임스탬프): https://www.youtube.com/watch?v=AnLm-gnWA9c
+  - 디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2025 고연전 안암응원OT KOREA + 너 그리고 나 + 캉캉: https://www.youtube.com/watch?v=5vrOE6MqYds
+  - 2013 고연전 (연고전) 무한도전 응원단 - 고려대 응원 '캉캉': https://www.youtube.com/watch?v=NvBVExWpjd4
+  - KYEONGMIN CHO — 2015 상반기 합동응원OT 고려대학교 응원단 기수부 YT - 캉캉: https://www.youtube.com/watch?v=zzM9fjdZnZQ
+
+## 편집 메모
+- 판정: pillow school-song/school-adaptation/current, fern school-song/school-adaptation/current. 두 워커 모두 학교 개사곡(school-adaptation, current)으로 봤다.
+- 상태: current(2007년부터). 2026 공연 표본은 pillow가 찾지 못했다(2025 고연전 안암OT가 마지막 확인).
+- 원곡: 인벤토리는 오펜바흐로 추정했으나 fern이 공식 OT 표기(Kang Kang – LPG)와 벅스 앨범으로 LPG로 바로잡았고 pillow도 같다.
+- 가사: fern은 저작권 이유로 전문을 옮기지 않고 대표 구절만 남겼다. 가사는 pillow 것만 썼다.
+- 가사: pillow가 응원단 공식 온라인 OT(2020) 설명의 가사·구성을 풀어 쓰고 회차별 춤 이름을 각 자리에 넣은 것을 그대로 썼다. pillow basis: 응원단 공식 온라인 OT 설명(2020)의 가사와 구성(전주-1(1)-2-간주-1(2)-2-1(3))을 풀어 쓰고, 회차마다 바뀌는 (1)어깨춤 (2)골반춤 (3)테크노를 각 자리에 넣음
+- 대표 문구 두 줄은 위 가사에서 구호 괄호만 빼고 그대로 골랐다. 가사를 바꾸면 대표 문구도 같이 확인한다.
+- pillow가 남긴 확인 필요 항목:
+  - 원곡 LPG 〈캉캉〉 가사와 어디까지 같은지(‘캉캉캉캉 쭉쭉쭉쭉’, ‘사랑해요 좋아해요’가 원곡 가사인지) 대조 필요
+  - 2026 사용 표본 미확인
+  - 2007년 첫 공연 행사
+- fern이 남긴 확인 필요 항목:
+  - 공식 가사는 원문 링크에 보존. 최근 공연 구호·반복은 dune 확인 필요.
+- 가사 교체(dune): 검증된 가사가 오면 song.json의 lyrics.lines만 바꾸고, symbolicLines 두 줄이 새 가사에 그대로 있는지 확인한 뒤 이 메모의 불확실 목록을 지운다. 목록: research/university-census/merged/korea-university-lyrics-status.json
+- 영상은 조사 에이전트가 고른 후보이며 사용자가 다시 고를 수 있다. 응원단 공식 채널(고려대학교 응원단) 영상을 앞에 두고, 그다음은 응원단 촬영팀(Team KU Leaders) 표기가 있는 ‘디카츄의 사진창고’ 현장 영상을 최근 것 위주로 골랐다. 끝 초(endSeconds)는 넣지 않았다.

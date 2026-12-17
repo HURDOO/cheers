@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-ipselenti",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "IPSELENTI",
+    "aliases": [
+      "입실렌티",
+      "Ipselenti",
+      "두둠칫"
+    ],
+    "symbolicLines": [
+      "입실렌티 체이홉",
+      "카시코시코시코"
+    ],
+    "descriptionText": "고려대 교호(校呼)를 노래로 만든 2013년 응원가다. 고대신문은 2014년 ‘2013년 신곡 IPSELENTI는 교호를 모티브로 만든 응원곡’이라고 소개했고, 같은 해 10월 27일 응원단 음악부 엘리제(Elise) 이름으로 음원이 나왔다. 크레딧은 SINS 작사·작곡·편곡이다.[* 고대신문 2014-10-09: https://www.kunews.ac.kr/news/articleView.html?idxno=21014][* 벅스 앨범 ‘Ipselenti’: https://music.bugs.co.kr/album/393084][* 벅스 트랙 크레딧: https://music.bugs.co.kr/track/3245036]\n\n1절은 교훈 자유(LIBERTAS)·정의·진리(VERITAS)를 외치고, 2절은 교호 ‘입실렌티 체이홉 카시코시코시코 칼마시케시케시 고! 려! 대! 학!’을 그대로 노래한다. 응원가에서는 교훈의 JUSTITIA를 ‘JUSTICE’로 부르고, 교훈에 없는 ‘GOTCHA!’를 넷째 구호로 붙였다.[* 응원단 공식 ‘IPSELENTI’ 온라인 응원OT (교훈·교호 설명): https://www.youtube.com/watch?v=3uO3tsovZd4]\n\n신입생 OT에서 교호를 가르칠 때 쓰고, 입실렌티·고연전·합동응원에서도 부른다. 팔을 흔드는 동작 때문에 ‘두둠칫’이라는 별칭이 붙었다. 축제 이름 ‘입실렌티’도 교호의 첫 단어에서 왔다.[* 2025 고연전 엘리제 라이브 ‘입실렌티’ (#두둠칫): https://www.youtube.com/watch?v=gOF_WTNzadw]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "|: LIBERTAS! (LIBERTAS!)",
+        "JUSTICE! (JUSTICE!)",
+        "VERITAS! (VERITAS!)",
+        "GOTCHA! (GOTCHA!) :|",
+        "",
+        "|: LIBERTAS! (어이!)",
+        "JUSTICE! (어이!)",
+        "VERITAS! (어이!)",
+        "GOTCHA! (어이!) :|",
+        "",
+        "|: 입실렌티 체이홉",
+        "카시코시코시코",
+        "칼마시케시케시",
+        "고! 려! 대! 학! :| ×4",
+        "",
+        "[간주]",
+        "",
+        "|: 입실렌티 체이홉",
+        "카시코시코시코",
+        "칼마시케시케시",
+        "고! 려! 대! 학! :| ×4"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2013"
+      },
+      {
+        "label": "원곡",
+        "value": "창작곡 (엘리제, SINS 작사·작곡·편곡)"
+      },
+      {
+        "label": "부르는 때",
+        "value": "신입생 OT · 입실렌티 · 고연전"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=3uO3tsovZd4",
+        "videoId": "3uO3tsovZd4",
+        "title": "IPSELENTI  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=gOF_WTNzadw",
+        "videoId": "gOF_WTNzadw",
+        "title": "[ELISE LIVE] 고대 교호 발사! '입실렌티 IPSELENTI' - 고려대학교 응원단 음악부 엘리제 라이브 #고려대응원가 #2025고연전 #고연전 #두둠칫 [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4",
+        "videoId": "giZAO5gITu4",
+        "title": "[2026 고려대 응원OT] '너 그리고 나 + 입실렌티 IPSELENTI' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=17T__-S21wI",
+        "videoId": "17T__-S21wI",
+        "title": "[2022 고연전 응원] '입실렌티' 입실렌티 체이홉 카시코시코시코!  -  고려대학교 응원가 / 주경기장 / 연고전 / 고려대 교호",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=ORI0ZebruK8&t=737",
+        "videoId": "ORI0ZebruK8",
+        "title": "[2026 고려대 입실렌티] 3부 응원 전반부_녹지운동장에서 청춘을 노래하다 '청춘예찬 + 백야 + 출사표 + 카운트다운 + 연세치킨 + 입실렌티 + 예예예'#고려대응원가 [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.054Z",
+    "descriptionStatus": "draft"
+  }
+}

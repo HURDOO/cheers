@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-neo-geurigo-na",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "너 그리고 나",
+    "aliases": [
+      "너그리고나"
+    ],
+    "symbolicLines": [
+      "아아! 너를 좋아해",
+      "아아! 너를 사랑해"
+    ],
+    "descriptionText": "Andrea Bocelli의 이탈리아어 발라드 〈Mai più così lontano〉(1999)에 ‘아아! 너를 좋아해’로 시작하는 고백 가사를 붙인 봉지응원 곡이다. 응원단 공식 설명은 ‘심쿵주의! 나를 설레게하는 그 사람에게 외쳐볼까요?’로 소개한다.[* 응원단 공식 ‘너 그리고 나’ 온라인 응원OT (원곡 표기): https://www.youtube.com/watch?v=HpPuEQgtoI4][* Andrea Bocelli 《Sogno》: https://andreabocelli.com/it/discografia/sogno/]\n\n후렴 끝 ‘좋! 아! 해! 요!’와 ‘사! 랑! 해! 요!’는 한 글자씩 끊어 다 같이 외친다. 마지막 절은 ‘태양처럼 빛나는 그대’ 두 줄을 빼고 ‘너를 사랑해’를 한 번 더 넣어 짧게 끝낸다.[* 공식 가사·구성: https://www.youtube.com/watch?v=HpPuEQgtoI4]\n\n위키는 2016년 신곡으로 적지만, 직접 확인한 가장 이른 영상은 2017년 9월 12일 안암 OT다. 2025 고연전 안암OT에서는 〈KOREA〉·〈캉캉〉과, 2026 신입생 OT에서는 〈IPSELENTI〉와 한 묶음으로 불렀다.[* 2017 안암 OT ‘너그리고나’: https://www.youtube.com/watch?v=1A80izFULqY][* 2025 고연전 안암응원OT: https://www.youtube.com/watch?v=5vrOE6MqYds][* 2026 응원OT ‘너 그리고 나 + 입실렌티’: https://www.youtube.com/watch?v=giZAO5gITu4]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "아아! 너를 좋아해",
+        "아아! 너를 사랑해",
+        "태양처럼 빛나는 그대",
+        "좋! 아! 해! 요!",
+        "아아! 너를 좋아해",
+        "아아! 너를 사랑해",
+        "저 별처럼 빛나는 그대",
+        "사! 랑! 해! 요!",
+        "",
+        "[간주]",
+        "",
+        "아아! 너를 좋아해",
+        "아아! 너를 사랑해",
+        "태양처럼 빛나는 그대",
+        "좋! 아! 해! 요!",
+        "아아! 너를 좋아해",
+        "아아! 너를 사랑해",
+        "저 별처럼 빛나는 그대",
+        "사! 랑! 해! 요!",
+        "",
+        "아아! 너를 좋아해",
+        "아아! 너를 사랑해",
+        "너를 사랑해",
+        "저 별처럼 빛나는 그대",
+        "사! 랑! 해! 요!"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2017 확인 (2016 신곡설)"
+      },
+      {
+        "label": "원곡",
+        "value": "Andrea Bocelli 〈Mai più così lontano〉(1999)"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티 봉지응원"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=HpPuEQgtoI4",
+        "videoId": "HpPuEQgtoI4",
+        "title": "너 그리고 나  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=giZAO5gITu4",
+        "videoId": "giZAO5gITu4",
+        "title": "[2026 고려대 응원OT] '너 그리고 나 + 입실렌티 IPSELENTI' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=5vrOE6MqYds",
+        "videoId": "5vrOE6MqYds",
+        "title": "'KOREA 코리아 +' 너 그리고 나 + 캉캉  I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=wW4z2TLl0v4",
+        "videoId": "wW4z2TLl0v4",
+        "title": "'너 그리고 나 - GO!100!'   [2023 고려대 신입생 응원OT 2부 응원_2] 고려대 응원가 / 고려대학교 응원단",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=1A80izFULqY",
+        "videoId": "1A80izFULqY",
+        "title": "2017.09.12 안암 OT - 너그리고나",
+        "channelName": "KODA",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.084Z",
+    "descriptionStatus": "draft"
+  }
+}

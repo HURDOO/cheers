@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-countdown",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-countdown/research.md",
+  "yearLabel": "2015 확인",
+  "tags": [
+    "참여곡",
+    "숫자 세기"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "unknown",
+    "title": "원곡 미확인(한국어 록곡)",
+    "note": "위키가 적은 OneRepublic 〈Counting Stars〉와는 선율·리듬·가사가 모두 다름(음원 청취) · 학교 개사 없이 원곡 가사를 그대로 부르는 것으로 보이나 원곡 제목은 미확인",
+    "sources": [
+      "yt-KrhyoCnPf8o",
+      "namuKu2010s"
+    ]
+  },
+  "rows": [
+    {
+      "label": "가장 이른 영상",
+      "value": "2015-09-10 안암 응원OT ‘count down’",
+      "verdict": "reported",
+      "sources": [
+        "yt-I06HPhjLtrE"
+      ]
+    },
+    {
+      "label": "최근 교육",
+      "value": "2026-09-09 하반기 응원OT — ‘응원곡 교육 멘트_카운트다운’",
+      "verdict": "verified",
+      "sources": [
+        "yt-X0PyJ6hftGE"
+      ]
+    },
+    {
+      "label": "2024 입실렌티",
+      "value": "조단장 턴 — Yeah Yeah Yeah · 호들갑 · 캉캉 · 쎄쎄쎄와 함께",
+      "verdict": "verified",
+      "sources": [
+        "yt-AnLm-gnWA9c"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "위키는 열부터 영까지 역순으로 세는 곡이라고 설명한다",
+      "verdict": "reported",
+      "sources": [
+        "namuKu2010s"
+      ]
+    },
+    {
+      "text": "2024 서울 응원OT 영상 해시태그 ‘#PARTYTIME #미친것처럼 #I_SAY_ONE’은 가사 구절(‘party time’·‘미친 것처럼’·‘I say one’)이다(2026 응원OT 영상 청취)",
+      "verdict": "reported",
+      "sources": [
+        "yt-e1dGB_DNpUQ",
+        "yt-KrhyoCnPf8o"
+      ]
+    },
+    {
+      "text": "2018 새내기새로배움터 공연 영상이 ‘고려대학교 호익응원단 루터스’ 채널에도 있다. 세종캠퍼스 응원단인지는 확인하지 못했다",
+      "verdict": "reported",
+      "sources": [
+        "yt-VWXkRosY0lo"
+      ]
+    },
+    {
+      "text": "위키가 원곡으로 적은 OneRepublic 〈Counting Stars〉와는 선율·리듬·가사가 모두 다른 곡이다(음원 청취)",
+      "verdict": "reported",
+      "sources": [
+        "yt-KrhyoCnPf8o",
+        "namuKu2010s",
+        "appleCountingStars"
+      ]
+    },
+    {
+      "text": "가사에 고대·안암·호랑이 같은 학교 말이 없다. 학교 몫은 ‘고려대학교 소리 질러!’ 같은 응원단장 추임새와 ‘(우! 우!)’·‘(뛰어!)’ 구호다(음원 청취)",
+      "verdict": "reported",
+      "sources": [
+        "yt-KrhyoCnPf8o"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "namuKu2010s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2010년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2010년대"
+    },
+    {
+      "id": "appleCountingStars",
+      "kind": "music",
+      "label": "OneRepublic Counting Stars 곡 정보",
+      "url": "https://music.apple.com/us/song/counting-stars/1601697986"
+    },
+    {
+      "id": "yt-I06HPhjLtrE",
+      "kind": "fan",
+      "label": "KODA — 2015/09/10 안암 응원 OT \"count down\"",
+      "url": "https://www.youtube.com/watch?v=I06HPhjLtrE"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 하반기 응원OT 1부 응원곡 교육(곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    },
+    {
+      "id": "yt-AnLm-gnWA9c",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2024 입실렌티 판쓸이 응원 19곡(턴별 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=AnLm-gnWA9c"
+    },
+    {
+      "id": "yt-e1dGB_DNpUQ",
+      "kind": "fan",
+      "label": "KODA — 2024.03.12 고려대학교 서울 응원OT [COUNT DOWN] (설명 해시태그)",
+      "url": "https://www.youtube.com/watch?v=e1dGB_DNpUQ"
+    },
+    {
+      "id": "yt-VWXkRosY0lo",
+      "kind": "club",
+      "label": "고려대학교 호익응원단 루터스 — 2018년도 새내기새로배움터 - 카운트다운(바람)",
+      "url": "https://www.youtube.com/watch?v=VWXkRosY0lo"
+    },
+    {
+      "id": "yt-KrhyoCnPf8o",
+      "kind": "fan",
+      "label": "[2026 고려대 응원OT] 응원은 기세! '카운트다운 Countdown + 호랑이'(디카츄의 사진창고)",
+      "url": "https://www.youtube.com/watch?v=KrhyoCnPf8o"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-eungwon-ui-norae",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "응원의 노래",
+    "aliases": [
+      "나가자 폭풍같이"
+    ],
+    "symbolicLines": [
+      "나가자 폭풍같이 고대 건아여",
+      "자유 정의 진리의 고려대학교"
+    ],
+    "descriptionText": "응원단이 ‘뱃노래보다 7년 앞선 1967년에 만들어져 50년 넘게 이어져 온 응원곡’이라고 소개하는 고려대에서 가장 오래된 현행 응원가다. 응원단 스스로 ‘근래에 자주 쓰이지 않아 생소할 수 있다’고 적을 만큼 귀한 곡이지만, 응원OT 1부는 지금도 응원단 입장 직후 이 곡으로 문을 열고 곧바로 승리호를 외친다.[* 응원단 공식 온라인 응원OT: https://www.youtube.com/watch?v=Nbhy6JrXW7E][* 2026 신입생 응원OT 1부(03:00 응원의 노래 + 승리호): https://www.youtube.com/watch?v=e8PIfcjNhF0]\n\n가사는 ‘안암의 호랑이’와 교훈 ‘자유 정의 진리’로 끝난다.",
+    "lyrics": {
+      "lines": [
+        "나가자 폭풍같이 고대 건아여",
+        "장안을 뒤흔드는 젊은 호랑이",
+        "승리의 깃발 아래 가슴을 펴고서",
+        "외쳐라 고대 정신 태양을 향해",
+        "아아 싸우면 이기는 안암의 호랑이",
+        "자유 정의 진리의 고려대학교"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "1967"
+      },
+      {
+        "label": "원곡",
+        "value": "미상(응원단은 1967년에 만든 곡이라고만 소개)"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT 1부 첫 곡 · 승리호와 이어서"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=Nbhy6JrXW7E",
+        "videoId": "Nbhy6JrXW7E",
+        "title": "응원의 노래  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=e8PIfcjNhF0&t=180s",
+        "videoId": "e8PIfcjNhF0",
+        "title": "[2026 고려대 응원OT] 1부 응원단장 풀버전 '입장+응원의 노래+엘리제+석탑+무인도+고연가+포에버' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=xhIL1LbkMIQ&t=10s",
+        "videoId": "xhIL1LbkMIQ",
+        "title": "[4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=wVQP_uYQR3w&t=150s",
+        "videoId": "wVQP_uYQR3w",
+        "title": "지금 여러분 앞에 자랑스러운 고려대학교 응원단이 입장하고 있습니다! - 2024 응원OT 1부 풀버전 w.응원단장  #민족의아리아 #석탑 #포에버 #지야의함성 #무인도 #응원의노래",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=aV8AKSnpfXo",
+        "videoId": "aV8AKSnpfXo",
+        "title": "[2022 안암OT] 1967년부터 불러온 민족고대  '응원의 노래' & '승리호'  - 고려대 응원가 / 고연전 서울OT / 응원OT",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.089Z",
+    "descriptionStatus": "draft"
+  }
+}

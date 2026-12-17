@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-oh-pilseung-korea",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-oh-pilseung-korea/research.md",
+  "year": 2026,
+  "tags": [
+    "대박 신곡",
+    "물결 응원",
+    "봉지응원"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "오 필승 코리아",
+    "artist": "윤도현밴드(2002 록 편곡 판)",
+    "note": "응원OT 영상 청취 — 윤도현밴드 록 편곡을 바탕으로 응원단 밴드 엘리제가 라이브 연주하고, 원곡 가사를 바꾸지 않고 부름",
+    "sources": [
+      "namuKu2020s",
+      "yt-BG1KTNd0bhc",
+      "yt-1R5jFoOOrHQ"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 교육",
+      "value": "2026-03-17 신입생 응원OT — 교육 멘트 · 물결 응원 연습 · 본곡",
+      "verdict": "verified",
+      "sources": [
+        "yt-1R5jFoOOrHQ"
+      ]
+    },
+    {
+      "label": "입실렌티",
+      "value": "2026-05-22 1부 마지막 곡 — ‘돌아온 물결응원’",
+      "verdict": "verified",
+      "sources": [
+        "yt-BG1KTNd0bhc"
+      ]
+    },
+    {
+      "label": "하반기",
+      "value": "2026-09-09 하반기 응원OT 1부 교육곡 ‘오 필승 코리아 (2026 대박신곡)’",
+      "verdict": "verified",
+      "sources": [
+        "yt-X0PyJ6hftGE"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "입실렌티 영상 설명은 ‘2026 월드컵 축구대표팀의 선전까지 함께 응원’한다고 적었다",
+      "verdict": "verified",
+      "sources": [
+        "yt-BG1KTNd0bhc"
+      ]
+    },
+    {
+      "text": "‘돌아온 물결응원’이라는 표현으로 보아 예전에 있던 물결(파도) 응원을 이 곡으로 되살린 것으로 보인다",
+      "verdict": "reported",
+      "sources": [
+        "yt-BG1KTNd0bhc"
+      ]
+    },
+    {
+      "text": "위키는 간주에 학교명 구호와 파도타기를 넣지만 본문 가사는 원곡과 거의 같다고 설명한다",
+      "verdict": "reported",
+      "sources": [
+        "namuKu2020s"
+      ]
+    },
+    {
+      "text": "가사에 고려대 개사가 없고 ‘오 필승 코리아’·‘오 오레 오레’만 되풀이한다. 학교 몫은 대한민국 박수와 기타 간주 파도타기(물결 응원) 연출이다(2026 응원OT 영상 청취)",
+      "verdict": "reported",
+      "sources": [
+        "yt-1R5jFoOOrHQ"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "namuKu2020s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2020년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2020년대"
+    },
+    {
+      "id": "yt-BG1KTNd0bhc",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 입실렌티 오 필승 코리아 2026 대박신곡(물결 응원)",
+      "url": "https://www.youtube.com/watch?v=BG1KTNd0bhc"
+    },
+    {
+      "id": "yt-1R5jFoOOrHQ",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 응원OT 2026 대박신곡 오 필승 코리아 & 붉은 노을",
+      "url": "https://www.youtube.com/watch?v=1R5jFoOOrHQ"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 하반기 응원OT 1부 응원곡 교육(곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    }
+  ]
+}

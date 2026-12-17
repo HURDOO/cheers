@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-ssesesse",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-ssesesse/research.md",
+  "year": 2016,
+  "tags": [
+    "랩 응원",
+    "라이벌 도발",
+    "아리랑"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "5 Minutes Alone",
+    "artist": "Pantera",
+    "meta": "1994 · 앨범 《Far Beyond Driven》",
+    "note": "응원단 공식 온라인 OT 설명 ‘원곡 : 5 minutes alone - Pantera’",
+    "sources": [
+      "yt-V6A_O5eOJZc",
+      "yt-7m7njvwB-Ks"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 해",
+      "value": "2016 — 응원단 촬영팀 영상들의 곡별 연도 표기",
+      "verdict": "reported",
+      "sources": [
+        "yt-X0PyJ6hftGE",
+        "yt-YfOihs-VAMM",
+        "yt-loKoFegoNU8"
+      ]
+    },
+    {
+      "label": "합동응원",
+      "value": "2022 연세대 〈WOO〉와 맞대결 · 2026 B급 응원곡 모음",
+      "verdict": "verified",
+      "sources": [
+        "yt-O4AfSRKGhYU",
+        "yt-YfOihs-VAMM"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2절 여덟 줄이 모두 ‘세’로 끝나는 말장난이고, 마지막 ‘쎄쎄쎄!’가 제목이 됐다",
+      "verdict": "verified",
+      "sources": [
+        "yt-V6A_O5eOJZc"
+      ]
+    },
+    {
+      "text": "헤비메탈 원곡 위에 1·3절은 아리랑 가사를 얹었다",
+      "verdict": "verified",
+      "sources": [
+        "yt-V6A_O5eOJZc"
+      ]
+    },
+    {
+      "text": "위키는 고연전 최초의 랩 응원가라고 적는다",
+      "verdict": "reported",
+      "sources": [
+        "namuKu2010s"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-V6A_O5eOJZc",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 쎄쎄쎄 | 온라인 응원 OT (2020, 가사·구성·원곡 표기)",
+      "url": "https://www.youtube.com/watch?v=V6A_O5eOJZc"
+    },
+    {
+      "id": "yt-7m7njvwB-Ks",
+      "kind": "music",
+      "label": "Pantera - 5 Minutes Alone (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=7m7njvwB-Ks"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 하반기 응원OT 1부 응원곡 교육(곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    },
+    {
+      "id": "yt-YfOihs-VAMM",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 고려대/연세대 합동응원 B급 응원곡 모음(KU/YU·연도 표기)",
+      "url": "https://www.youtube.com/watch?v=YfOihs-VAMM"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전(곡별 연도 목록)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    },
+    {
+      "id": "yt-O4AfSRKGhYU",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2022 합동응원 쎄쎄쎄(KU) vs WOO(YU)",
+      "url": "https://www.youtube.com/watch?v=O4AfSRKGhYU"
+    },
+    {
+      "id": "namuKu2010s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2010년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2010년대"
+    }
+  ]
+}

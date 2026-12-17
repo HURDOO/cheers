@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-horangi",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-horangi/research.md",
+  "year": 2017,
+  "tags": [
+    "동작 응원",
+    "애니멀 사운드",
+    "고연전 신곡"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "호랑이",
+    "artist": "라이프 앤 타임(Life and Time)",
+    "meta": "2014",
+    "note": "응원단 공식 온라인 OT 설명 ‘원곡 : 호랑이 – 라이프앤타임’",
+    "sources": [
+      "yt-JROvTLnWPPk",
+      "yt-ALGPoGFvSz4",
+      "bugsTiger"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2017 안암 응원OT — ‘2017 고연전 응원 신곡’",
+      "verdict": "reported",
+      "sources": [
+        "yt-WLwifYE-jYY"
+      ]
+    },
+    {
+      "label": "최근 교육",
+      "value": "2025 고연전 안암OT · 2026 하반기 응원OT(연세치킨과 한 묶음)",
+      "verdict": "verified",
+      "sources": [
+        "yt-1PInH8ROFRg",
+        "yt--ey5BJw4lxo"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "1절에 〈엘리제를 위하여〉와 〈뱃노래〉 이름이 들어간다",
+      "verdict": "verified",
+      "sources": [
+        "yt-JROvTLnWPPk"
+      ]
+    },
+    {
+      "text": "‘고대 애니멀 사운드 발사’ 구호는 다른 공식 응원곡 〈KU : the Korea〉에도 똑같이 나온다",
+      "verdict": "verified",
+      "sources": [
+        "yt-JROvTLnWPPk",
+        "yt-hhaenpGog1w"
+      ]
+    },
+    {
+      "text": "공식 제목은 ‘호랑이’, 현장에서는 2절 가사를 따라 ‘우리는 호랑이’로도 부른다",
+      "verdict": "verified",
+      "sources": [
+        "yt-JROvTLnWPPk"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-JROvTLnWPPk",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 호랑이 | 온라인 응원 OT (2020, 가사·구성·원곡 표기)",
+      "url": "https://www.youtube.com/watch?v=JROvTLnWPPk"
+    },
+    {
+      "id": "yt-ALGPoGFvSz4",
+      "kind": "music",
+      "label": "라이프 앤 타임(Life and Time) - 호랑이 Official MV (MPMG MUSIC)",
+      "url": "https://www.youtube.com/watch?v=ALGPoGFvSz4"
+    },
+    {
+      "id": "bugsTiger",
+      "kind": "music",
+      "label": "라이프 앤 타임 호랑이 곡 정보·가사·2014 MV",
+      "url": "https://music.bugs.co.kr/track/3494208?wl_ref=list_tr_08_sp"
+    },
+    {
+      "id": "yt-WLwifYE-jYY",
+      "kind": "fan",
+      "label": "디카츄의 사진창고 — 2017 고연전 응원 신곡 - 호랑이 (2017 안암응원OT)",
+      "url": "https://www.youtube.com/watch?v=WLwifYE-jYY"
+    },
+    {
+      "id": "yt-1PInH8ROFRg",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2025 고연전 안암응원OT 꿇어라 연세 + 연세치킨 + 호랑이",
+      "url": "https://www.youtube.com/watch?v=1PInH8ROFRg"
+    },
+    {
+      "id": "yt--ey5BJw4lxo",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 하반기 응원OT 응원곡 교육 호랑이 + 연세치킨",
+      "url": "https://www.youtube.com/watch?v=-ey5BJw4lxo"
+    },
+    {
+      "id": "yt-hhaenpGog1w",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — KU : the Korea | 온라인 응원 OT (2020, ‘고대 애니멀 사운드 발사’ 구호)",
+      "url": "https://www.youtube.com/watch?v=hhaenpGog1w"
+    }
+  ]
+}

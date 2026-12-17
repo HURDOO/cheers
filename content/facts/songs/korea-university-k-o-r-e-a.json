@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-k-o-r-e-a",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-k-o-r-e-a/research.md",
+  "year": 2012,
+  "tags": [
+    "봉지응원",
+    "대박 신곡",
+    "고연전"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "Grandfather's Clock (동요 〈할아버지의 낡은 시계〉)",
+    "artist": "Henry Clay Work",
+    "meta": "1876",
+    "note": "응원단 공식 온라인 OT 설명 ‘원곡 : 할아버지의 낡은 시계(동요)’",
+    "sources": [
+      "yt-LayccNNj_k0",
+      "msstateClockScore"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2012 정기 고연전 신곡 — 2013 공식 온라인 응원OT ‘2012 대박 신곡’",
+      "verdict": "verified",
+      "sources": [
+        "yt-KgXrobzx2No"
+      ]
+    },
+    {
+      "label": "표기",
+      "value": "2013 공식 영상 ‘K.O.R.E.A’ → 2020 공식 영상 ‘KOREA’ (가사는 같음)",
+      "verdict": "verified",
+      "sources": [
+        "yt-KgXrobzx2No",
+        "yt-LayccNNj_k0"
+      ]
+    },
+    {
+      "label": "최근 교육",
+      "value": "2026-09-09 하반기 응원OT — ‘응원곡 교육 멘트_코리아’ 뒤 실연",
+      "verdict": "verified",
+      "sources": [
+        "yt-X0PyJ6hftGE"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "공식 설명이 ‘신나는 봉지응원’으로 소개한다. 붉은 응원봉지를 흔들며 부르는 곡이다",
+      "verdict": "verified",
+      "sources": [
+        "yt-LayccNNj_k0"
+      ]
+    },
+    {
+      "text": "동요 선율을 빌렸지만 가사는 동요와 무관하다. 학교 영문명을 한 글자씩 외치고 ‘너의 발 아래 세상이 있다’로 잇는다",
+      "verdict": "verified",
+      "sources": [
+        "yt-LayccNNj_k0"
+      ]
+    },
+    {
+      "text": "3절 ‘민족고대! 승리한다!’는 응원단 선창을 관중이 그대로 받는다",
+      "verdict": "verified",
+      "sources": [
+        "yt-LayccNNj_k0"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-LayccNNj_k0",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — KOREA | 온라인 응원 OT (2020, 가사·구성·원곡 표기)",
+      "url": "https://www.youtube.com/watch?v=LayccNNj_k0"
+    },
+    {
+      "id": "msstateClockScore",
+      "kind": "music",
+      "label": "미시시피주립대 도서관 1876 Grandfather’s Clock 악보 서지",
+      "url": "https://scholarsjunction.msstate.edu/cht-sheet-music/745/"
+    },
+    {
+      "id": "yt-KgXrobzx2No",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — K.O.R.E.A (2012 대박 신곡) 온라인 응원OT (2013, 가사·구성)",
+      "url": "https://www.youtube.com/watch?v=KgXrobzx2No"
+    },
+    {
+      "id": "yt-X0PyJ6hftGE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 하반기 응원OT 1부 응원곡 교육(곡별 연도 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=X0PyJ6hftGE"
+    }
+  ]
+}

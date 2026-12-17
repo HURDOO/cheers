@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-jeolmeun-geudae",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "젊은 그대",
+    "aliases": [
+      "젊은그대",
+      "젊은 고대 젊은 그대"
+    ],
+    "symbolicLines": [
+      "젊은 그대",
+      "잠 깨어 오라"
+    ],
+    "descriptionText": "김수철의 〈젊은 그대〉를 가사 그대로 부르되 ‘아 (고대!) 아 (고대!)’ 구호와 ‘으쌰라 으쌰’ 만세 동작을 얹은 곡이다. 응원단 촬영팀은 ‘1985년부터 이어져 온 가장 고대다운 응원곡’이라고 소개했다.[* 2024 고연전 응원OT 영상 설명: https://www.youtube.com/watch?v=dCRZw27ptk0][* 응원단 공식 온라인 응원OT(원곡 김수철 표기): https://www.youtube.com/watch?v=3fvbwSs--O4]\n\n위키 기록으로는 2010년대 중반부터 한동안 빠졌다가 2020년 온라인 응원OT에서 되살아났고, 2026 신입생 응원OT에서도 교육 멘트와 함께 불렀다.[* 나무위키 2000년대 이전: https://d.namu.moe/w/고려대학교/응원가/2000년대%20이전][* 2026 신입생 응원OT: https://www.youtube.com/watch?v=JjGJ-Xg4Ao4]",
+    "lyrics": {
+      "lines": [
+        "|:",
+        "거칠은 벌판으로 달려가자 (으쌰라 으쌰 으쌰라 으쌰)",
+        "젊음의 태양을 마시자 (으쌰라 으쌰 으쌰라 으쌰)",
+        "보석보다 찬란한",
+        "무지개가 살고 있는",
+        "저 언덕 너머 (언덕 너머!)",
+        "내일의 희망이 우리를 부른다",
+        "",
+        "젊은 그대 잠 깨어 오라",
+        "젊은 그대 잠 깨어 오라",
+        "",
+        "아 (고대!) 아 (고대!)",
+        "사랑스런 젊은 그대",
+        "아 (고대!) 아 (고대!)",
+        "태양 같은 젊은 그대",
+        "젊은 그대",
+        "젊은 그대",
+        ":|"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "1985"
+      },
+      {
+        "label": "원곡",
+        "value": "김수철 〈젊은 그대〉 · 가사 거의 그대로"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT 1부 · 고연전"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=3fvbwSs--O4",
+        "videoId": "3fvbwSs--O4",
+        "title": "젊은 그대  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=JjGJ-Xg4Ao4&t=108s",
+        "videoId": "JjGJ-Xg4Ao4",
+        "title": "[2026 고려대 응원OT] 거치른 벌판으로, 달려가자 으쌰라 으쌰! '젊은 그대 + 고연가 고대를 사랑하라' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=dCRZw27ptk0",
+        "videoId": "dCRZw27ptk0",
+        "title": "거치른 벌판으로 달려가자! 젊은 고대! 젊은 그대! - 2024 고연전 응원OT  #고려대학교응원단 #고려대응원가 #응원OT #",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=_cKY0tfHp3w&t=560s",
+        "videoId": "_cKY0tfHp3w",
+        "title": "합응준비는 이 영상으로 끝. 응원OT 1부 응원단장 턴 10곡 - '응원의 노래+엘리제+석탑+무인도+젊은그대+레이몽드서곡+고연가+영원하라+출사표+민족의 아리아'",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=KAmYXR8AF3s",
+        "videoId": "KAmYXR8AF3s",
+        "title": "젊은그대 - [고려대학교 응원단 온라인 응원OT]",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.087Z",
+    "descriptionStatus": "draft"
+  }
+}

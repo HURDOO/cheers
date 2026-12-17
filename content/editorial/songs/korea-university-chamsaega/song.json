@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-chamsaega",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "참새가",
+    "aliases": [
+      "참새 참새"
+    ],
+    "symbolicLines": [
+      "참새 참새 참새 참새",
+      "참새 참새 참새 아"
+    ],
+    "descriptionText": "연세대의 독수리를 ‘참새’로 깎아내리는 놀림곡으로, 2025년 고연전 응원OT에서 공개됐다. 2025 정기 고연전 둘째 날 축구 하프타임 레퍼토리로 불렀고, ‘연세야 연세야 꼬꼬댁 울어라’ 대목이 영상 제목이 됐다.[* 2025 고연전 주경기장 ‘2025 대박신곡 참새가’: https://www.youtube.com/watch?v=7wGC1jJegBw][* 나무위키 2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대]\n\n2026 신입생 응원OT에서는 호랑이 마스코트 호돌이와 함께 곡을 가르친 뒤 〈연세치킨〉으로 이어 불렀다.[* 2026 신입생 응원OT: https://www.youtube.com/watch?v=5661QCeauWE]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "참새 참새 참새 참새",
+        "참새 참새 참새 아",
+        "삐약 삐약 삐약 삐약",
+        "삐약 삐약 아 아",
+        "연세 연세 연세 연세",
+        "연세 연세 연세 아",
+        "삐약 삐약 삐약 삐약",
+        "삐약 삐약 아 아",
+        "",
+        "연세야 연세야",
+        "만세를 불러라",
+        "연세야 연세야",
+        "한 발 들어라",
+        "연세야 연세야",
+        "꼬꼬댁 울어라",
+        "꼬끼오 꼬끼오 꼬끼오",
+        "",
+        "고대 업 고대 업",
+        "Come on Come on 고대 업",
+        "연대 다운 연대 다운",
+        "신촌골로 연대 다운",
+        "×2",
+        "",
+        "참새 참새 참새 참새",
+        "참새 참새 참새 아",
+        "삐약 삐약 삐약 삐약",
+        "삐약 삐약 아 아",
+        "연세 연세 연세 연세",
+        "연세 연세 연세 아",
+        "삐약 삐약 삐약 삐약",
+        "삐약 삐약 아 아",
+        "",
+        "[간주]",
+        "",
+        "고대 업 고대 업",
+        "Come on Come on 고대 업",
+        "연대 다운 연대 다운",
+        "신촌골로 연대 다운",
+        "×2",
+        "",
+        "참새 참새 참새 참새",
+        "참새 참새 참새 아",
+        "삐약 삐약 삐약 삐약",
+        "삐약 삐약 아 아",
+        "연세 연세 연세 연세",
+        "연세 연세 연세 아",
+        "삐약 삐약 삐약 삐약",
+        "삐약 삐약 아 아"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2025 고연전 응원OT"
+      },
+      {
+        "label": "원곡",
+        "value": "티아라 〈Bo Peep Bo Peep〉으로 전해짐"
+      },
+      {
+        "label": "부르는 때",
+        "value": "고연전 하프타임 · 응원OT"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=7wGC1jJegBw",
+        "videoId": "7wGC1jJegBw",
+        "title": "\"연세야 연세야 꼬꼬댁 울어라\" 2025 대박신곡 '참새가' #고려대응원가 #대박신곡 #2025고연전 #고연전 #연고전 #고려대응원가 #응원 #참새가 [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=5661QCeauWE&t=218s",
+        "videoId": "5661QCeauWE",
+        "title": "[2026 고려대 응원OT] 참새몬 잡는 호돌몬! '참새가 (2025신곡) + 연세치킨' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.078Z",
+    "descriptionStatus": "draft"
+  }
+}

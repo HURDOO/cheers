@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-hongyeon",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "홍연",
+    "aliases": [
+      "紅緣"
+    ],
+    "symbolicLines": [
+      "",
+      ""
+    ],
+    "descriptionText": "‘그대와 고대를 이어, 승리의 홍연이 되리’라는 한 문장으로 된 2024년 고연전 응원OT 신곡이다. 제목은 붉은 인연이라는 뜻으로 보인다.[* 2024 고연전 응원OT 첫 공개: https://www.youtube.com/watch?v=PO6gjYulL0U]\n\n위키는 원곡을 애니메이션 〈이누야샤〉의 OST 〈시대를 초월한 마음〉으로 적고, 간주에서 ‘물결!’을 외치며 파도타기를 한다고 설명한다.[* 나무위키 2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "워어어 워어어",
+        "워어어 워어어",
+        "그대와 고대를 이어",
+        "워어어 워어어",
+        "워어어 워어어",
+        "승리의 홍연이 되리",
+        "×2",
+        "",
+        "[간주 — 물결 응원]",
+        "",
+        "우리가 함께한",
+        "지금 이 순간은",
+        "그대와 고대를 이어",
+        "",
+        "워어어 워어어",
+        "워어어 워어어",
+        "승리의 홍연이 되리",
+        "승리의 홍연이 되리"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2024 고연전 응원OT"
+      },
+      {
+        "label": "원곡",
+        "value": "〈이누야샤〉 OST 〈시대를 초월한 마음〉으로 전해짐"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT(2024)"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=PO6gjYulL0U",
+        "videoId": "PO6gjYulL0U",
+        "title": "2024 대박신곡. '홍연' 그대와 고대를 이어 - 2024 고연전 응원OT  #고려대학교응원단 #고려대응원가 #응원OT #홍연",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=eg1o5QbIC08",
+        "videoId": "eg1o5QbIC08",
+        "title": "기억하라 우리의 붉은 함성을 '홍연 + 청춘예찬 + 들어라 보아라 그리고 기억하라' 고려대학교 2024 하반기 응원 OT 4k 60p 고대 @화정체육관",
+        "channelName": "Cheerss 치얼쓰",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=loKoFegoNU8&t=4538s",
+        "videoId": "loKoFegoNU8",
+        "title": "[Playlist] 2024년 고려대학교 응원가 라이브 버전 플레이리스트 (대박신곡을 곁들인)",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 1,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-18T00:00:00.000Z",
+    "descriptionStatus": "draft"
+  }
+}

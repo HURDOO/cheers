@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-makgeolli-changa-2024",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "research_ready",
+    "title": "막걸리 찬가 (2024 ver.)",
+    "aliases": [
+      "막걸리 찬가",
+      "막걸리찬가",
+      "막찬"
+    ],
+    "symbolicLines": [
+      "",
+      ""
+    ],
+    "descriptionText": "고려대 교우들의 옛 술자리 노래 〈막걸리 찬가〉 가사를 새 반주에 얹어 2024년 고연전 응원OT에서 ‘대박 신곡’으로 내놓은 곡이다. 첫 공개 영상 설명은 ‘신나게 막걸리 흔들어 말아봅시다’라고 적었다.[* 2024 고연전 응원OT 첫 공개: https://www.youtube.com/watch?v=lVUNh3wMZ_c]\n\n위키는 반주 원곡을 〈더 퍼스트 슬램덩크〉 엔딩곡 〈第ゼロ感〉으로 적는다. 옛 〈막걸리 찬가〉의 선율은 학교 공식 〈고려대학교 응원가〉(조지훈 작사)라고 위키는 설명한다.[* 나무위키 2020년대: https://d.namu.moe/w/고려대학교/응원가/2020년대][* 나무위키 고려대학교/응원가: https://d.namu.moe/w/고려대학교/응원가]",
+    "lyrics": {
+      "lines": [
+        "[시작 구호 ‘마실까 말까’]",
+        "",
+        "[전주]",
+        "",
+        "마셔도 고대답게",
+        "막걸리 한잔",
+        "맥주는 싱거우니 (신! 촌! 골! 로!)",
+        "너도 먹고 나도 먹고",
+        "막걸리 한잔",
+        "태평양도 만주땅도 (양! 보! 못! 해!)",
+        "×2",
+        "",
+        "[간주]",
+        "",
+        "마셔도 고대답게",
+        "막걸리 한잔",
+        "맥주는 싱거우니 (신! 촌! 골! 로!)",
+        "너도 먹고 나도 먹고",
+        "막걸리 한잔",
+        "태평양도 만주땅도 (양! 보! 못! 해!)",
+        "×2"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2024 고연전 응원OT"
+      },
+      {
+        "label": "원곡",
+        "value": "〈더 퍼스트 슬램덩크〉 ED 〈第ゼロ感〉으로 전해짐 · 가사는 옛 〈막걸리 찬가〉"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT(2024)"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=lVUNh3wMZ_c",
+        "videoId": "lVUNh3wMZ_c",
+        "title": "2024 대박신곡 '막걸리찬가 2024 ver. 마실까~말까? 아이 엠 그라운드!  #고려대학교응원단 #고려대응원가 #막걸리찬가 #고연전",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=8_Lc2nEgkbo",
+        "videoId": "8_Lc2nEgkbo",
+        "title": "2024 고려대학교 응원 OT | \"막걸리 찬가\" 다시보기",
+        "channelName": "고려대학교 교육TV방송국 KUTV",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=xlN8H5pNzp4&t=836s",
+        "videoId": "xlN8H5pNzp4",
+        "title": "합응준비용 신나는 고대 응원곡 모음집! '예예예+우리는 고대+고백+샹젤리제+쎄쎄쎄+싱글벙글+막걸리 찬가+꿇어라 연세+호들갑+호랑이' 2024 고연전 응원OT #고려대학교응원가",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=loKoFegoNU8&t=2741s",
+        "videoId": "loKoFegoNU8",
+        "title": "[Playlist] 2024년 고려대학교 응원가 라이브 버전 플레이리스트 (대박신곡을 곁들인)",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 1,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-18T00:00:00.000Z",
+    "descriptionStatus": "draft"
+  }
+}

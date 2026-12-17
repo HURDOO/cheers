@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-swiit",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-swiit/research.md",
+  "yearLabel": "2014 공식 확인",
+  "tags": [
+    "라이벌 도발",
+    "놀림곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "Planetary (GO!)",
+    "artist": "My Chemical Romance",
+    "meta": "2010 · 앨범 《Danger Days》",
+    "note": "응원단 공식 온라인 OT 설명 ‘원곡 : Planetary Go – MCR’. 음원 대조는 하지 않았다",
+    "sources": [
+      "yt-1MKTPoSmW5U",
+      "wikiPlanetaryGo",
+      "officialChartsPlanetaryGo"
+    ]
+  },
+  "rows": [
+    {
+      "label": "공식 영상",
+      "value": "2014 온라인 응원OT ‘쉬잇~!’ · 2020 온라인 응원OT ‘쉬잇!’ (가사 같음)",
+      "verdict": "verified",
+      "sources": [
+        "yt-A6xVTGgyiPM",
+        "yt-1MKTPoSmW5U"
+      ]
+    },
+    {
+      "label": "처음 해",
+      "value": "2012 — 응원단 촬영팀 2024 플레이리스트 표기",
+      "verdict": "reported",
+      "sources": [
+        "yt-loKoFegoNU8"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2023 합동응원OT · 2025 고연전 안암OT",
+      "verdict": "verified",
+      "sources": [
+        "yt-kOg6Oci1nNQ",
+        "yt-7PinwU9aktY"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "‘거기 너 연세 소리 지르지마’ 뒤에 관중이 손가락을 들고 ‘쉿! 쉿!’을 외친다",
+      "verdict": "verified",
+      "sources": [
+        "yt-1MKTPoSmW5U"
+      ]
+    },
+    {
+      "text": "‘오빠는 고대 스타일’, ‘언니도 고대 스타일’ 후렴과 함께, 위키는 강남스타일 패러디와 말춤을 썼다고 적는다",
+      "verdict": "reported",
+      "sources": [
+        "yt-1MKTPoSmW5U",
+        "namuKu2010s"
+      ]
+    },
+    {
+      "text": "2023 합동응원OT에서 연세대 〈오늘 밤 새〉·〈KO대〉와 번갈아 부르는 놀림곡 순서의 마지막을 맡았다",
+      "verdict": "verified",
+      "sources": [
+        "yt-kOg6Oci1nNQ"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-1MKTPoSmW5U",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 쉬잇! | 온라인 응원 OT (2020, 가사·구성·원곡 표기)",
+      "url": "https://www.youtube.com/watch?v=1MKTPoSmW5U"
+    },
+    {
+      "id": "wikiPlanetaryGo",
+      "kind": "wiki",
+      "label": "Wikipedia — Planetary (Go!) (My Chemical Romance)",
+      "url": "https://en.wikipedia.org/wiki/Planetary_(Go!)"
+    },
+    {
+      "id": "officialChartsPlanetaryGo",
+      "kind": "chart",
+      "label": "Official Charts Planetary Go (2010 차트 진입)",
+      "url": "https://www.officialcharts.com/songs/my-chemical-romance-planetary-go/"
+    },
+    {
+      "id": "yt-A6xVTGgyiPM",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 쉬잇~! 온라인 응원OT (2014, 가사·구성)",
+      "url": "https://www.youtube.com/watch?v=A6xVTGgyiPM"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전(곡별 연도 목록)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    },
+    {
+      "id": "yt-kOg6Oci1nNQ",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2023 고려대/연세대 합동응원OT 꿇어라 연세 - 오늘 밤 새 - 연세치킨 - KO대 - 쉬잇",
+      "url": "https://www.youtube.com/watch?v=kOg6Oci1nNQ"
+    },
+    {
+      "id": "yt-7PinwU9aktY",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2025 고연전 안암응원OT 쉬잇! + 호들갑 + 예예예",
+      "url": "https://www.youtube.com/watch?v=7PinwU9aktY"
+    },
+    {
+      "id": "namuKu2010s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2010년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2010년대"
+    }
+  ]
+}

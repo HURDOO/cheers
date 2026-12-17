@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-hongyeon",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-hongyeon/research.md",
+  "year": 2024,
+  "tags": [
+    "대박 신곡",
+    "물결 응원",
+    "애니메이션 음악 원곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "시대를 초월한 마음",
+    "artist": "〈이누야샤〉 OST",
+    "note": "위키 기록. 공식 원곡 표기는 찾지 못했다",
+    "sources": [
+      "namuKu2020s"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2024-09 고연전 응원OT ‘2024 대박신곡’",
+      "verdict": "verified",
+      "sources": [
+        "yt-PO6gjYulL0U"
+      ]
+    },
+    {
+      "label": "최근 확인",
+      "value": "2024-09 응원가 라이브 플레이리스트 — 2025~2026 목록에서는 찾지 못함",
+      "verdict": "reported",
+      "sources": [
+        "yt-loKoFegoNU8"
+      ]
+    }
+  ],
+  "notes": [],
+  "sources": [
+    {
+      "id": "yt-PO6gjYulL0U",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2024 대박신곡. '홍연' 그대와 고대를 이어 - 2024 고연전 응원OT  #고려대학교응원단 #고려대응원가 #응원OT #홍연",
+      "url": "https://www.youtube.com/watch?v=PO6gjYulL0U"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전 플레이리스트 (대박신곡을 곁들인)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    },
+    {
+      "id": "namuKu2020s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2020년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2020년대"
+    }
+  ]
+}

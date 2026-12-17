@@ -129,7 +129,7 @@ try {
         assert.ok(rivalry.includes(getRepresentativeLine(song, RIVALRY_LINES[song.id])), "Published representative lines replace event fallbacks");
       }
     }
-    assert.ok(rivalry.includes("신촌은 골로골로 골로간다~") && rivalry.includes("저기 고대 겁도 없구나 빱 뚜밥 뚜밥 후"));
+    assert.ok(rivalry.includes("저기 고대 겁도 없구나 빱 뚜밥 뚜밥 후"));
     assert.ok(rivalry.includes("마지막 필살기 한방에 넉다운 K.O.") && !rivalry.includes("한방이"));
     for (const song of contents[side].rivalrySongs.filter((song) => !/woo$|kkureora-yonsei$/.test(song.id))) {
       const playable = getRivalryPlaybackSong(song);

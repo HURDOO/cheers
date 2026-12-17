@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-baekya",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-baekya/research.md",
+  "year": 2023,
+  "tags": [
+    "대박 신곡",
+    "불빛 응원",
+    "창작곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "commissioned",
+    "title": "창작곡으로 전해짐",
+    "artist": "응원단 음악부 엘리제(위키 기록)",
+    "note": "외부 원곡 표기가 없고 위키가 엘리제 자작곡이라 적는다. 공식 작사·작곡 표기는 미확인",
+    "sources": [
+      "namuKu2020s",
+      "yt-y7rNVPopjAA"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2023-03-10 신입생 응원OT — ‘2023 대박 신곡’",
+      "verdict": "verified",
+      "sources": [
+        "yt-y7rNVPopjAA"
+      ]
+    },
+    {
+      "label": "첫 보도",
+      "value": "고대신문 2023-03-20 — 녹지운동장 합동응원에서 ‘새로운 응원가 백야’",
+      "verdict": "verified",
+      "sources": [
+        "kunews2023Cheer"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2025 고연전 엘리제 라이브 · 2026 신입생 응원OT · 2026 입실렌티",
+      "verdict": "verified",
+      "sources": [
+        "yt-Gl7KCi1WtT8",
+        "yt-rWih6E0c1Kw"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "첫 공개 영상 설명은 ‘어떤 밤이 찾아와도, 우리는 절대 어두워지지 않을 것’이라고 제목을 풀었다",
+      "verdict": "verified",
+      "sources": [
+        "yt-y7rNVPopjAA"
+      ]
+    },
+    {
+      "text": "2023 입실렌티에 맞춰 KUTV가 18개 단과대학 학생이 이어 부르는 영상을 만들었다",
+      "verdict": "verified",
+      "sources": [
+        "yt-L2ff-UqAXNo"
+      ]
+    },
+    {
+      "text": "2023년 9월 응원단 공식 채널의 KUBS 합작 응원가 플레이리스트 13곡에 들어갔다",
+      "verdict": "verified",
+      "sources": [
+        "yt-O3Q_sjGJUpE"
+      ]
+    },
+    {
+      "text": "고대신문 특파원 칼럼도 핀란드의 백야를 보며 ‘어떤 밤이 찾아와도 빛나는 백야의 의지’를 떠올렸다",
+      "verdict": "verified",
+      "sources": [
+        "kunews2024Baekya"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "namuKu2020s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2020년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2020년대"
+    },
+    {
+      "id": "yt-y7rNVPopjAA",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 백야 (2023 대박 신곡) 2023 신입생 응원OT, 설명에 가사·구성",
+      "url": "https://www.youtube.com/watch?v=y7rNVPopjAA"
+    },
+    {
+      "id": "kunews2023Cheer",
+      "kind": "news",
+      "label": "고대신문 「호랑이와 독수리, 사활 건 응원 전쟁」(2023-03-20)",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=40685"
+    },
+    {
+      "id": "yt-Gl7KCi1WtT8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [ELISE LIVE] 백야 2025 고연전 (응원단 음악부 엘리제 라이브)",
+      "url": "https://www.youtube.com/watch?v=Gl7KCi1WtT8"
+    },
+    {
+      "id": "yt-rWih6E0c1Kw",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2026 응원OT 백야 (2023 응원곡)",
+      "url": "https://www.youtube.com/watch?v=rWih6E0c1Kw"
+    },
+    {
+      "id": "yt-L2ff-UqAXNo",
+      "kind": "news",
+      "label": "고려대학교 교육TV방송국 KUTV — 2023 입실렌티 18개 단과대학 학생들이 함께 부르는 백야",
+      "url": "https://www.youtube.com/watch?v=L2ff-UqAXNo"
+    },
+    {
+      "id": "yt-O3Q_sjGJUpE",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — [KUBS X 고려대학교 응원단] 응원가 플레이리스트 (2023, 곡 목록)",
+      "url": "https://www.youtube.com/watch?v=O3Q_sjGJUpE"
+    },
+    {
+      "id": "kunews2024Baekya",
+      "kind": "news",
+      "label": "고대신문 [호랭이특파원] 백야, 밤에도 어두워지지 않는 핀란드의 여름(2024-09-30)",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=42947"
+    }
+  ]
+}

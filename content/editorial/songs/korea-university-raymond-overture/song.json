@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-raymond-overture",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "레이몽드 서곡",
+    "aliases": [
+      "레이몽드서곡",
+      "서곡",
+      "Ole Ole Ole"
+    ],
+    "symbolicLines": [
+      "짝짝 짜자작 짜자자작",
+      "고대!"
+    ],
+    "descriptionText": "‘고대 고대 고대 고대 우리는 하나다’를 외치는 1990년 응원가로, 월드컵 응원가 〈Olé, Olé, Olé〉의 선율로 알려져 있다. 한동안 잘 쓰이지 않다가 2024년 신입생 응원OT에서 되살아났다.[* 나무위키 2000년대 이전: https://d.namu.moe/w/고려대학교/응원가/2000년대%20이전][* 2024 신입생 응원OT ‘부활한 Ole Ole Ole 레이몽드 서곡’: https://www.youtube.com/watch?v=JcHt90Fy86k]\n\n일부 학우는 ‘우리는 뭉쳤다’를 ‘우리는 미쳤다’로 바꿔 부른다는 기록이 있다.[* 나무위키 2000년대 이전: https://d.namu.moe/w/고려대학교/응원가/2000년대%20이전]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰빰빰",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰빰빰",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰",
+        "빰 빰빠밤 빰빠밤 빰빰빰",
+        "",
+        "고대 고대 고대 고대 우리는 하나다",
+        "고대 고대 고대 고대 우리는 뭉쳤다",
+        "×2",
+        "",
+        "짝짝 짜자작 짜자자작 *고대*",
+        "짝짝 짜자작 짜자자작 *고대*",
+        "",
+        "[간주]",
+        "",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰빰빰",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰빰빰",
+        "빰빠라 밤빰 빰빰빰 빰빠라 밤빰 빰",
+        "빰 빰빠밤 빰빠밤 빰빰빰",
+        "",
+        "고대 고대 고대 고대 우리는 하나다",
+        "고대 고대 고대 고대 우리는 뭉쳤다",
+        "×2",
+        "",
+        "짝짝 짜자작 짜자자작 *고대*",
+        "짝짝 짜자작 짜자자작 *고대*",
+        "×2"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "1990"
+      },
+      {
+        "label": "원곡",
+        "value": "〈Olé, Olé, Olé〉 선율로 전해짐"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT 1부 · 고연전"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=6b3suzKZ_9w",
+        "videoId": "6b3suzKZ_9w",
+        "title": "레이몽드 서곡 - [고려대학교 응원단 온라인 응원OT]",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=JcHt90Fy86k",
+        "videoId": "JcHt90Fy86k",
+        "title": "부활한 Ole Ole Ole '레이몽드 서곡' 신입생 응원 OT 오리엔테이션 4k 60p 고대 Korea University @화정체육관",
+        "channelName": "Cheerss 치얼쓰",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=5iYxjrSYJVY",
+        "videoId": "5iYxjrSYJVY",
+        "title": "가슴이 이끄는 응원곡 '민족의 아리아 + 레이몽드 서곡 + 고노래 + 영원하라 + 출사표' 고려대학교 2024 하반기 응원 OT 4k 60p 고대 @화정체육관",
+        "channelName": "Cheerss 치얼쓰",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=pilirV1159w",
+        "videoId": "pilirV1159w",
+        "title": "2024.03.12 고려대학교 서울 응원OT [레이몽드 서곡]",
+        "channelName": "KODA",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=QjQD2NL3iV0",
+        "videoId": "QjQD2NL3iV0",
+        "title": "고연전 응원 '레이몽드 서곡' - 고려대학교 응원단 / 고려대 응원가 @ 잠실 주경기장",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 3,
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.096Z",
+    "descriptionStatus": "draft"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-chamsaega",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-chamsaega/research.md",
+  "year": 2025,
+  "tags": [
+    "대박 신곡",
+    "연세 놀림곡",
+    "아이돌 원곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "Bo Peep Bo Peep",
+    "artist": "티아라",
+    "note": "위키 기록. 첫 공개 영상 해시태그에도 ‘#보핍보핍’이 있다",
+    "sources": [
+      "namuKu2020s",
+      "yt-7wGC1jJegBw"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2025 고연전 응원OT(위키) · 2025 정기 고연전 축구 하프타임",
+      "verdict": "verified",
+      "sources": [
+        "namuKu2020s",
+        "yt-7wGC1jJegBw"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2026-03-17 신입생 응원OT — 곡 교육 + 본곡",
+      "verdict": "verified",
+      "sources": [
+        "yt-5661QCeauWE"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "고려대는 연세대 상징 독수리를 참새·닭 등 작은 새로 부르며 놀린다. 같은 결의 곡으로 〈연세치킨〉·〈쎄쎄쎄〉가 있다",
+      "verdict": "reported",
+      "sources": [
+        "namuKu2010s"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-7wGC1jJegBw",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — \"연세야 연세야 꼬꼬댁 울어라\" 2025 대박신곡 '참새가' #고려대응원가 #대박신곡 #2025고연전 #고연전 #연고전 #고려대응원가 #응원 #참새가 [4k60p]",
+      "url": "https://www.youtube.com/watch?v=7wGC1jJegBw"
+    },
+    {
+      "id": "yt-5661QCeauWE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [2026 고려대 응원OT] 참새몬 잡는 호돌몬! '참새가 (2025신곡) + 연세치킨' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+      "url": "https://www.youtube.com/watch?v=5661QCeauWE"
+    },
+    {
+      "id": "namuKu2020s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2020년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2020년대"
+    },
+    {
+      "id": "namuKu2010s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2010년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2010년대"
+    }
+  ]
+}

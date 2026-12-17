@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-hodeulgap",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-hodeulgap/research.md",
+  "year": 2017,
+  "tags": [
+    "대박 신곡",
+    "교호",
+    "놀이곡"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "Ievan polkka / Tiger",
+    "artist": "핀란드 민요 / R3hab",
+    "note": "응원단 공식 영상 설명이 원곡을 ‘ievan polka, Tiger – R3hab’으로 적는다",
+    "sources": [
+      "yt-DqlIzRCP0B8"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2017 고연전 응원OT ‘깨방정 대박신곡’",
+      "verdict": "verified",
+      "sources": [
+        "yt-vZd4yMGejCE"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2025 고연전 안암응원OT · 2026-03-17 신입생 응원OT",
+      "verdict": "verified",
+      "sources": [
+        "yt-7PinwU9aktY",
+        "yt-A1PtntjnVM0"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "공식 제목 표기는 ‘호들甲’이다",
+      "verdict": "verified",
+      "sources": [
+        "yt-DqlIzRCP0B8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-DqlIzRCP0B8",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 호들甲  |  고려대학교 응원단 온라인 응원 OT",
+      "url": "https://www.youtube.com/watch?v=DqlIzRCP0B8"
+    },
+    {
+      "id": "yt-A1PtntjnVM0",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [2026 고려대 응원OT] Everybody Say! '예예예 + 호들갑'  #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+      "url": "https://www.youtube.com/watch?v=A1PtntjnVM0"
+    },
+    {
+      "id": "yt-7PinwU9aktY",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — '쉬잇! + 호들갑 + 예예예 Yeah Yeah Yeah' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+      "url": "https://www.youtube.com/watch?v=7PinwU9aktY"
+    },
+    {
+      "id": "yt-vZd4yMGejCE",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2017 고연전 깨방정 대박신곡 -  '호들갑' (고려대학교 응원단)",
+      "url": "https://www.youtube.com/watch?v=vZd4yMGejCE"
+    }
+  ]
+}

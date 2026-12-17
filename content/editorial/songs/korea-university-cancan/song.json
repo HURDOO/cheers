@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-cancan",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "캉캉",
+    "aliases": [
+      "Kang Kang"
+    ],
+    "symbolicLines": [
+      "캉캉캉캉 쭉쭉쭉쭉",
+      "언제까지 어깨춤을 추게 할 텐가"
+    ],
+    "descriptionText": "LPG의 2005년 데뷔곡 〈캉캉〉에 춤 바꾸기 가사를 붙인 동작 응원가다. 응원단 공식 설명은 원곡을 ‘Kang Kang – LPG’로 적는다. 응원단 영상 설명은 ‘캉캉 (2007년 신곡)’으로 적고, 위키도 2007 응원OT 신곡으로 기록한다.[* 응원단 공식 ‘캉캉’ 온라인 응원OT (원곡 표기): https://www.youtube.com/watch?v=0iDtpz3-oJE][* LPG 《Long Pretty Girls》: https://music.bugs.co.kr/album/8010632][* 2021 응원OT ‘캉캉 (2007년 신곡)’: https://www.youtube.com/watch?v=eFOiR2zS4TM]\n\n부를 때마다 춤이 바뀐다. 1회차는 ‘어깨춤’, 2회차는 ‘골반춤’, 3회차는 ‘테크노’를 넣어 ‘언제까지 ○○을 추게 할 텐가’로 부른다. 원곡 가사에는 없는 부분이라, 원곡을 그대로 부르는 곡과 구별된다.[* 공식 가사·구성: https://www.youtube.com/watch?v=0iDtpz3-oJE][* LPG 〈캉캉〉 원곡 가사: https://music.bugs.co.kr/track/80111709]\n\n응원단 공식 온라인 OT 영상이 2013년과 2020년 두 번 올라왔다. 2013 고연전에서는 득점 때문에 캉캉을 멈추고 〈뱃노래〉를 부른 뒤 다시 시작했다는 현장 일화가 있고, 2023·2024 입실렌티와 2025 고연전 안암OT에서도 불렀다.[* 응원단 공식 ‘캉캉’ (2013): https://www.youtube.com/watch?v=KKM4JqTgYlE][* 2013 고연전 ‘캉캉’ 현장: https://www.youtube.com/watch?v=NvBVExWpjd4][* 2025 고연전 안암응원OT: https://www.youtube.com/watch?v=5vrOE6MqYds]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "캉캉캉캉 쭉쭉쭉쭉",
+        "쭉쭉쭉쭉 캉캉캉캉",
+        "언제까지 어깨춤을 추게 할 텐가",
+        "캉캉캉캉 쭉쭉쭉쭉 쭉쭉쭉쭉",
+        "캉캉캉캉 캉캉",
+        "",
+        "|: 사랑해요 좋아해요",
+        "좋아해요 사랑해요 :|",
+        "언제 언제까지나 나나",
+        "",
+        "[간주]",
+        "",
+        "캉캉캉캉 쭉쭉쭉쭉",
+        "쭉쭉쭉쭉 캉캉캉캉",
+        "언제까지 골반춤을 추게 할 텐가",
+        "캉캉캉캉 쭉쭉쭉쭉 쭉쭉쭉쭉",
+        "캉캉캉캉 캉캉",
+        "",
+        "|: 사랑해요 좋아해요",
+        "좋아해요 사랑해요 :|",
+        "언제 언제까지나 나나",
+        "",
+        "캉캉캉캉 쭉쭉쭉쭉",
+        "쭉쭉쭉쭉 캉캉캉캉",
+        "언제까지 테크노를 추게 할 텐가",
+        "캉캉캉캉 쭉쭉쭉쭉 쭉쭉쭉쭉",
+        "캉캉캉캉 캉캉"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2007"
+      },
+      {
+        "label": "원곡",
+        "value": "LPG 〈캉캉〉(2005)"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티 조단장 턴 · 봉지응원"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=0iDtpz3-oJE",
+        "videoId": "0iDtpz3-oJE",
+        "title": "캉캉  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=KKM4JqTgYlE",
+        "videoId": "KKM4JqTgYlE",
+        "title": "캉캉 - [고려대학교 응원단 온라인 응원OT]",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=5vrOE6MqYds",
+        "videoId": "5vrOE6MqYds",
+        "title": "'KOREA 코리아 +' 너 그리고 나 + 캉캉  I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=8b6FFiyK6ok",
+        "videoId": "8b6FFiyK6ok",
+        "title": "2023.05.26 IPSELENTI 지.야의 함성[캉캉]",
+        "channelName": "KODA",
+        "attributionText": ""
+      },
+      {
+        "rank": 5,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=NvBVExWpjd4",
+        "videoId": "NvBVExWpjd4",
+        "title": "2013 고연전 (연고전) 무한도전 응원단 - 고려대 응원 '캉캉'",
+        "channelName": "BlackBindy",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 2,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.080Z",
+    "descriptionStatus": "draft"
+  }
+}

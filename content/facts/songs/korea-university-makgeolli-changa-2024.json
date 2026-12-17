@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-makgeolli-changa-2024",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-makgeolli-changa-2024/research.md",
+  "year": 2024,
+  "tags": [
+    "대박 신곡",
+    "막걸리",
+    "애니메이션 음악 원곡"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "adaptation",
+    "title": "第ゼロ感",
+    "artist": "10-FEET(〈더 퍼스트 슬램덩크〉 엔딩)",
+    "note": "위키 기록. 가사는 교우들이 부르던 옛 〈막걸리 찬가〉에서 따왔다고 적는다",
+    "sources": [
+      "namuKu2020s"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 공개",
+      "value": "2024-09 고연전 응원OT ‘2024 대박신곡’",
+      "verdict": "verified",
+      "sources": [
+        "yt-lVUNh3wMZ_c",
+        "yt-8_Lc2nEgkbo"
+      ]
+    },
+    {
+      "label": "최근 확인",
+      "value": "2024-09 합응 준비용 신나는 응원곡 모음 · 라이브 플레이리스트 — 2025~2026 목록에서는 찾지 못함",
+      "verdict": "reported",
+      "sources": [
+        "yt-xlN8H5pNzp4",
+        "yt-loKoFegoNU8"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "2011년에는 〈마카레나〉 선율의 〈막걸리나〉라는 다른 응원가도 있었다(은퇴곡)",
+      "verdict": "reported",
+      "sources": [
+        "namuKu2010s"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-lVUNh3wMZ_c",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2024 대박신곡 '막걸리찬가 2024 ver. 마실까~말까? 아이 엠 그라운드!  #고려대학교응원단 #고려대응원가 #막걸리찬가 #고연전",
+      "url": "https://www.youtube.com/watch?v=lVUNh3wMZ_c"
+    },
+    {
+      "id": "yt-8_Lc2nEgkbo",
+      "kind": "news",
+      "label": "고려대학교 교육TV방송국 KUTV — 2024 고려대학교 응원 OT | \"막걸리 찬가\" 다시보기",
+      "url": "https://www.youtube.com/watch?v=8_Lc2nEgkbo"
+    },
+    {
+      "id": "yt-xlN8H5pNzp4",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 합응준비용 신나는 고대 응원곡 모음집! '예예예+우리는 고대+고백+샹젤리제+쎄쎄쎄+싱글벙글+막걸리 찬가+꿇어라 연세+호들갑+호랑이' 2024 고연전 응원OT #고려대학교응원가",
+      "url": "https://www.youtube.com/watch?v=xlN8H5pNzp4"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전 플레이리스트 (대박신곡을 곁들인)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    },
+    {
+      "id": "namuKu2020s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2020년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2020년대"
+    },
+    {
+      "id": "namuKu2010s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2010년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2010년대"
+    }
+  ]
+}

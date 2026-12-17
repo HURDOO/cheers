@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-cancan",
+  "checkedAt": "2026-12-17",
+  "basis": "content/editorial/songs/korea-university-cancan/research.md",
+  "year": 2007,
+  "tags": [
+    "동작 응원",
+    "춤 바꾸기"
+  ],
+  "origin": {
+    "verdict": "verified",
+    "kind": "adaptation",
+    "title": "캉캉 (Kang Kang)",
+    "artist": "LPG",
+    "meta": "2005 · 데뷔 앨범 《Long Pretty Girls》",
+    "note": "응원단 공식 온라인 OT 설명 ‘원곡 : Kang Kang – LPG’",
+    "sources": [
+      "yt-0iDtpz3-oJE",
+      "bugsLpgAlbum",
+      "bugsLpgKangkang"
+    ]
+  },
+  "rows": [
+    {
+      "label": "처음 해",
+      "value": "2007 — 2021 응원OT 영상 ‘2007년 신곡’ · 위키 2007 응원OT 신곡",
+      "verdict": "reported",
+      "sources": [
+        "yt-eFOiR2zS4TM",
+        "yt-loKoFegoNU8",
+        "namuKu2000s"
+      ]
+    },
+    {
+      "label": "공식 영상",
+      "value": "2013 · 2020 온라인 응원OT",
+      "verdict": "verified",
+      "sources": [
+        "yt-KKM4JqTgYlE",
+        "yt-0iDtpz3-oJE"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2023 · 2024 입실렌티 · 2025 고연전 안암OT",
+      "verdict": "verified",
+      "sources": [
+        "yt-8b6FFiyK6ok",
+        "yt-AnLm-gnWA9c",
+        "yt-5vrOE6MqYds"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "부를 때마다 ‘어깨춤’ → ‘골반춤’ → ‘테크노’로 춤이 바뀐다. 원곡 가사에는 없는 부분이다",
+      "verdict": "verified",
+      "sources": [
+        "yt-0iDtpz3-oJE",
+        "bugsLpgKangkang"
+      ]
+    },
+    {
+      "text": "2013년 공식 설명은 끝 구호를 ‘언제 언제까지 나 야야!!’, 2020년 설명은 ‘언제 언제까지나 나나’로 적는다",
+      "verdict": "verified",
+      "sources": [
+        "yt-KKM4JqTgYlE",
+        "yt-0iDtpz3-oJE"
+      ]
+    },
+    {
+      "text": "2013 고연전 촬영자는 득점 때문에 캉캉을 멈추고 뱃노래를 부른 뒤 다시 시작했다고 전한다",
+      "verdict": "reported",
+      "sources": [
+        "yt-NvBVExWpjd4"
+      ]
+    },
+    {
+      "text": "2015 상반기 합동응원OT에서 기수부 Young Tigers가 공연한 영상이 있다",
+      "verdict": "reported",
+      "sources": [
+        "yt-zzM9fjdZnZQ"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-0iDtpz3-oJE",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 캉캉 | 온라인 응원 OT (2020, 가사·구성·원곡 표기)",
+      "url": "https://www.youtube.com/watch?v=0iDtpz3-oJE"
+    },
+    {
+      "id": "bugsLpgAlbum",
+      "kind": "music",
+      "label": "LPG Long Pretty Girls 발매일·트랙 목록",
+      "url": "https://music.bugs.co.kr/album/8010632"
+    },
+    {
+      "id": "bugsLpgKangkang",
+      "kind": "music",
+      "label": "LPG 캉캉 원곡 가사",
+      "url": "https://music.bugs.co.kr/track/80111709"
+    },
+    {
+      "id": "yt-eFOiR2zS4TM",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2021 고려대학교 응원OT 캉캉 (2007년 신곡), 설명에 가사",
+      "url": "https://www.youtube.com/watch?v=eFOiR2zS4TM"
+    },
+    {
+      "id": "yt-loKoFegoNU8",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [Playlist] 2024년 고려대학교 응원가 라이브 버전(곡별 연도 목록)",
+      "url": "https://www.youtube.com/watch?v=loKoFegoNU8"
+    },
+    {
+      "id": "namuKu2000s",
+      "kind": "wiki",
+      "label": "고려대학교 응원가 2000년대 기록",
+      "url": "https://d.namu.moe/w/고려대학교/응원가/2000년대"
+    },
+    {
+      "id": "yt-KKM4JqTgYlE",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 캉캉 온라인 응원OT (2013, 가사·구성)",
+      "url": "https://www.youtube.com/watch?v=KKM4JqTgYlE"
+    },
+    {
+      "id": "yt-8b6FFiyK6ok",
+      "kind": "fan",
+      "label": "KODA — 2023.05.26 IPSELENTI 지.야의 함성[캉캉]",
+      "url": "https://www.youtube.com/watch?v=8b6FFiyK6ok"
+    },
+    {
+      "id": "yt-AnLm-gnWA9c",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2024 입실렌티 판쓸이 응원 19곡(턴별 타임스탬프)",
+      "url": "https://www.youtube.com/watch?v=AnLm-gnWA9c"
+    },
+    {
+      "id": "yt-5vrOE6MqYds",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 2025 고연전 안암응원OT KOREA + 너 그리고 나 + 캉캉",
+      "url": "https://www.youtube.com/watch?v=5vrOE6MqYds"
+    },
+    {
+      "id": "yt-NvBVExWpjd4",
+      "kind": "fan",
+      "label": "2013 고연전 (연고전) 무한도전 응원단 - 고려대 응원 '캉캉'",
+      "url": "https://www.youtube.com/watch?v=NvBVExWpjd4"
+    },
+    {
+      "id": "yt-zzM9fjdZnZQ",
+      "kind": "fan",
+      "label": "KYEONGMIN CHO — 2015 상반기 합동응원OT 고려대학교 응원단 기수부 YT - 캉캉",
+      "url": "https://www.youtube.com/watch?v=zzM9fjdZnZQ"
+    }
+  ]
+}

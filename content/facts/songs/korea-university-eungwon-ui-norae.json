@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "songId": "korea-university-eungwon-ui-norae",
+  "checkedAt": "2026-12-18",
+  "basis": "content/editorial/songs/korea-university-eungwon-ui-norae/research.md",
+  "year": 1967,
+  "tags": [
+    "전통곡",
+    "응원단 입장",
+    "창작 가사"
+  ],
+  "origin": {
+    "verdict": "reported",
+    "kind": "unknown",
+    "title": "원곡 미상",
+    "note": "응원단 공식 설명은 ‘뱃노래보다 7년 앞선 1967년에 만들어진 곡’이라고만 적고 작사·작곡이나 원곡을 밝히지 않는다",
+    "sources": [
+      "yt-Nbhy6JrXW7E"
+    ]
+  },
+  "rows": [
+    {
+      "label": "만든 해",
+      "value": "1967 — 응원단 공식 설명 ‘뱃노래보다 7년 앞선 1967년’",
+      "verdict": "verified",
+      "sources": [
+        "yt-Nbhy6JrXW7E"
+      ]
+    },
+    {
+      "label": "최근 무대",
+      "value": "2026-03-17 신입생 응원OT 1부 · 2026-09-09 하반기 응원OT 1부 첫 곡",
+      "verdict": "verified",
+      "sources": [
+        "yt-e8PIfcjNhF0",
+        "yt-xhIL1LbkMIQ"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "응원OT에서는 이 곡 바로 뒤에 승리호를 외친다",
+      "verdict": "verified",
+      "sources": [
+        "yt-e8PIfcjNhF0",
+        "yt-_cKY0tfHp3w"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "yt-Nbhy6JrXW7E",
+      "kind": "cheer-squad",
+      "label": "고려대학교 응원단 공식 채널 — 응원의 노래  |  고려대학교 응원단 온라인 응원 OT",
+      "url": "https://www.youtube.com/watch?v=Nbhy6JrXW7E"
+    },
+    {
+      "id": "yt-e8PIfcjNhF0",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [2026 고려대 응원OT] 1부 응원단장 풀버전 '입장+응원의 노래+엘리제+석탑+무인도+고연가+포에버' #고려대학교응원단 #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+      "url": "https://www.youtube.com/watch?v=e8PIfcjNhF0"
+    },
+    {
+      "id": "yt-xhIL1LbkMIQ",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — [4k / 2026 고려대 하반기 응원OT] 고연전 준비용 1부 A급응원곡 풀버전! '엘리제+석탑+무인도+청춘예찬+고연가+영원하라+고래사냥+지야+화려+포에버+민족의 아리아+뱃노래",
+      "url": "https://www.youtube.com/watch?v=xhIL1LbkMIQ"
+    },
+    {
+      "id": "yt-_cKY0tfHp3w",
+      "kind": "fan",
+      "label": "디카츄의 사진창고(설명에 고려대학교 응원단 촬영팀 Team KU Leaders 표기) — 합응준비는 이 영상으로 끝. 응원OT 1부 응원단장 턴 10곡 - '응원의 노래+엘리제+석탑+무인도+젊은그대+레이몽드서곡+고연가+영원하라+출사표+민족의 아리아'",
+      "url": "https://www.youtube.com/watch?v=_cKY0tfHp3w"
+    }
+  ]
+}

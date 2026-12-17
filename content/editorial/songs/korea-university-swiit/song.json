@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-swiit",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "쉬~잇!",
+    "aliases": [
+      "쉬잇!"
+    ],
+    "symbolicLines": [
+      "거기 너 연세 소리 지르지마",
+      "놀때는 화끈하게 이게 바로 고대 스타일"
+    ],
+    "descriptionText": "연세대를 ‘쉿!’ 하고 조용히 시키는 고려대의 놀림 응원가다. 원곡은 My Chemical Romance의 〈Planetary (GO!)〉(2010)로, 응원단 공식 설명이 ‘원곡 : Planetary Go – MCR’이라고 적는다.[* 응원단 공식 ‘쉬잇!’ 온라인 응원OT (원곡 표기): https://www.youtube.com/watch?v=1MKTPoSmW5U][* 위키백과 Planetary (Go!): https://en.wikipedia.org/wiki/Planetary_(Go!)]\n\n공식 설명은 ‘놀 줄도 모르고 시끄러운 연대생들 가리키면서 놀려볼까요?’로 시작한다. ‘거기 너 연세 소리 지르지마’ 뒤에 관중이 손가락을 들고 ‘쉿! 쉿!’을 외치고, ‘너희가 바로 연세 / 놀지도 못해’와 ‘우리가 바로 고대 / 놀때는 화끈하게’가 맞서는 대구가 이어진다. 위키는 강남스타일 패러디와 말춤을 썼다고 적는다.[* 공식 가사: https://www.youtube.com/watch?v=1MKTPoSmW5U][* 나무위키 고려대학교/응원가/2010년대: https://d.namu.moe/w/고려대학교/응원가/2010년대]\n\n응원단 공식 채널에 2014년(‘쉬잇~!’)과 2020년(‘쉬잇!’) 두 번의 온라인 OT 영상이 있고, 6년 사이 가사는 그대로다. 응원단 촬영팀 플레이리스트는 2012년 곡으로 적는다. 2023 합동응원OT에서는 연세대 〈오늘 밤 새〉·〈KO대〉와 번갈아 부르는 놀림곡 순서의 마지막을 맡았고, 2025 고연전 안암OT에서도 불렀다.[* 응원단 공식 ‘쉬잇~!’ (2014): https://www.youtube.com/watch?v=A6xVTGgyiPM][* 2023 합동응원OT: https://www.youtube.com/watch?v=kOg6Oci1nNQ][* 2025 고연전 안암응원OT: https://www.youtube.com/watch?v=7PinwU9aktY]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "거기 너 연세 소리 지르지마 (쉿! 쉿!) ×2",
+        "",
+        "너희가 누구 너! 너희가 바로 연세",
+        "놀지도 못해 연세 그게 바로 니네 스타일",
+        "우리가 누구 나! 우리가 바로 고대",
+        "놀때는 화끈하게 이게 바로 고대 스타일",
+        "",
+        "|: 고고고고 오빠는 고대 스타일",
+        "고고고고 언니도 고대 스타일 :|",
+        "",
+        "|: 오빠는 잘나가고",
+        "언니는 화끈하고",
+        "우리는 끝내주고",
+        "모두 다 올킬! :|",
+        "",
+        "[간주]",
+        "",
+        "거기 너 연세 소리 지르지마 (쉿! 쉿!) ×2",
+        "",
+        "너희가 누구 너! 너희가 바로 연세",
+        "놀지도 못해 연세 그게 바로 니네 스타일",
+        "우리가 누구 나! 우리가 바로 고대",
+        "놀때는 화끈하게 이게 바로 고대 스타일",
+        "",
+        "|: 고고고고 오빠는 고대 스타일",
+        "고고고고 언니도 고대 스타일 :|",
+        "",
+        "|: 오빠는 잘나가고",
+        "언니는 화끈하고",
+        "우리는 끝내주고",
+        "모두 다 올킬! :|",
+        "",
+        "|: 고고고고 오빠는 고대 스타일",
+        "고고고고 언니도 고대 스타일 :|"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2012 (공식 영상은 2014부터)"
+      },
+      {
+        "label": "원곡",
+        "value": "My Chemical Romance 〈Planetary (GO!)〉(2010)"
+      },
+      {
+        "label": "부르는 때",
+        "value": "고연전 응원OT · 합동응원 놀림곡"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=1MKTPoSmW5U",
+        "videoId": "1MKTPoSmW5U",
+        "title": "쉬잇!  |  고려대학교 응원단 온라인 응원 OT",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=A6xVTGgyiPM",
+        "videoId": "A6xVTGgyiPM",
+        "title": "쉬잇~! - [고려대학교 응원단 온라인 응원OT]",
+        "channelName": "고려대학교 응원단",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=7PinwU9aktY",
+        "videoId": "7PinwU9aktY",
+        "title": "'쉬잇! + 호들갑 + 예예예 Yeah Yeah Yeah' I 2025 고연전 안암응원OT I #고려대응원가 #고려대학교응원단 #응원OT [4k60p]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=kOg6Oci1nNQ",
+        "videoId": "kOg6Oci1nNQ",
+        "title": "[2023 고려대/연세대 합동응원OT] '꿇어라 연세 - 오늘 밤 새 - 연세치킨 - KO대 - 쉬잇' #고려대응원가 #연세대응원가 #치얼업 #오이시쿠나레",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 2,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.091Z",
+    "descriptionStatus": "draft"
+  }
+}

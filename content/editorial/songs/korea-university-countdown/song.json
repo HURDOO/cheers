@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "song": {
+    "id": "korea-university-countdown",
+    "organizationId": "korea-university",
+    "discoveredBy": "ai",
+    "scopeStatus": "target",
+    "workflowStage": "published",
+    "title": "카운트다운",
+    "aliases": [
+      "COUNT DOWN"
+    ],
+    "symbolicLines": [
+      "10 9 8 7",
+      "6 5 4 3 2 1 뛰어!"
+    ],
+    "descriptionText": "응원OT와 입실렌티에서 분위기를 끌어올릴 때 쓰는 빠른 참여곡이다. 직접 확인한 가장 이른 영상은 2015년 9월 10일 안암 응원OT의 ‘count down’이고, 2026년 하반기 응원OT 영상도 ‘카운트다운 (2015)’로 적는다.[* 2015 안암 응원OT ‘count down’: https://www.youtube.com/watch?v=I06HPhjLtrE][* 2026 하반기 응원OT 1부 응원곡 교육: https://www.youtube.com/watch?v=X0PyJ6hftGE]\n\n위키는 원곡을 OneRepublic의 〈Counting Stars〉(2013)로 적지만, 2026 응원OT 영상을 들어 보면 〈Counting Stars〉와는 선율·리듬·가사가 모두 다른 빠른 한국어 록·파티곡이다. ‘I say one 내가 나타나면 everybody’로 하나씩 세어 올라가다 ‘Countdown 10 9 8 7…’로 거꾸로 센다. 가사에는 고려대를 가리키는 말이 없어 원곡 가사를 그대로 부르는 것으로 보이고, 전주와 2절 카운트다운 뒤의 ‘고려대학교 소리 질러!’는 응원단장 추임새다. 원곡 제목과 가수는 아직 찾지 못했다.[* 나무위키 고려대학교/응원가/2010년대: https://d.namu.moe/w/고려대학교/응원가/2010년대][* 2026 응원OT ‘카운트다운 + 호랑이’: https://www.youtube.com/watch?v=KrhyoCnPf8o]\n\n2024 입실렌티에서는 조단장 턴에서 〈Yeah Yeah Yeah〉·〈캉캉〉·〈쎄쎄쎄〉와 함께 불렀고, 2026년에는 신입생 OT에서 〈호랑이〉와 이어 부른 뒤 하반기 OT에서 ‘응원곡 교육 멘트_카운트다운’을 따로 두고 가르쳤다. 응원단 공식 채널에는 이 곡의 온라인 OT 영상이 없어 공식 가사도 찾지 못했다.[* 2024 입실렌티 판쓸이 응원: https://www.youtube.com/watch?v=AnLm-gnWA9c][* 2026 하반기 응원OT: https://www.youtube.com/watch?v=X0PyJ6hftGE]",
+    "lyrics": {
+      "lines": [
+        "[전주]",
+        "",
+        "I say one 내가 나타나면 everybody (우! 우!)",
+        "Two 내가 두 손 높이 들면 everybody (우! 우!)",
+        "Three 내가 목소리 높이면 everybody (우! 우!)",
+        "따라오지 못할 빠른 카운트에 다 맡기고",
+        "Countdown 10 9 8 7 6 5 4 3 2 1 (뛰어!)",
+        "",
+        "라라라 라라라라라",
+        "라라라라라라라 party time",
+        "라라라 라라라라라",
+        "라라라라라라라 미친 것처럼",
+        "",
+        "I say one 내가 나타나면 everybody (우! 우!)",
+        "Two 내가 두 손 높이 들면 everybody (우! 우!)",
+        "Three 내가 목소리 높이면 everybody (우! 우!)",
+        "따라오지 못할 빠른 카운트에 다 맡기고",
+        "Countdown 10 9 8 7",
+        "",
+        "라라라 라라라라라",
+        "라라라라라라라 party time",
+        "라라라 라라라라라",
+        "라라라라라라라 미친 것처럼",
+        "",
+        "나나나 나나나 (나나나 나나나)",
+        "나나나나 나나나 (나나나나 나나나)",
+        "워어어어 (워어어어)",
+        "워어어어 (다 뛰어!)",
+        "",
+        "라라라 라라라라라",
+        "라라라라라라라 party time",
+        "라라라 라라라라라",
+        "라라라라라라라 미친 미친 것처럼"
+      ],
+      "collapsedPreviewLineCount": 2
+    },
+    "quickFacts": [
+      {
+        "label": "사용 시작",
+        "value": "2015 확인"
+      },
+      {
+        "label": "원곡",
+        "value": "미확인 한국어 록곡 · 가사 그대로"
+      },
+      {
+        "label": "부르는 때",
+        "value": "응원OT · 입실렌티 조단장 턴"
+      }
+    ],
+    "videos": [
+      {
+        "rank": 1,
+        "role": "official-or-lyrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=KrhyoCnPf8o",
+        "videoId": "KrhyoCnPf8o",
+        "title": "[2026 고려대 응원OT] 응원은 기세! '카운트다운 Countdown + 호랑이' #고려대응원가 #응원OT #서울OT #신입생OT [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 2,
+        "role": "featured-field",
+        "sourceUrl": "https://www.youtube.com/watch?v=ORI0ZebruK8&t=482",
+        "videoId": "ORI0ZebruK8",
+        "title": "[2026 고려대 입실렌티] 3부 응원 전반부_녹지운동장에서 청춘을 노래하다 '청춘예찬 + 백야 + 출사표 + 카운트다운 + 연세치킨 + 입실렌티 + 예예예'#고려대응원가 [4K]",
+        "channelName": "디카츄의 사진창고 / Dicachoo's Photoclub",
+        "attributionText": ""
+      },
+      {
+        "rank": 3,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=e1dGB_DNpUQ",
+        "videoId": "e1dGB_DNpUQ",
+        "title": "2024.03.12 고려대학교 서울 응원OT [COUNT DOWN]",
+        "channelName": "KODA",
+        "attributionText": ""
+      },
+      {
+        "rank": 4,
+        "role": "additional",
+        "sourceUrl": "https://www.youtube.com/watch?v=I06HPhjLtrE",
+        "videoId": "I06HPhjLtrE",
+        "title": "2015/09/10 안암 응원 OT \"count down\"",
+        "channelName": "KODA",
+        "attributionText": ""
+      }
+    ],
+    "relationships": [],
+    "revision": 5,
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "updatedAt": "2026-12-17T19:43:47.071Z",
+    "descriptionStatus": "draft"
+  }
+}
