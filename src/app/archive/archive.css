@@ -107,6 +107,62 @@ html[data-theme="light"] .archive {
   letter-spacing: 0;
 }
 
+/* ── 상단 공지 ─────────────────────────────────────────────────────────────── */
+
+.notice {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-raised);
+  color: var(--text-2);
+}
+
+.notice__inner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: var(--max);
+  min-height: 34px;
+  margin: 0 auto;
+  padding: 4px calc(var(--gutter) - 6px) 4px var(--gutter);
+}
+
+.notice__text {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.archive .notice__link {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: var(--line-hover);
+}
+
+.archive .notice__link:hover {
+  color: var(--accent);
+}
+
+.notice__close {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-3) !important;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.notice__close:hover {
+  background: var(--surface-2);
+  color: var(--text) !important;
+}
+
 /* ── Top bar ──────────────────────────────────────────────────────────────── */
 
 .topbar {

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowLeft, Moon, Sun } from "lucide-react";
+import { ArrowLeft, Moon, Sun, X } from "lucide-react";
 import { TEAMS, getCheerSong } from "../data/catalog";
 import { getTeamPage } from "../data/facts";
 import { HomePage } from "./archive/HomePage";
@@ -80,6 +80,46 @@ function ThemeToggle() {
     >
       {theme === "dark" ? <Sun size={17} /> : <Moon size={17} />}
     </button>
+  );
+}
+
+const NOTICE_KEY = "cheers-notice-dismissed";
+const INSTAGRAM_URL = "https://www.instagram.com/cheers.kr/";
+
+function readNoticeDismissed() {
+  try {
+    return localStorage.getItem(NOTICE_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+/** 상단 한 줄 공지. 닫으면 기억해 두고, 저장이 막힌 브라우저에서도 이번 화면에서는 닫힙니다. */
+function SiteNotice() {
+  const [hidden, setHidden] = useState(readNoticeDismissed);
+  if (hidden) return null;
+
+  function dismiss() {
+    setHidden(true);
+    try {
+      localStorage.setItem(NOTICE_KEY, "1");
+    } catch {
+      // 저장이 막힌 브라우저에서는 이번 방문에만 닫습니다.
+    }
+  }
+
+  return (
+    <div className="notice" role="region" aria-label="공지">
+      <div className="notice__inner">
+        <p className="notice__text">
+          아직 다듬고 있는 응원가 목록입니다. 문의:{" "}
+          <a className="notice__link" href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">@cheers.kr</a>
+        </p>
+        <button type="button" className="notice__close" onClick={dismiss} aria-label="공지 닫기" title="공지 닫기">
+          <X size={15} aria-hidden="true" />
+        </button>
+      </div>
+    </div>
   );
 }
 
@@ -188,6 +228,7 @@ export default function App() {
   return (
     <PlaylistProvider>
     <div className="archive">
+      <SiteNotice />
       <header className="topbar">
         <div className="topbar__inner">
           {song || teamPage ? (
